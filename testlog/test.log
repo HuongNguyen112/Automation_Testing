@@ -1,0 +1,4 @@
+INFO  | 2025-12-06 16:34:19 | [main] automation.exercise.Main (Main.java:main:12) - Hello World
+ERROR | 2025-12-06 16:34:19 | [main] automation.exercise.Main (Main.java:main:13) - Hello World
+DEBUG | 2025-12-06 16:34:19 | [main] automation.exercise.Main (Main.java:main:14) - Hello World
+WARN  | 2025-12-06 16:34:19 | [main] automation.exercise.Main (Main.java:main:15) - Hello World
