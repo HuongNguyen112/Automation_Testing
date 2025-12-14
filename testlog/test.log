@@ -1,4 +1,25 @@
-INFO  | 2025-12-06 16:34:19 | [main] automation.exercise.Main (Main.java:main:12) - Hello World
-ERROR | 2025-12-06 16:34:19 | [main] automation.exercise.Main (Main.java:main:13) - Hello World
-DEBUG | 2025-12-06 16:34:19 | [main] automation.exercise.Main (Main.java:main:14) - Hello World
-WARN  | 2025-12-06 16:34:19 | [main] automation.exercise.Main (Main.java:main:15) - Hello World
+DEBUG | 2025-12-14 15:06:45 | [main] testng.log4testng.Logger (Logger.java:debug:82) - suiteXmlPath: "C:\Users\NGHIA\AppData\Local\JetBrains\IntelliJIdea2025.1\temp-testng-customsuite.xml"
+INFO  | 2025-12-14 15:06:45 | [main] testng.log4testng.Logger (Logger.java:info:112) - [TestNG] Running:
+  C:\Users\NGHIA\AppData\Local\JetBrains\IntelliJIdea2025.1\temp-testng-customsuite.xml
+
+INFO  | 2025-12-14 15:06:45 | [main] common.keyword.WebUI (WebUI.java:openBrowser:17) - Opening browser: CHROME
+DEBUG | 2025-12-14 15:06:45 | [main] bonigarcia.wdm.WebDriverManager (WebDriverManager.java:<init>:229) - Using WebDriverManager 6.1.0
+DEBUG | 2025-12-14 15:06:45 | [main] wdm.cache.ResolutionCache (ResolutionCache.java:checkKeyInResolutionCache:186) - Resolution chrome=143 in cache (valid until 15:50:43 14/12/2025 GMT+07:00)
+DEBUG | 2025-12-14 15:06:45 | [main] wdm.cache.ResolutionCache (ResolutionCache.java:checkKeyInResolutionCache:186) - Resolution chrome143=143.0.7499.42 in cache (valid until 14:50:43 15/12/2025 GMT+07:00)
+INFO  | 2025-12-14 15:06:45 | [main] bonigarcia.wdm.WebDriverManager (WebDriverManager.java:resolveDriverVersion:1246) - Using chromedriver 143.0.7499.42 (resolved driver for Chrome 143)
+DEBUG | 2025-12-14 15:06:45 | [main] bonigarcia.wdm.WebDriverManager (WebDriverManager.java:manage:1195) - Driver chromedriver 143.0.7499.42 found in cache
+INFO  | 2025-12-14 15:06:45 | [main] bonigarcia.wdm.WebDriverManager (WebDriverManager.java:exportDriver:1308) - Exporting webdriver.chrome.driver as C:\Users\NGHIA\.cache\selenium\chromedriver\win64\143.0.7499.42\chromedriver.exe
+INFO  | 2025-12-14 15:06:47 | [main] common.keyword.WebUI (WebUI.java:navigateToUrl:85) - Navigating to URL: https://dantri.com.vn/
+INFO  | 2025-12-14 15:06:51 | [main] common.keyword.WebUI (WebUI.java:navigateToUrl:87) - Navigated to URL: https://dantri.com.vn/
+INFO  | 2025-12-14 15:06:51 | [main] common.keyword.WebUI (WebUI.java:maximizeWindow:125) - Maximizing window
+INFO  | 2025-12-14 15:06:51 | [main] common.keyword.WebUI (WebUI.java:maximizeWindow:127) - Maximized window
+INFO  | 2025-12-14 15:06:51 | [main] common.keyword.WebUI (WebUI.java:refresh:95) - Refreshing browser
+INFO  | 2025-12-14 15:06:57 | [main] common.keyword.WebUI (WebUI.java:refresh:97) - Refreshed browser
+INFO  | 2025-12-14 15:06:57 | [main] common.keyword.WebUI (WebUI.java:navigateToUrl:85) - Navigating to URL: https://vnexpress.net
+INFO  | 2025-12-14 15:07:03 | [main] common.keyword.WebUI (WebUI.java:navigateToUrl:87) - Navigated to URL: https://vnexpress.net
+INFO  | 2025-12-14 15:07:03 | [main] common.keyword.WebUI (WebUI.java:back:115) - Backing browser
+INFO  | 2025-12-14 15:07:07 | [main] common.keyword.WebUI (WebUI.java:back:117) - Backed browser
+INFO  | 2025-12-14 15:07:07 | [main] common.keyword.WebUI (WebUI.java:forward:105) - Forwarding browser
+INFO  | 2025-12-14 15:07:10 | [main] common.keyword.WebUI (WebUI.java:forward:107) - Forwarded browser
+INFO  | 2025-12-14 15:07:10 | [main] common.keyword.WebUI (WebUI.java:closeBrowser:49) - Closing browser
+INFO  | 2025-12-14 15:07:11 | [main] common.keyword.WebUI (WebUI.java:closeBrowser:51) - Closed browser
