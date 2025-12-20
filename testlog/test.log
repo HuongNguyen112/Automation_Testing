@@ -1,25 +1,45 @@
-DEBUG | 2025-12-14 15:06:45 | [main] testng.log4testng.Logger (Logger.java:debug:82) - suiteXmlPath: "C:\Users\NGHIA\AppData\Local\JetBrains\IntelliJIdea2025.1\temp-testng-customsuite.xml"
-INFO  | 2025-12-14 15:06:45 | [main] testng.log4testng.Logger (Logger.java:info:112) - [TestNG] Running:
+DEBUG | 2025-12-20 20:41:34 | [main] testng.log4testng.Logger (Logger.java:debug:82) - suiteXmlPath: "C:\Users\NGHIA\AppData\Local\JetBrains\IntelliJIdea2025.1\temp-testng-customsuite.xml"
+INFO  | 2025-12-20 20:41:34 | [main] testng.log4testng.Logger (Logger.java:info:112) - [TestNG] Running:
   C:\Users\NGHIA\AppData\Local\JetBrains\IntelliJIdea2025.1\temp-testng-customsuite.xml
 
-INFO  | 2025-12-14 15:06:45 | [main] common.keyword.WebUI (WebUI.java:openBrowser:17) - Opening browser: CHROME
-DEBUG | 2025-12-14 15:06:45 | [main] bonigarcia.wdm.WebDriverManager (WebDriverManager.java:<init>:229) - Using WebDriverManager 6.1.0
-DEBUG | 2025-12-14 15:06:45 | [main] wdm.cache.ResolutionCache (ResolutionCache.java:checkKeyInResolutionCache:186) - Resolution chrome=143 in cache (valid until 15:50:43 14/12/2025 GMT+07:00)
-DEBUG | 2025-12-14 15:06:45 | [main] wdm.cache.ResolutionCache (ResolutionCache.java:checkKeyInResolutionCache:186) - Resolution chrome143=143.0.7499.42 in cache (valid until 14:50:43 15/12/2025 GMT+07:00)
-INFO  | 2025-12-14 15:06:45 | [main] bonigarcia.wdm.WebDriverManager (WebDriverManager.java:resolveDriverVersion:1246) - Using chromedriver 143.0.7499.42 (resolved driver for Chrome 143)
-DEBUG | 2025-12-14 15:06:45 | [main] bonigarcia.wdm.WebDriverManager (WebDriverManager.java:manage:1195) - Driver chromedriver 143.0.7499.42 found in cache
-INFO  | 2025-12-14 15:06:45 | [main] bonigarcia.wdm.WebDriverManager (WebDriverManager.java:exportDriver:1308) - Exporting webdriver.chrome.driver as C:\Users\NGHIA\.cache\selenium\chromedriver\win64\143.0.7499.42\chromedriver.exe
-INFO  | 2025-12-14 15:06:47 | [main] common.keyword.WebUI (WebUI.java:navigateToUrl:85) - Navigating to URL: https://dantri.com.vn/
-INFO  | 2025-12-14 15:06:51 | [main] common.keyword.WebUI (WebUI.java:navigateToUrl:87) - Navigated to URL: https://dantri.com.vn/
-INFO  | 2025-12-14 15:06:51 | [main] common.keyword.WebUI (WebUI.java:maximizeWindow:125) - Maximizing window
-INFO  | 2025-12-14 15:06:51 | [main] common.keyword.WebUI (WebUI.java:maximizeWindow:127) - Maximized window
-INFO  | 2025-12-14 15:06:51 | [main] common.keyword.WebUI (WebUI.java:refresh:95) - Refreshing browser
-INFO  | 2025-12-14 15:06:57 | [main] common.keyword.WebUI (WebUI.java:refresh:97) - Refreshed browser
-INFO  | 2025-12-14 15:06:57 | [main] common.keyword.WebUI (WebUI.java:navigateToUrl:85) - Navigating to URL: https://vnexpress.net
-INFO  | 2025-12-14 15:07:03 | [main] common.keyword.WebUI (WebUI.java:navigateToUrl:87) - Navigated to URL: https://vnexpress.net
-INFO  | 2025-12-14 15:07:03 | [main] common.keyword.WebUI (WebUI.java:back:115) - Backing browser
-INFO  | 2025-12-14 15:07:07 | [main] common.keyword.WebUI (WebUI.java:back:117) - Backed browser
-INFO  | 2025-12-14 15:07:07 | [main] common.keyword.WebUI (WebUI.java:forward:105) - Forwarding browser
-INFO  | 2025-12-14 15:07:10 | [main] common.keyword.WebUI (WebUI.java:forward:107) - Forwarded browser
-INFO  | 2025-12-14 15:07:10 | [main] common.keyword.WebUI (WebUI.java:closeBrowser:49) - Closing browser
-INFO  | 2025-12-14 15:07:11 | [main] common.keyword.WebUI (WebUI.java:closeBrowser:51) - Closed browser
+INFO  | 2025-12-20 20:41:34 | [main] common.keyword.WebUI (WebUI.java:openBrowser:22) - Opening browser: CHROME
+DEBUG | 2025-12-20 20:41:34 | [main] bonigarcia.wdm.WebDriverManager (WebDriverManager.java:<init>:229) - Using WebDriverManager 6.1.0
+DEBUG | 2025-12-20 20:41:35 | [main] wdm.cache.ResolutionCache (ResolutionCache.java:checkKeyInResolutionCache:186) - Resolution chrome=143 in cache (valid until 21:39:11 20/12/2025 GMT+07:00)
+DEBUG | 2025-12-20 20:41:35 | [main] wdm.cache.ResolutionCache (ResolutionCache.java:checkKeyInResolutionCache:186) - Resolution chrome143=143.0.7499.169 in cache (valid until 20:39:11 21/12/2025 GMT+07:00)
+INFO  | 2025-12-20 20:41:35 | [main] bonigarcia.wdm.WebDriverManager (WebDriverManager.java:resolveDriverVersion:1246) - Using chromedriver 143.0.7499.169 (resolved driver for Chrome 143)
+DEBUG | 2025-12-20 20:41:35 | [main] bonigarcia.wdm.WebDriverManager (WebDriverManager.java:manage:1195) - Driver chromedriver 143.0.7499.169 found in cache
+INFO  | 2025-12-20 20:41:35 | [main] bonigarcia.wdm.WebDriverManager (WebDriverManager.java:exportDriver:1308) - Exporting webdriver.chrome.driver as C:\Users\NGHIA\.cache\selenium\chromedriver\win64\143.0.7499.169\chromedriver.exe
+INFO  | 2025-12-20 20:41:36 | [main] common.keyword.WebUI (WebUI.java:openBrowser:43) - Navigating to URL: https://demoqa.com/text-box
+INFO  | 2025-12-20 20:42:02 | [main] common.keyword.WebUI (WebUI.java:openBrowser:45) - Navigated to URL: https://demoqa.com/text-box
+INFO  | 2025-12-20 20:42:02 | [main] common.keyword.WebUI (WebUI.java:type:190) - Sending keys to element: id:userName
+INFO  | 2025-12-20 20:42:02 | [main] common.keyword.WebUI (WebUI.java:type:192) - Sending keys to element: id:userName
+INFO  | 2025-12-20 20:42:02 | [main] common.keyword.WebUI (WebUI.java:type:190) - Sending keys to element: id:userEmail
+INFO  | 2025-12-20 20:42:03 | [main] common.keyword.WebUI (WebUI.java:type:192) - Sending keys to element: id:userEmail
+INFO  | 2025-12-20 20:42:03 | [main] common.keyword.WebUI (WebUI.java:type:190) - Sending keys to element: //textarea[@id='currentAddress']
+INFO  | 2025-12-20 20:42:03 | [main] common.keyword.WebUI (WebUI.java:type:192) - Sending keys to element: //textarea[@id='currentAddress']
+INFO  | 2025-12-20 20:42:03 | [main] common.keyword.WebUI (WebUI.java:type:190) - Sending keys to element: //textarea[@id='permanentAddress']
+INFO  | 2025-12-20 20:42:03 | [main] common.keyword.WebUI (WebUI.java:type:192) - Sending keys to element: //textarea[@id='permanentAddress']
+INFO  | 2025-12-20 20:42:03 | [main] common.keyword.WebUI (WebUI.java:click:201) - Clicking on element: //button[@id='submit']
+ERROR | 2025-12-20 20:42:04 | [main] common.keyword.WebUI (WebUI.java:click:205) - Failed to click on element: //button[@id='submit']. Root cause: element click intercepted: Element <button id="submit" type="button" class="btn btn-primary">...</button> is not clickable at point (729, 617). Other element would receive the click: <iframe frameborder="0" src="https://0b035608d5a937d7efa4d9550942fbd1.safeframe.googlesyndication.com/safeframe/1-0-45/html/container.html" id="google_ads_iframe_/21849154601,22343295815/Ad.Plus-Anchor_0" title="3rd party ad content" name="" scrolling="no" marginwidth="0" marginheight="0" width="728" height="90" data-is-safeframe="true" sandbox="allow-forms allow-popups allow-popups-to-escape-sandbox allow-same-origin allow-scripts allow-top-navigation-by-user-activation" allow="private-state-token-redemption;attribution-reporting" aria-label="Advertisement" tabindex="0" data-google-container-id="1" style="border: 0px; vertical-align: bottom;" data-load-complete="true"></iframe>
+  (Session info: chrome=143.0.7499.109)
+Build info: version: '4.31.0', revision: '1ef9f18787*'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '25'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [52a658f2804cf5f6f2313d23a761defd, clickElement {id=f.81F1206CFB558DC3A03140D8A1B229E6.d.BE1DDC0C71DA021ACEF70431A7A4101C.e.390}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 143.0.7499.109, chrome: {chromedriverVersion: 143.0.7499.169 (164b20aab62..., userDataDir: C:\Users\NGHIA\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:61396}, goog:processID: 2760, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:61396/devtoo..., se:cdpVersion: 143.0.7499.109, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Element: [[ChromeDriver: chrome on windows (52a658f2804cf5f6f2313d23a761defd)] -> xpath: //button[@id='submit']]
+Session ID: 52a658f2804cf5f6f2313d23a761defd
+INFO  | 2025-12-20 20:42:04 | [main] common.keyword.WebUI (WebUI.java:delayInSeconds:140) - Delaying in 5 seconds
+INFO  | 2025-12-20 20:42:09 | [main] common.keyword.WebUI (WebUI.java:delayInSeconds:142) - Delayed in 5 seconds
+INFO  | 2025-12-20 20:42:09 | [main] common.keyword.WebUI (WebUI.java:findWebElement:150) - Finding web element: //p[@id='name']
+ERROR | 2025-12-20 20:42:09 | [main] common.keyword.WebUI (WebUI.java:findWebElement:155) - Failed to find web element: //p[@id='name']. Root cause: no such element: Unable to locate element: {"method":"xpath","selector":"//p[@id='name']"}
+  (Session info: chrome=143.0.7499.109)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Build info: version: '4.31.0', revision: '1ef9f18787*'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '25'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [52a658f2804cf5f6f2313d23a761defd, findElement {using=xpath, value=//p[@id='name']}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 143.0.7499.109, chrome: {chromedriverVersion: 143.0.7499.169 (164b20aab62..., userDataDir: C:\Users\NGHIA\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:61396}, goog:processID: 2760, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:61396/devtoo..., se:cdpVersion: 143.0.7499.109, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 52a658f2804cf5f6f2313d23a761defd
+INFO  | 2025-12-20 20:42:09 | [main] common.keyword.WebUI (WebUI.java:getText:223) - Getting text from element: //p[@id='name']
+ERROR | 2025-12-20 20:42:09 | [main] common.keyword.WebUI (WebUI.java:getText:228) - Failed to get text from element: //p[@id='name']. Root cause: Cannot invoke "org.openqa.selenium.WebElement.getText()" because "element" is null
