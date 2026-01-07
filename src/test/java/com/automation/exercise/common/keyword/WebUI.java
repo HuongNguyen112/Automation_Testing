@@ -8,14 +8,20 @@ import org.openqa.selenium.WebElement;
 import org.openqa.selenium.chrome.ChromeDriver;
 import org.openqa.selenium.edge.EdgeDriver;
 import org.openqa.selenium.firefox.FirefoxDriver;
+import org.openqa.selenium.support.ui.ExpectedConditions;
+import org.openqa.selenium.support.ui.Select;
+import org.openqa.selenium.support.ui.Wait;
+import org.openqa.selenium.support.ui.WebDriverWait;
 import org.slf4j.LoggerFactory;
 import org.slf4j.Logger;
 
+import java.time.Duration;
 import java.util.List;
 
 public class WebUI {
     private static final Logger LOGGER = LoggerFactory.getLogger(WebUI.class);
     private WebDriver driver;
+    private final int DEFAULT_TIMEOUT = 30;
 
     public void openBrowser(String browser, String... url) {
         try {
@@ -146,12 +152,24 @@ public class WebUI {
     }
 
     public WebElement findWebElement(String locator) {
+        long startTime = 0;
+        long endTime = 0;
+        double totalTime = 0;
         try {
             LOGGER.info("Finding web element: {}", locator);
-            WebElement element = driver.findElement(By.xpath(locator));
+            //explicit wait
+            Wait<WebDriver> wait = new WebDriverWait(driver, Duration.ofSeconds(DEFAULT_TIMEOUT));
+            WebElement element = wait.until(ExpectedConditions.presenceOfElementLocated(findBy(locator)));
+            startTime = System.currentTimeMillis();
+            endTime = System.currentTimeMillis();
+            totalTime = (double) (endTime - startTime) / 1000;
+            // WebElement element = driver.findElement(By.xpath(locator));
             LOGGER.info("Found web element: {}", locator);
+            LOGGER.info("Time taken to find web element: {}", totalTime);
             return element;
         } catch (Exception e) {
+            endTime = System.currentTimeMillis();
+            totalTime = (double) (endTime - startTime) / 1000;
             LOGGER.error("Failed to find web element: {}. Root cause: {}", locator, e.getMessage());
         }
         return null;
@@ -206,6 +224,16 @@ public class WebUI {
         }
     }
 
+    public void click(WebElement webElement) {
+        try {
+            LOGGER.info("Clicking on element: {}", webElement);
+            webElement.click();
+            LOGGER.info("Clicked on element: {}", webElement);
+        } catch (Exception e) {
+            LOGGER.error("Failed to click on element: {}. Root cause: {}", webElement, e.getMessage());
+        }
+    }
+
     public void submit(String locator) {
         WebElement element = driver.findElement(findBy(locator));
         try {
@@ -229,6 +257,19 @@ public class WebUI {
         }
         return "";
     }
+
+    public String getText(WebElement webElement) {
+        try {
+            LOGGER.info("Getting text from element: {}", webElement);
+            String text = webElement.getText();
+            LOGGER.info("Getting text from element: {}. Root cause: {}", webElement, text);
+            return text;
+        } catch (Exception e) {
+            LOGGER.error("Failed to get text from element: {}. Root cause: {}", webElement, e.getMessage());
+        }
+        return "";
+    }
+
 
     public boolean verifyElementIsVisible(String locator) {
         WebElement element = findWebElement(locator);
@@ -299,8 +340,144 @@ public class WebUI {
             LOGGER.info("Found web elements: '{}'", locator);
             return elements;
         } catch (Exception e) {
-            LOGGER.info("Failed to find web elements: '{}', Root cause: {}", locator, e.getMessage());
+            LOGGER.error("Failed to find web elements: '{}', Root cause: {}", locator, e.getMessage());
         }
         return null;
     }
+
+    public boolean verifyElementEnabled(String locator) {
+        WebElement element = findWebElement(locator);
+        try {
+            LOGGER.info("Verifying element enabled: '{}'", locator);
+            boolean isEnabled = element.isEnabled();
+            if (isEnabled) {
+                LOGGER.info("Element enabled: '{}'", locator);
+                return true;
+            }
+            LOGGER.error("Element is not enabled: '{}'", locator);
+        } catch (Exception e) {
+            LOGGER.error("Failed to verify element enabled: '{}', Root cause: {}", locator, e.getMessage());
+        }
+        return false;
+    }
+
+    public boolean verifyElementDisabled(String locator) {
+        WebElement element = findWebElement(locator);
+        try {
+            LOGGER.info("Verifying element disabled: '{}'", locator);
+            boolean isEnabled = element.isEnabled();
+            if (!isEnabled) {
+                LOGGER.info("Element disabled: '{}'", locator);
+                return true;
+            }
+            LOGGER.error("Element is enabled: '{}'", locator);
+        } catch (Exception e) {
+            LOGGER.error("Failed to verify element disabled: {}, Root cause: {}", locator, e.getMessage());
+        }
+        return false;
+    }
+
+    public boolean verifyElementSelected(String locator) {
+        WebElement element = findWebElement(locator);
+        try {
+            LOGGER.info("Verifying element selected: '{}'", locator);
+            boolean isSelected = element.isSelected();
+            if (isSelected) {
+                LOGGER.info("Element selected '{}'", locator);
+                return true;
+            }
+            LOGGER.error("Element is not selected: '{}'", locator);
+        } catch (Exception e) {
+            LOGGER.error("Failed to verify element selected: {}, Root cause: {}", locator, e.getMessage());
+        }
+        return false;
+    }
+
+    public boolean verifyElementUnselected(String locator) {
+        WebElement element = findWebElement(locator);
+        try {
+            LOGGER.info("Verifying element unselected: '{}'", locator);
+            boolean isSelected = element.isSelected();
+            if (!isSelected) {
+                LOGGER.info("Element unselected: '{}'", locator);
+                return true;
+            }
+            LOGGER.error("Element is not selected: '{}'", locator);
+        } catch (Exception e) {
+            LOGGER.error("Failed to verify element unselected: {}, Root cause: {}", locator, e.getMessage());
+        }
+        return false;
+    }
+
+    public boolean waitForElementVisible(String locator, int... timeouts) {
+        int waitTime = timeouts.length > 0 ? timeouts[0] : DEFAULT_TIMEOUT;
+        try {
+            LOGGER.info("Waiting for element visibility: '{}'", locator);
+            WebDriverWait wait = new WebDriverWait(driver, Duration.ofSeconds(waitTime));
+            WebElement we = wait.until(ExpectedConditions.visibilityOfElementLocated(findBy(locator)));
+            if (we != null) {
+                LOGGER.info("Element visibility: '{}'", locator);
+                return true;
+            }
+            LOGGER.error("Element is not visible: '{}'", locator);
+        } catch (Exception e) {
+            LOGGER.error("waitForElementVisible: '{}', Root cause: {}", locator, e.getMessage());
+        }
+        return false;
+    }
+
+    public boolean waitForElementInvisible(String locator, int... timeouts) {
+        int waitTime = timeouts.length > 0 ? timeouts[0] : DEFAULT_TIMEOUT;
+        try {
+            LOGGER.info("Waiting for element invisible: '{}'", locator);
+            WebDriverWait wait = new WebDriverWait(driver, Duration.ofSeconds(waitTime));
+            boolean isinVisible = wait.until(ExpectedConditions.invisibilityOfElementLocated(findBy(locator)));
+            if (isinVisible) {
+                LOGGER.info("Element invisible: '{}'", locator);
+                return true;
+            }
+            LOGGER.error("Element is not visible: '{}'", locator);
+        } catch (Exception e) {
+            LOGGER.error("waitForElementInvisible: '{}', Root cause: {}", locator, e.getMessage());
+        }
+        return false;
+    }
+
+    public void selectOptionByIndex(int index, String locator) {
+        WebElement element = findWebElement(locator);
+        try {
+            LOGGER.info("Selecting option by index: '{}'", locator);
+            Select select = new Select(element);
+            select.selectByIndex(index);
+            LOGGER.info("Selected option by index: '{}'", locator);
+        } catch (Exception e) {
+            LOGGER.error("selectOptionByIndex: '{}', Root cause: {}", locator, e.getMessage());
+        }
+    }
+
+    public void selectOptionByValue(String value, String locator) {
+        WebElement element = findWebElement(locator);
+        try {
+            LOGGER.info("Selecting option by value: '{}'", locator);
+            Select select = new Select(element);
+            select.selectByValue(value);
+            LOGGER.info("Selected option by value: '{}'", locator);
+        } catch (Exception e) {
+            LOGGER.error("selectOptionByValue: '{}', Root cause: {}", locator, e.getMessage());
+        }
+    }
+
+    public void selectOptionByLabel(String text, String locator) {
+        WebElement element = findWebElement(locator);
+        try {
+            LOGGER.info("Selecting option by text: '{}'", locator);
+            Select select = new Select(element);
+            select.selectByVisibleText(text);
+            LOGGER.info("Selected option by text: '{}'", locator);
+        }catch (Exception e) {
+            LOGGER.error("selectOptionByText: '{}', Root cause: {}", locator, e.getMessage());
+        }
+    }
+
+
 }

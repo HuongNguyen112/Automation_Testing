@@ -1,8 +1,13 @@
 package com.automation.exercise.tests;
 
 import com.automation.exercise.common.keyword.WebUI;
+import org.openqa.selenium.WebElement;
 import org.testng.Assert;
+import org.testng.annotations.AfterMethod;
+import org.testng.annotations.BeforeMethod;
 import org.testng.annotations.Test;
+
+import java.util.List;
 
 public class KeywordsDemo {
 //    public static void main(String[] args) throws InterruptedException {
@@ -17,35 +22,44 @@ public class KeywordsDemo {
     private final String GURU_BANK_DEMO_URL = "http://demo.guru99.com/V4/index.php";
 
     private WebUI webUI;
+
     public KeywordsDemo() {
         webUI = new WebUI();
     }
+
+    @BeforeMethod
+    public void setup() {
+        webUI.openBrowser("chrome");
+    }
+
     @Test(enabled = false)
     public void testKeywords01() {
-        webUI.openBrowser("chrome", "https://dantri.com.vn/");
+        webUI.navigateToUrl("https://dantri.com.vn/");
         String actualTitle = webUI.getTitle();
         String expectedTitle = "";
         Assert.assertEquals(actualTitle, expectedTitle);
         Assert.assertTrue(webUI.verifyTitle("Tin tức Việt Nam và quốc tế nóng, nhanh, cập nhật 24h | Báo Dân trí"));
-        webUI.closeBrowser();
+        //webUI.closeBrowser();
     }
+
     @Test(enabled = false)
     public void testKeywords02() {
-        webUI.openBrowser("chrome");
+        //webUI.openBrowser("chrome");
         webUI.navigateToUrl("https://dantri.com.vn/");
         webUI.maximizeWindow();
         webUI.refresh();
         webUI.navigateToUrl("https://vnexpress.net");
         webUI.back();
         webUI.forward();
-        webUI.closeBrowser();
+        // webUI.closeBrowser();
     }
-    @Test
+
+    @Test(enabled = false)
     public void testKeywords03() {
-        webUI.openBrowser("chrome","https://demoqa.com/text-box");
+        webUI.navigateToUrl("https://demoqa.com/text-box");
         //webUI.maximizeWindow();
         String txtFullname = "id:userName";//"//input[@id='userName']"
-        webUI.type(txtFullname,"Lily");
+        webUI.type(txtFullname, "Lily");
         //webUI.delayInSeconds(5);
         String txtEmail = "id:userEmail"; //"//input[@id='userEmail']";
         webUI.type(txtEmail, "Lily@gmail.com");
@@ -62,8 +76,73 @@ public class KeywordsDemo {
         String lblFullname = "//p[@id='name']";
         String actualName = webUI.getText(lblFullname);
         Assert.assertEquals(actualName, ("Name:" + "Lily"));
-        webUI.closeBrowser();
+        //webUI.closeBrowser();
     }
 
+    @Test(enabled = false)
+    public void testKeywords04() {
+        goToCheckBoxDemo();
+        String lbnImpressive = "//label[@for='impressiveRadio']";
+        String rdoImpressive = "//input[@id='impressiveRadio']";
+        webUI.maximizeWindow();
+        Assert.assertTrue(webUI.verifyElementIsNotVisible(rdoImpressive));
+        webUI.click(lbnImpressive);
+        webUI.delayInSeconds(3);
+    }
+
+    @Test(enabled = false)
+    public void testKeywords05() {
+        webUI.navigateToUrl("https://demoqa.com/select-menu");
+        webUI.maximizeWindow();
+        String ddlColors = "id:oldSelectMenu";
+        webUI.selectOptionByIndex(1, ddlColors);
+        webUI.delayInSeconds(5);
+        webUI.selectOptionByValue("2", ddlColors);
+        webUI.delayInSeconds(5);
+        webUI.selectOptionByLabel("Voilet", ddlColors);
+        webUI.delayInSeconds(5);
+    }
+
+    @Test
+    public void testKeywords06() {
+        webUI.navigateToUrl("https://demoqa.com/select-menu");
+        webUI.maximizeWindow();
+        clickGroupTextBox();
+        webUI.delayInSeconds(5);
+        selectGroup("Group 1, option 2");
+        Assert.assertTrue(shouldShowSelectedGroupNameInGroupTextBox("Group 1, option 2"));
+    }
+
+    public void clickGroupTextBox(){
+        String txtGroups = "//div[@id='withOptGroup']";
+        webUI.click(txtGroups);
+    }
+    public void selectGroup(String groupName) {
+        String ddlGroups = "//div[starts-with(@id,'react-select-') and contains(@id,'option')]";
+        //webUI.click(ddlGroups);
+        webUI.delayInSeconds(5);
+        List<WebElement> ddlGroupOptions = webUI.findWebElements(ddlGroups);
+        for(WebElement option : ddlGroupOptions) {
+            String actualOptionText = webUI.getText(option);
+            if(actualOptionText.equals(groupName)) {
+                webUI.click(option);
+                break;
+            }
+        }
+    }
+
+    public boolean shouldShowSelectedGroupNameInGroupTextBox(String groupName) {
+        String ddlGroups = "//div[contains(@class,'singleValue')]";
+        return webUI.verifyElementText(ddlGroups, groupName);
+    }
+    public void goToCheckBoxDemo() {
+        webUI.navigateToUrl("https://demoqa.com/radio-button");
+        webUI.maximizeWindow();
+    }
+
+    @AfterMethod
+    public void tearDown() {
+        webUI.closeBrowser();
+    }
 
 }
