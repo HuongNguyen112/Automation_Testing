@@ -2,9 +2,7 @@ package com.automation.exercise.common.keyword;
 
 import io.github.bonigarcia.wdm.WebDriverManager;
 import org.apache.commons.lang3.StringUtils;
-import org.openqa.selenium.By;
-import org.openqa.selenium.WebDriver;
-import org.openqa.selenium.WebElement;
+import org.openqa.selenium.*;
 import org.openqa.selenium.chrome.ChromeDriver;
 import org.openqa.selenium.edge.EdgeDriver;
 import org.openqa.selenium.firefox.FirefoxDriver;
@@ -16,7 +14,9 @@ import org.slf4j.LoggerFactory;
 import org.slf4j.Logger;
 
 import java.time.Duration;
+import java.util.Iterator;
 import java.util.List;
+import java.util.Set;
 
 public class WebUI {
     private static final Logger LOGGER = LoggerFactory.getLogger(WebUI.class);
@@ -206,6 +206,7 @@ public class WebUI {
         WebElement element = driver.findElement(findBy(locator));
         try {
             LOGGER.info("Sending keys to element: {}", locator);
+            element.clear();
             element.sendKeys(text);
             LOGGER.info("Sending keys to element: {}", locator);
         } catch (Exception e) {
@@ -474,10 +475,215 @@ public class WebUI {
             Select select = new Select(element);
             select.selectByVisibleText(text);
             LOGGER.info("Selected option by text: '{}'", locator);
-        }catch (Exception e) {
+        } catch (Exception e) {
             LOGGER.error("selectOptionByText: '{}', Root cause: {}", locator, e.getMessage());
         }
     }
+
+    public void switchToWindowByIndex(int index) {
+        try {
+            LOGGER.info("Switching to window by index: '{}'", index);
+            Set<String> windowHandles = driver.getWindowHandles();
+            Iterator<String> iterator = windowHandles.iterator();
+            int count = 0;
+            while (iterator.hasNext()) {
+                String windowHandle = iterator.next();
+                if (count == index) {
+                    driver.switchTo().window(windowHandle);
+                    LOGGER.info("Switching to window by index: '{}'", windowHandle);
+                    return;
+                }
+                count++;
+            }
+
+        } catch (Exception e) {
+            LOGGER.error("switchToWindowByIndex: '{}', Root cause: {}", index, e.getMessage());
+        }
+    }
+
+    public void closeWindowByIndex(int index) {
+        try {
+            LOGGER.info("Closing window by index: '{}'", index);
+            Set<String> windowHandles = driver.getWindowHandles();
+            Iterator<String> iterator = windowHandles.iterator();
+            while (iterator.hasNext()) {
+                String windowHandle = iterator.next();
+                if (index == index) {
+                    driver.close();
+                    LOGGER.info("Closing window by index: '{}'", windowHandle);
+                }
+            }
+        } catch (Exception e) {
+            LOGGER.error("closeWindowByIndex: '{}', Root cause: {}", index, e.getMessage());
+        }
+    }
+
+    public void closeWindowByUrl(String url) {
+        try {
+            LOGGER.info("Closing window by url: '{}'", url);
+            Set<String> windowHandles = driver.getWindowHandles();
+            Iterator<String> iterator = windowHandles.iterator();
+            while (iterator.hasNext()) {
+                String windowHandle = iterator.next();
+                driver.switchTo().window(windowHandle);
+                if (driver.getCurrentUrl().equals(url)) {
+                    driver.close();
+                    LOGGER.info("Closing window by url: '{}'", url);
+                }
+            }
+        } catch (Exception e) {
+            LOGGER.error("closeWindowByUrl: '{}', Root cause: {}", url, e.getMessage());
+        }
+    }
+
+    public void switchToWindowByTitle(String title) {
+        try {
+            LOGGER.info("Switching to window by title: '{}'", title);
+            Set<String> windowHandles = driver.getWindowHandles();
+            Iterator<String> iterator = windowHandles.iterator();
+            while (iterator.hasNext()) {
+                String windowHandle = iterator.next();
+                if (windowHandles.contains(title)) {
+                    driver.switchTo().window(windowHandle);
+                }
+            }
+        } catch (Exception e) {
+            LOGGER.error("switchToWindowByTitle: '{}', Root cause: {}", title, e.getMessage());
+        }
+    }
+
+    public void switchToWindowByUrl(String url) {
+        try {
+            LOGGER.info("Switching to window by url: '{}'", url);
+            Set<String> windowHandles = driver.getWindowHandles();
+            Iterator<String> iterator = windowHandles.iterator();
+            while (iterator.hasNext()) {
+                String windowHandle = iterator.next();
+                if (windowHandles.contains(url)) {
+                    driver.switchTo().window(windowHandle);
+                }
+            }
+
+        } catch (Exception e) {
+            LOGGER.error("switchToWindowByUrl: '{}', Root cause: {}", url, e.getMessage());
+        }
+    }
+
+    public void acceptAlert() {
+        try {
+            LOGGER.info("Accepting alert");
+            driver.switchTo().alert();
+            LOGGER.info("Accepting alert");
+        } catch (Exception e) {
+            LOGGER.error("acceptAlert: '{}', Root cause: {}", e.getMessage(), e.getMessage());
+        }
+    }
+
+    public void dismissAlert() {
+        try {
+            LOGGER.info("Dismissing alert");
+            driver.switchTo().alert().dismiss();
+            LOGGER.info("Dismissing alert");
+        } catch (Exception e) {
+            LOGGER.error("dismissAlert: '{}', Root cause: {}", e.getMessage(), e.getMessage());
+        }
+    }
+
+    public void getTextOnAlert() {
+        try {
+            LOGGER.info("getTextOnAlert");
+            driver.switchTo().alert().getText();
+            LOGGER.info("getTextOnAlert");
+        } catch (Exception e) {
+            LOGGER.error("getTextOnAlert: '{}', Root cause: {}", e.getMessage(), e.getMessage());
+        }
+    }
+
+    public void sendKeysOnAlert(String text) {
+        try {
+            LOGGER.info("sendKeysOnAlert");
+            driver.switchTo().alert().sendKeys(text);
+            LOGGER.info("sendKeysOnAlert");
+        } catch (Exception e) {
+            LOGGER.error("sendKeysOnAlert: '{}', Root cause: {}", text, e.getMessage());
+        }
+    }
+
+    public boolean waitForAlertVisible() {
+        try {
+            LOGGER.info("waitForAlertVisible");
+            WebDriverWait wait = new WebDriverWait(driver, Duration.ofSeconds(DEFAULT_TIMEOUT));
+            Alert alert = wait.until(ExpectedConditions.alertIsPresent());
+            if (alert != null) {
+                LOGGER.info("waitForAlertVisible");
+                return true;
+            }
+            LOGGER.error("waitForAlertVisible: Alert not present");
+        } catch (Exception e) {
+            LOGGER.error("waitForAlertVisible: '{}', Root cause: {}", e.getMessage(), e.getMessage());
+        }
+        return false;
+    }
+
+    public boolean waitForAlertVisible(int... timeOut) {
+        int waitTime = timeOut.length > 0 ? timeOut[0] : DEFAULT_TIMEOUT;
+        try {
+            LOGGER.info("waitForAlertVisible");
+            WebDriverWait wait = new WebDriverWait(driver, Duration.ofSeconds(DEFAULT_TIMEOUT));
+            Alert alert = wait.until(ExpectedConditions.alertIsPresent());
+            if (alert != null) {
+                LOGGER.info("waitForAlertVisible");
+                return true;
+            }
+        } catch (Exception e) {
+            LOGGER.error("waitForAlertVisible: '{}', Root cause: {}", e.getMessage(), e.getMessage());
+        }
+        return false;
+    }
+    public void switchToIframe(String locator){
+        WebElement element = findWebElement(locator);
+        try {
+            LOGGER.info("switchToIframe: '{}'", locator);
+            driver.switchTo().frame(element);
+            LOGGER.info("switchToIframe: '{}'", locator);
+        }catch (Exception e){
+            LOGGER.error("switchToIframe: '{}', Root cause: {}", locator, e.getMessage());
+        }
+    }
+
+    public void press_CTRL_A(String locator){
+        WebElement element = findWebElement(locator);
+        try {
+            LOGGER.info("pressing ctrl A on web element by locator: '{}'", locator);
+            element.sendKeys(Keys.chord(Keys.CONTROL, "a"));
+            LOGGER.info("pressed CTRL A on web element by locator: '{}'", locator);
+        }catch (Exception e){
+            LOGGER.error("Failed to press CTRL A: '{}', Root cause: {}", locator, e.getMessage());
+        }
+    }
+
+    public void copy(String locator){
+        WebElement element = findWebElement(locator);
+        try {
+            LOGGER.info("pressing ctrl C on web element by locator: '{}'", locator);
+            element.sendKeys(Keys.chord(Keys.CONTROL, "a", "c"));
+            LOGGER.info("pressed CTRL C on web element by locator: '{}'", locator);
+        }catch (Exception e){
+            LOGGER.error("Failed to press CTRL C: '{}', Root cause: {}", locator, e.getMessage());
+        }
+    }
+
+    public void patse(String locator){
+        WebElement element = findWebElement(locator);
+        try {
+            LOGGER.info("pressing ctrl V on web element by locator: '{}'", locator);
+            element.sendKeys(Keys.chord(Keys.CONTROL, "v"));
+            LOGGER.info("pressed ctrl V on web element by locator: '{}'", locator);
+        }catch (Exception e){
+            LOGGER.error("Failed to press ctrl V: '{}', Root cause: {}", locator, e.getMessage());
+        }
+    }
+
 
 
 }

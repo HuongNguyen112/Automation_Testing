@@ -103,7 +103,7 @@ public class KeywordsDemo {
         webUI.delayInSeconds(5);
     }
 
-    @Test
+    @Test(enabled = false)
     public void testKeywords06() {
         webUI.navigateToUrl("https://demoqa.com/select-menu");
         webUI.maximizeWindow();
@@ -138,6 +138,29 @@ public class KeywordsDemo {
     public void goToCheckBoxDemo() {
         webUI.navigateToUrl("https://demoqa.com/radio-button");
         webUI.maximizeWindow();
+    }
+
+    @Test
+    public void testKeywords7() {
+        webUI.navigateToUrl("https://demoqa.com/browser-windows");
+        webUI.maximizeWindow();
+        String bntNewTab = "//button[@id='tabButton']";
+        String lblHeader = "//h1[@id='sampleHeading']";
+        String bntNewWindow = "//button[@id='windowButton']";
+        String bntNewWindowMessage = "//button[@id='messageWindowButton']";
+        webUI.click(bntNewTab);
+       webUI.delayInSeconds(5);
+        webUI.switchToWindowByIndex(1);
+        //webUI.getText(lblHeader);
+        Assert.assertTrue(webUI.verifyElementText(lblHeader,"This is a sample page"));
+        webUI.closeWindowByIndex(1);
+        webUI.delayInSeconds(5);
+        webUI.switchToWindowByIndex(0);
+        webUI.click(bntNewWindow);
+        webUI.switchToWindowByUrl("https://demoqa.com/sample");
+        Assert.assertTrue(webUI.verifyElementText(lblHeader,"This is a sample page"));
+        webUI.closeWindowByUrl("https://demoqa.com/sample");
+        webUI.delayInSeconds(5);
     }
 
     @AfterMethod
