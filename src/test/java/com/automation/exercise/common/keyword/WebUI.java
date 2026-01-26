@@ -6,6 +6,7 @@ import org.openqa.selenium.*;
 import org.openqa.selenium.chrome.ChromeDriver;
 import org.openqa.selenium.edge.EdgeDriver;
 import org.openqa.selenium.firefox.FirefoxDriver;
+import org.openqa.selenium.interactions.Actions;
 import org.openqa.selenium.support.ui.ExpectedConditions;
 import org.openqa.selenium.support.ui.Select;
 import org.openqa.selenium.support.ui.Wait;
@@ -640,49 +641,161 @@ public class WebUI {
         }
         return false;
     }
-    public void switchToIframe(String locator){
+
+    public void switchToIframe(String locator) {
         WebElement element = findWebElement(locator);
         try {
             LOGGER.info("switchToIframe: '{}'", locator);
             driver.switchTo().frame(element);
             LOGGER.info("switchToIframe: '{}'", locator);
-        }catch (Exception e){
+        } catch (Exception e) {
             LOGGER.error("switchToIframe: '{}', Root cause: {}", locator, e.getMessage());
         }
     }
 
-    public void press_CTRL_A(String locator){
+    public void press_CTRL_A(String locator) {
         WebElement element = findWebElement(locator);
+        String osName = System.getProperty("os.name");
         try {
-            LOGGER.info("pressing ctrl A on web element by locator: '{}'", locator);
-            element.sendKeys(Keys.chord(Keys.CONTROL, "a"));
-            LOGGER.info("pressed CTRL A on web element by locator: '{}'", locator);
-        }catch (Exception e){
+            LOGGER.info("pressing ctrl A on web element located by: '{}'", locator);
+            // element.sendKeys(Keys.chord(Keys.CONTROL, "a"));
+            if (osName.toLowerCase().contains("mac")) {
+                element.sendKeys(Keys.chord(Keys.COMMAND, "a"));
+            } else {
+                element.sendKeys(Keys.chord(Keys.CONTROL, "a"));
+            }
+            LOGGER.info("pressed CTRL A on web element located by: '{}'", locator);
+        } catch (Exception e) {
             LOGGER.error("Failed to press CTRL A: '{}', Root cause: {}", locator, e.getMessage());
         }
     }
 
-    public void copy(String locator){
+    public void copy(String locator) {
         WebElement element = findWebElement(locator);
+        String osName = System.getProperty("os.name");
         try {
-            LOGGER.info("pressing ctrl C on web element by locator: '{}'", locator);
-            element.sendKeys(Keys.chord(Keys.CONTROL, "a", "c"));
-            LOGGER.info("pressed CTRL C on web element by locator: '{}'", locator);
-        }catch (Exception e){
+            LOGGER.info("pressing ctrl C on web element located by: '{}'", locator);
+//            Actions actions = new Actions(driver);
+//            Action action = actions.moveToElement(element).click().keyDown(Keys.CONTROL).keyDown("a").keyUp("a").keyDown("c").keyUp("c").keyUp(Keys.CONTROL).build();
+//            action.perform();
+            //element.sendKeys(Keys.chord(Keys.CONTROL, "a", "c"));
+            if (osName.toLowerCase().contains("mac")) {
+                element.sendKeys(Keys.chord(Keys.COMMAND, "c"));
+            } else {
+                element.sendKeys(Keys.chord(Keys.CONTROL, "c"));
+            }
+            LOGGER.info("pressed CTRL C on web element located by: '{}'", locator);
+        } catch (Exception e) {
             LOGGER.error("Failed to press CTRL C: '{}', Root cause: {}", locator, e.getMessage());
         }
     }
 
-    public void patse(String locator){
+    public void paste(String locator) {
         WebElement element = findWebElement(locator);
+        String osName = System.getProperty("os.name");
         try {
-            LOGGER.info("pressing ctrl V on web element by locator: '{}'", locator);
-            element.sendKeys(Keys.chord(Keys.CONTROL, "v"));
-            LOGGER.info("pressed ctrl V on web element by locator: '{}'", locator);
-        }catch (Exception e){
+            LOGGER.info("pressing ctrl V on web element located by: '{}'", locator);
+            //element.sendKeys(Keys.chord(Keys.CONTROL, "v"));
+            if (osName.toLowerCase().contains("mac")) {
+                element.sendKeys(Keys.chord(Keys.COMMAND, "v"));
+            } else {
+                element.sendKeys(Keys.chord(Keys.CONTROL, "v"));
+            }
+            LOGGER.info("pressed ctrl V on web element located by: '{}'", locator);
+        } catch (Exception e) {
             LOGGER.error("Failed to press ctrl V: '{}', Root cause: {}", locator, e.getMessage());
         }
     }
+
+    public void mouseOver(String locator) {
+        WebElement element = findWebElement(locator);
+        try {
+            LOGGER.info("mouseOver on web element located by: '{}'", locator);
+            Actions action = new Actions(driver);
+            action.moveToElement(element).build().perform();
+            LOGGER.info("mouseOver on web element located by: '{}'", locator);
+        } catch (Exception e) {
+            LOGGER.error("Failed to mouseOver: '{}', Root cause: {}", locator, e.getMessage());
+        }
+    }
+
+    public void clickOffset(String locator, int xOffset, int yOffset) {
+        WebElement element = findWebElement(locator);
+        try {
+            LOGGER.info("clicking Offset on web element located by: {} with offset x: {} and y:{}", locator, xOffset, yOffset);
+            Actions action = new Actions(driver);
+            action.moveToElement(element, xOffset, yOffset).build().perform();
+            LOGGER.info("clicked Offset on web element located by:  {} with offset x: {} and y:{}", locator, xOffset, yOffset);
+        } catch (Exception e) {
+            LOGGER.error("Failed to click Offset: '{}', Root cause: {}", locator, e.getMessage());
+        }
+    }
+
+    public void dragAndDrop(String sourceLocator, String targetLocator) {
+        WebElement sourceElement = findWebElement(sourceLocator);
+        WebElement targetElement = findWebElement(targetLocator);
+        try {
+            LOGGER.info("dragging And Dropping on web element located by: {} to web element located by {}", sourceLocator, targetLocator);
+            Actions action = new Actions(driver);
+            action.dragAndDrop(sourceElement, targetElement).build().perform();
+            LOGGER.info("dragAndDrop on web element located by: {} to web element located by {}", sourceLocator, targetLocator);
+        } catch (Exception e) {
+            LOGGER.error("Failed to dragAndDrop: '{}', Root cause: {}", sourceLocator, e.getMessage());
+        }
+    }
+
+    public void enhancedClick(String locator) {
+        WebElement element = findWebElement(locator);
+        JavascriptExecutor js = (JavascriptExecutor) driver;
+        try {
+            LOGGER.info("clicking using JavaScript on web element located by: {}", locator);
+            js.executeScript("arguments[0].click();", element);
+            LOGGER.info("clicked using JavaScript on web element located by: {}", locator);
+        } catch (Exception e) {
+            LOGGER.error("Failed to javaScriptClick: '{}', Root cause: {}", locator, e.getMessage());
+        }
+    }
+
+    public void scrollIntoView(String locator) {
+        WebElement element = findWebElement(locator);
+        JavascriptExecutor js = (JavascriptExecutor) driver;
+        try {
+            LOGGER.info("scrolling into view on web element located by: {}", locator);
+            js.executeScript("arguments[0].scrollIntoView(true);", element);
+            LOGGER.info("scrolling into view on web element located by: {}", locator);
+        } catch (Exception e) {
+            LOGGER.error("Failed to scroll into: '{}', Root cause: {}", locator, e.getMessage());
+        }
+    }
+
+    public void scrollToElementAtCenterOfPage(String locator) {
+        WebElement element = findWebElement(locator);
+        JavascriptExecutor js = (JavascriptExecutor) driver;
+        try {
+            LOGGER.info("scrolling into view on web element located by: '{}' at the center of page", locator);
+            int xOffset = element.getLocation().getX();
+            int yOffset = element.getLocation().getY();
+            int height = driver.manage().window().getSize().getHeight();
+            js.executeScript("window.scrollTo(" + xOffset + ", " + (yOffset - height / 2) + ");");
+            LOGGER.info("Scrolled into view on web element located by: '{}' at the center of page", locator);
+        } catch (Exception e) {
+            LOGGER.error("Failed to scroll into view on web element located by: '{}' at the center of page. Root cause: {}", locator, e.getMessage());
+        }
+    }
+
+    public Object executeJavascript(String script, Object... args) {
+        try {
+            LOGGER.info("Executing script: {}", script);
+            JavascriptExecutor js = (JavascriptExecutor) driver;
+            Object returnValue = js.executeScript(script, args);
+            LOGGER.info("Executed script: {}", script);
+            return returnValue;
+        } catch (Exception e) {
+            LOGGER.error("Failed to execute script: '{}', Root cause: {}", script, e.getMessage());
+        }
+        return null;
+    }
+
 
 
 

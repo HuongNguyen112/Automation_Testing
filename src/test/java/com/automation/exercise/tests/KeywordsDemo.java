@@ -140,8 +140,8 @@ public class KeywordsDemo {
         webUI.maximizeWindow();
     }
 
-    @Test
-    public void testKeywords7() {
+    @Test(enabled = false)
+    public void testKeywords07() {
         webUI.navigateToUrl("https://demoqa.com/browser-windows");
         webUI.maximizeWindow();
         String bntNewTab = "//button[@id='tabButton']";
@@ -162,6 +162,60 @@ public class KeywordsDemo {
         webUI.closeWindowByUrl("https://demoqa.com/sample");
         webUI.delayInSeconds(5);
     }
+
+    @Test(enabled = false)
+    public void testKeywords08() {
+        webUI.navigateToUrl("https://demoqa.com/text-box");
+        webUI.maximizeWindow();
+        String txtFulname = "//input[@id='userName']";
+        String txtEmail = "//input[@id='userEmail']";
+        webUI.type(txtFulname, "Lily Nguyen");
+        webUI.press_CTRL_A(txtFulname);
+        webUI.delayInSeconds(5);
+        webUI.copy(txtFulname);
+        webUI.paste(txtEmail);
+        webUI.delayInSeconds(5);
+        webUI.navigateToUrl("https://demoqa.com/tool-tips");
+        webUI.mouseOver("//button[@id='toolTipButton']");
+        webUI.delayInSeconds(5);
+    }
+
+    @Test(enabled = false)
+    public void testKeywords09() {
+        webUI.navigateToUrl("https://demoqa.com/text-box");
+        webUI.maximizeWindow();
+        String txtFullname = "id:userName";//"//input[@id='userName']"
+        webUI.type(txtFullname, "Lily");
+        //webUI.delayInSeconds(5);
+        String txtEmail = "id:userEmail"; //"//input[@id='userEmail']";
+        webUI.type(txtEmail, "Lily@gmail.com");
+        //webUI.delayInSeconds(5);
+        String txtCurrentAddress = "//textarea[@id='currentAddress']";
+        webUI.type(txtCurrentAddress, "Ha Noi");
+        //webUI.delayInSeconds(5);
+        String txtPermanentAddress = "//textarea[@id='permanentAddress']";
+        webUI.type(txtPermanentAddress, "Ha Noi");
+        //webUI.delayInSeconds(5);
+        String btnSubmit = "//button[@id='submit']";
+        webUI.enhancedClick(btnSubmit);
+        webUI.delayInSeconds(5);
+        String lblFullname = "//p[@id='name']";
+        String actualName = webUI.getText(lblFullname);
+        Assert.assertEquals(actualName, ("Name:" + "Lily"));
+    }
+
+    @Test
+    public void testKeywords10() {
+        webUI.navigateToUrl("https://www.browserstack.com/guide/selenium-scroll-tutorial");
+        webUI.maximizeWindow();
+        String btnRunSelenium = "//a[text()='Run Selenium Tests on Real Devices']";
+        webUI.scrollToElementAtCenterOfPage(btnRunSelenium);
+        webUI.delayInSeconds(5);
+        webUI.enhancedClick(btnRunSelenium);
+    }
+
+
+
 
     @AfterMethod
     public void tearDown() {
