@@ -3,9 +3,8 @@ package com.automation.exercise.tests;
 import com.automation.exercise.common.keyword.WebUI;
 import org.openqa.selenium.WebElement;
 import org.testng.Assert;
-import org.testng.annotations.AfterTest;
-import org.testng.annotations.BeforeTest;
-import org.testng.annotations.Test;
+import org.testng.annotations.*;
+import org.testng.log4testng.Logger;
 
 import java.util.List;
 
@@ -13,6 +12,7 @@ public class UserTest {
     private WebUI webUI;
     private final String BROWSER = "Chrome";
     private final String URL = "https://demoqa.com/webtables";
+    private final Logger logger = Logger.getLogger(UserTest.class);
 
     private final String BTN_ADD = "//button[@id='addNewRecordButton']";
     private final String REGISTRATION_FORM_POPUP_TXT_FIRST_NAME = "//form[@id='userForm']//input[@id='firstName']";
@@ -37,6 +37,11 @@ public class UserTest {
         webUI = new WebUI();
         webUI.openBrowser(BROWSER, URL);
         webUI.maximizeWindow();
+    }
+
+    @BeforeMethod
+    public void beforeMethod() {
+        logger.info("================================ Start method =======================================");
     }
 
     private void clickAddButton() {
@@ -196,7 +201,7 @@ public class UserTest {
     }
 
     @Test
-    public void US002_Edit_a_user() {
+    public void US002_Edit_a_user_successfully() {
         editExistingUser("lily@gmail.com", "Huong", "Pham", "huong@gmail.com", "24", "2000", "PM");
         Assert.assertTrue(shouldShowFirstName("Huong"));
         Assert.assertTrue(shouldShowLastName("Pham"));
@@ -207,9 +212,14 @@ public class UserTest {
     }
 
     @Test
-    public void US003_Delete_a_user() {
+    public void US003_Delete_a_user_successfully() {
         clickDeleteButton("huong@gmail.com");
         Assert.assertFalse(shouldShowFirstName("Huong"));
+    }
+
+    @AfterMethod
+    public void tearDown() {
+        logger.info("================================== Tear down =================================");
     }
 
     @AfterTest
@@ -217,4 +227,3 @@ public class UserTest {
         webUI.closeBrowser();
     }
 }
-//1h21'

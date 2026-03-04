@@ -204,7 +204,8 @@ public class WebUI {
     }
 
     public void type(String locator, String text) {
-        WebElement element = driver.findElement(findBy(locator));
+        WebDriverWait wait = new WebDriverWait(driver, Duration.ofSeconds(10));
+        WebElement element = wait.until(ExpectedConditions.visibilityOfElementLocated(findBy(locator)));
         try {
             LOGGER.info("Sending keys to element: {}", locator);
             element.clear();
@@ -219,6 +220,8 @@ public class WebUI {
         WebElement element = driver.findElement(findBy(locator));
         try {
             LOGGER.info("Clicking on element: {}", locator);
+            WebDriverWait wait = new WebDriverWait(driver, Duration.ofSeconds(DEFAULT_TIMEOUT));
+            element = wait.until(ExpectedConditions.elementToBeClickable(element));
             element.click();
             LOGGER.info("Clicked on element: {}", locator);
         } catch (Exception e) {
@@ -731,6 +734,17 @@ public class WebUI {
         }
     }
 
+    public void clickOffset(WebElement element, int xOffset, int yOffset) {
+        try {
+            LOGGER.info("clicking Offset on web element located by: {} with offset x: {} and y:{}", element, xOffset, yOffset);
+            Actions action = new Actions(driver);
+            action.moveToElement(element, xOffset, yOffset).build().perform();
+            LOGGER.info("clicked Offset on web element located by:  {} with offset x: {} and y:{}", element, xOffset, yOffset);
+        } catch (Exception e) {
+            LOGGER.error("Failed to click Offset: '{}', Root cause: {}", element, e.getMessage());
+        }
+    }
+
     public void dragAndDrop(String sourceLocator, String targetLocator) {
         WebElement sourceElement = findWebElement(sourceLocator);
         WebElement targetElement = findWebElement(targetLocator);
@@ -756,6 +770,17 @@ public class WebUI {
         }
     }
 
+    public void enhancedClick(WebElement element) {
+        JavascriptExecutor js = (JavascriptExecutor) driver;
+        try {
+            LOGGER.info("Clicking using JavaScript on web element: {}", element);
+            js.executeScript("arguments[0].click();", element);
+            LOGGER.info("Clicked using JavaScript on web element: {}", element);
+        } catch (Exception e) {
+            LOGGER.error("Failed to javaScriptClick on element: '{}', Root cause: {}", element, e.getMessage());
+        }
+    }
+
     public void scrollIntoView(String locator) {
         WebElement element = findWebElement(locator);
         JavascriptExecutor js = (JavascriptExecutor) driver;
@@ -765,6 +790,17 @@ public class WebUI {
             LOGGER.info("scrolling into view on web element located by: {}", locator);
         } catch (Exception e) {
             LOGGER.error("Failed to scroll into: '{}', Root cause: {}", locator, e.getMessage());
+        }
+    }
+
+    public void scrollIntoView(WebElement webElement) {
+        JavascriptExecutor js = (JavascriptExecutor) driver;
+        try {
+            LOGGER.info("scrolling into view on web element located by: {}", webElement);
+            js.executeScript("arguments[0].scrollIntoView(true);", webElement);
+            LOGGER.info("scrolling into view on web element located by: {}", webElement);
+        } catch (Exception e) {
+            LOGGER.error("Failed to scroll into: '{}', Root cause: {}", webElement, e.getMessage());
         }
     }
 

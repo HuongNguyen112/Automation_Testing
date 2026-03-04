@@ -1,0 +1,7 @@
+name: User Test Suite
+threadCount: 2
+tests:
+  - name: Users Test
+    parameters: { browser: Chrome, url: https://demoqa.com/webtables}
+    classes:
+      - name: com.automation.exercise.tests.POM_UserTest
