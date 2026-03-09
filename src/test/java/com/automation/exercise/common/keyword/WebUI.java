@@ -1,6 +1,7 @@
 package com.automation.exercise.common.keyword;
 
 import io.github.bonigarcia.wdm.WebDriverManager;
+import io.qameta.allure.Attachment;
 import org.apache.commons.lang3.StringUtils;
 import org.openqa.selenium.*;
 import org.openqa.selenium.chrome.ChromeDriver;
@@ -205,7 +206,10 @@ public class WebUI {
 
     public void type(String locator, String text) {
         WebDriverWait wait = new WebDriverWait(driver, Duration.ofSeconds(10));
-        WebElement element = wait.until(ExpectedConditions.visibilityOfElementLocated(findBy(locator)));
+        WebElement element = wait.until(
+                ExpectedConditions.presenceOfElementLocated(findBy(locator))
+        );
+        wait.until(ExpectedConditions.elementToBeClickable(element));
         try {
             LOGGER.info("Sending keys to element: {}", locator);
             element.clear();
@@ -832,7 +836,63 @@ public class WebUI {
         return null;
     }
 
+    @Attachment(value =  "Page Screenshot", type = "image/png")
+    public byte[] takeScreenshot() {
+        try {
+            LOGGER.info("Taking screenshot");
+            byte[] image = ((TakesScreenshot) driver).getScreenshotAs(OutputType.BYTES);
+            if (image != null) {
+                LOGGER.info("Taking screenshot successful");
+                return image;
+            }
+            LOGGER.info("Taking screenshot failed");
+        } catch (Exception e) {
+            LOGGER.error("Failed to take screenshot: '{}', Root cause: {}", e.getMessage(), e.getMessage());
+        }
+        return null;
+    }
 
+    @Attachment(value =  "Page Screenshot", type = "image/png")
+    public byte[] takeScreenSHotAndHighlight(String locator) {
+        WebElement element = findWebElement(locator);
+        try {
+            LOGGER.info("Taking screenshot");
+            String originalStyle = element.getAttribute("style");
+            JavascriptExecutor js = (JavascriptExecutor) driver;
+            js.executeScript("arguments[0].setAttribute('style', 'border: 2px solid red;')", element);
+            byte[] image = ((TakesScreenshot) driver).getScreenshotAs(OutputType.BYTES);
+            js.executeScript("arguments[0].setAttribute('style', 'border: 2px solid red;')", element, originalStyle);
+            if (image != null) {
+                LOGGER.info("Taking screenshot successful");
+                return image;
+            }
+            LOGGER.info("Taking screenshot failed");
+        } catch (Exception e) {
+            LOGGER.error("Failed to take screenshot: '{}', Root cause: {}", e.getMessage(), e.getMessage());
+        }
+        return null;
+    }
 
+    @Attachment(value =  "Page Screenshot", type = "image/png")
+    public byte[] takeScreenSHotAndHighlight(WebElement element) {
+        try {
+            LOGGER.info("Taking screenshot");
+            String originalStyle = element.getAttribute("style");
+            JavascriptExecutor js = (JavascriptExecutor) driver;
+            js.executeScript("arguments[0].setAttribute('style', 'border: 2px solid red;')", element);
+            delayInSeconds(2);
+            byte[] image = ((TakesScreenshot) driver).getScreenshotAs(OutputType.BYTES);
+            js.executeScript("arguments[0].setAttribute('style', 'border: 2px solid red;')", element, originalStyle);
+            delayInSeconds(3);
+            if (image != null) {
+                LOGGER.info("Taking screenshot successful");
+                return image;
+            }
+            LOGGER.info("Taking screenshot failed");
+        } catch (Exception e) {
+            LOGGER.error("Failed to take screenshot: '{}', Root cause: {}", e.getMessage(), e.getMessage());
+        }
+        return null;
+    }
 
 }

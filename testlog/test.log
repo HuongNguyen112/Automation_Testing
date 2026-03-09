@@ -1,130 +1,336 @@
-DEBUG | 2026-03-01 11:49:18 | [main] testng.log4testng.Logger (Logger.java:debug:82) - suiteXmlPath: "C:\Users\NGHIA\OneDrive\Documents\AutoRelearn\Automation_Testing\src\test\resources\testsuites\UsersTestSuites.yaml"
-INFO  | 2026-03-01 11:49:18 | [main] testng.log4testng.Logger (Logger.java:info:112) - [TestNG] Running:
+DEBUG | 2026-03-07 21:24:27 | [main] testng.log4testng.Logger (Logger.java:debug:82) - suiteXmlPath: "C:\Users\NGHIA\OneDrive\Documents\AutoRelearn\Automation_Testing\src\test\resources\testsuites\UsersTestSuites.yaml"
+INFO  | 2026-03-07 21:24:32 | [main] testng.log4testng.Logger (Logger.java:info:112) - [TestNG] Running:
   C:\Users\NGHIA\OneDrive\Documents\AutoRelearn\Automation_Testing\src\test\resources\testsuites\UsersTestSuites.yaml
 
-INFO  | 2026-03-01 11:49:18 | [main] testng.log4testng.Logger (Logger.java:info:112) - ===================Before Test==================
-INFO  | 2026-03-01 11:49:18 | [main] common.keyword.WebUI (WebUI.java:openBrowser:29) - Opening browser: CHROME
-DEBUG | 2026-03-01 11:49:18 | [main] bonigarcia.wdm.WebDriverManager (WebDriverManager.java:<init>:229) - Using WebDriverManager 6.1.0
-DEBUG | 2026-03-01 11:49:19 | [main] wdm.cache.ResolutionCache (ResolutionCache.java:checkKeyInResolutionCache:186) - Resolution chrome=145 in cache (valid until 12:27:28 01/03/2026 GMT+07:00)
-DEBUG | 2026-03-01 11:49:19 | [main] wdm.cache.ResolutionCache (ResolutionCache.java:checkKeyInResolutionCache:186) - Resolution chrome145=145.0.7632.117 in cache (valid until 10:09:38 02/03/2026 GMT+07:00)
-INFO  | 2026-03-01 11:49:19 | [main] bonigarcia.wdm.WebDriverManager (WebDriverManager.java:resolveDriverVersion:1246) - Using chromedriver 145.0.7632.117 (resolved driver for Chrome 145)
-DEBUG | 2026-03-01 11:49:19 | [main] bonigarcia.wdm.WebDriverManager (WebDriverManager.java:manage:1195) - Driver chromedriver 145.0.7632.117 found in cache
-INFO  | 2026-03-01 11:49:19 | [main] bonigarcia.wdm.WebDriverManager (WebDriverManager.java:exportDriver:1308) - Exporting webdriver.chrome.driver as C:\Users\NGHIA\.cache\selenium\chromedriver\win64\145.0.7632.117\chromedriver.exe
-INFO  | 2026-03-01 11:49:20 | [main] common.keyword.WebUI (WebUI.java:openBrowser:50) - Navigating to URL: https://demoqa.com/webtables
-INFO  | 2026-03-01 11:49:22 | [main] common.keyword.WebUI (WebUI.java:openBrowser:52) - Navigated to URL: https://demoqa.com/webtables
-INFO  | 2026-03-01 11:49:22 | [main] common.keyword.WebUI (WebUI.java:maximizeWindow:137) - Maximizing window
-INFO  | 2026-03-01 11:49:22 | [main] common.keyword.WebUI (WebUI.java:maximizeWindow:139) - Maximized window
-INFO  | 2026-03-01 11:49:22 | [main] testng.log4testng.Logger (Logger.java:info:112) - ================================ Start method ==================================
-DEBUG | 2026-03-01 11:49:23 | [main] internal.path.CompiledPath (CompiledPath.java:evaluate:93) - Evaluating path: $['BTN_ADD']
-INFO  | 2026-03-01 11:49:23 | [main] common.keyword.WebUI (WebUI.java:click:222) - Clicking on element: //button[@id='addNewRecordButton']
-INFO  | 2026-03-01 11:49:23 | [main] common.keyword.WebUI (WebUI.java:click:226) - Clicked on element: //button[@id='addNewRecordButton']
-DEBUG | 2026-03-01 11:49:23 | [main] internal.path.CompiledPath (CompiledPath.java:evaluate:93) - Evaluating path: $['REGISTRATION_FORM_POPUP_TXT_FIRST_NAME']
-INFO  | 2026-03-01 11:49:23 | [main] common.keyword.WebUI (WebUI.java:type:210) - Sending keys to element: //form[@id='userForm']//input[@id='firstName']
-INFO  | 2026-03-01 11:49:23 | [main] common.keyword.WebUI (WebUI.java:type:213) - Sending keys to element: //form[@id='userForm']//input[@id='firstName']
-DEBUG | 2026-03-01 11:49:23 | [main] internal.path.CompiledPath (CompiledPath.java:evaluate:93) - Evaluating path: $['REGISTRATION_FORM_POPUP_TXT_LAST_NAME']
-INFO  | 2026-03-01 11:49:23 | [main] common.keyword.WebUI (WebUI.java:type:210) - Sending keys to element: //form[@id='userForm']//input[@id='lastName']
-INFO  | 2026-03-01 11:49:24 | [main] common.keyword.WebUI (WebUI.java:type:213) - Sending keys to element: //form[@id='userForm']//input[@id='lastName']
-DEBUG | 2026-03-01 11:49:24 | [main] internal.path.CompiledPath (CompiledPath.java:evaluate:93) - Evaluating path: $['REGISTRATION_FORM_POPUP_TXT_EMAIL']
-INFO  | 2026-03-01 11:49:24 | [main] common.keyword.WebUI (WebUI.java:type:210) - Sending keys to element: //form[@id='userForm']//input[@id='userEmail']
-INFO  | 2026-03-01 11:49:24 | [main] common.keyword.WebUI (WebUI.java:type:213) - Sending keys to element: //form[@id='userForm']//input[@id='userEmail']
-DEBUG | 2026-03-01 11:49:24 | [main] internal.path.CompiledPath (CompiledPath.java:evaluate:93) - Evaluating path: $['REGISTRATION_FORM_POPUP_TXT_AGE']
-INFO  | 2026-03-01 11:49:24 | [main] common.keyword.WebUI (WebUI.java:type:210) - Sending keys to element: //form[@id='userForm']//input[@id='age']
-INFO  | 2026-03-01 11:49:24 | [main] common.keyword.WebUI (WebUI.java:type:213) - Sending keys to element: //form[@id='userForm']//input[@id='age']
-DEBUG | 2026-03-01 11:49:24 | [main] internal.path.CompiledPath (CompiledPath.java:evaluate:93) - Evaluating path: $['REGISTRATION_FORM_POPUP_TXT_SALARY']
-INFO  | 2026-03-01 11:49:24 | [main] common.keyword.WebUI (WebUI.java:type:210) - Sending keys to element: //form[@id='userForm']//input[@id='salary']
-INFO  | 2026-03-01 11:49:24 | [main] common.keyword.WebUI (WebUI.java:type:213) - Sending keys to element: //form[@id='userForm']//input[@id='salary']
-DEBUG | 2026-03-01 11:49:24 | [main] internal.path.CompiledPath (CompiledPath.java:evaluate:93) - Evaluating path: $['REGISTRATION_FORM_POPUP_TXT_DEPARTMENT']
-INFO  | 2026-03-01 11:49:24 | [main] common.keyword.WebUI (WebUI.java:type:210) - Sending keys to element: //form[@id='userForm']//input[@id='department']
-INFO  | 2026-03-01 11:49:24 | [main] common.keyword.WebUI (WebUI.java:type:213) - Sending keys to element: //form[@id='userForm']//input[@id='department']
-DEBUG | 2026-03-01 11:49:24 | [main] internal.path.CompiledPath (CompiledPath.java:evaluate:93) - Evaluating path: $['REGISTRATION_FORM_POPUP_BTN_SUBMIT']
-INFO  | 2026-03-01 11:49:24 | [main] common.keyword.WebUI (WebUI.java:click:222) - Clicking on element: //button[@id='submit']
-INFO  | 2026-03-01 11:49:25 | [main] common.keyword.WebUI (WebUI.java:click:226) - Clicked on element: //button[@id='submit']
-INFO  | 2026-03-01 11:49:25 | [main] testng.log4testng.Logger (Logger.java:info:112) - ================================== Tear down ===================================
-INFO  | 2026-03-01 11:49:25 | [main] testng.log4testng.Logger (Logger.java:info:112) - ================================ Start method ==================================
-DEBUG | 2026-03-01 11:49:25 | [main] internal.path.CompiledPath (CompiledPath.java:evaluate:93) - Evaluating path: $['USER_TABLE_LBL_EMAILS']
-INFO  | 2026-03-01 11:49:25 | [main] common.keyword.WebUI (WebUI.java:findWebElements:343) - Finding web elements: '//div[@role='grid']//div[@role='gridcell'][4]'
-INFO  | 2026-03-01 11:49:25 | [main] common.keyword.WebUI (WebUI.java:findWebElements:345) - Found web elements: '//div[@role='grid']//div[@role='gridcell'][4]'
-DEBUG | 2026-03-01 11:49:25 | [main] internal.path.CompiledPath (CompiledPath.java:evaluate:93) - Evaluating path: $['USER_TABLE_ICON_EDITS']
-INFO  | 2026-03-01 11:49:25 | [main] common.keyword.WebUI (WebUI.java:findWebElements:343) - Finding web elements: '//div[@class='action-buttons']/span[starts-with(@id,'edit-record')]'
-INFO  | 2026-03-01 11:49:25 | [main] common.keyword.WebUI (WebUI.java:findWebElements:345) - Found web elements: '//div[@class='action-buttons']/span[starts-with(@id,'edit-record')]'
-DEBUG | 2026-03-01 11:49:25 | [main] internal.path.CompiledPath (CompiledPath.java:evaluate:93) - Evaluating path: $['REGISTRATION_FORM_POPUP_TXT_FIRST_NAME']
-INFO  | 2026-03-01 11:49:35 | [main] testng.log4testng.Logger (Logger.java:info:112) - ================================== Tear down ===================================
-INFO  | 2026-03-01 11:49:35 | [main] testng.log4testng.Logger (Logger.java:info:112) - ================================ Start method ==================================
-DEBUG | 2026-03-01 11:49:35 | [main] internal.path.CompiledPath (CompiledPath.java:evaluate:93) - Evaluating path: $['USER_TABLE_LBL_EMAILS']
-INFO  | 2026-03-01 11:49:35 | [main] common.keyword.WebUI (WebUI.java:findWebElements:343) - Finding web elements: '//div[@role='grid']//div[@role='gridcell'][4]'
-INFO  | 2026-03-01 11:49:35 | [main] common.keyword.WebUI (WebUI.java:findWebElements:345) - Found web elements: '//div[@role='grid']//div[@role='gridcell'][4]'
-DEBUG | 2026-03-01 11:49:35 | [main] internal.path.CompiledPath (CompiledPath.java:evaluate:93) - Evaluating path: $['USER_TABLE_ICON_DELETES']
-INFO  | 2026-03-01 11:49:35 | [main] common.keyword.WebUI (WebUI.java:findWebElements:343) - Finding web elements: '//div[@class='action-buttons']/span[starts-with(@id,'delete-record')]'
-INFO  | 2026-03-01 11:49:35 | [main] common.keyword.WebUI (WebUI.java:findWebElements:345) - Found web elements: '//div[@class='action-buttons']/span[starts-with(@id,'delete-record')]'
-DEBUG | 2026-03-01 11:49:35 | [main] internal.path.CompiledPath (CompiledPath.java:evaluate:93) - Evaluating path: $['USER_TABLE_LBL_FIRST_NAMES']
-INFO  | 2026-03-01 11:49:35 | [main] common.keyword.WebUI (WebUI.java:findWebElements:343) - Finding web elements: '//div[@role='grid']//div[@role='gridcell'][1]'
-INFO  | 2026-03-01 11:49:35 | [main] common.keyword.WebUI (WebUI.java:findWebElements:345) - Found web elements: '//div[@role='grid']//div[@role='gridcell'][1]'
-INFO  | 2026-03-01 11:49:35 | [main] testng.log4testng.Logger (Logger.java:info:112) - ================================== Tear down ===================================
-INFO  | 2026-03-01 11:49:35 | [main] testng.log4testng.Logger (Logger.java:info:112) - ================================ Start method ==================================
-DEBUG | 2026-03-01 11:49:35 | [main] internal.path.CompiledPath (CompiledPath.java:evaluate:93) - Evaluating path: $['BTN_ADD']
-INFO  | 2026-03-01 11:49:35 | [main] common.keyword.WebUI (WebUI.java:click:222) - Clicking on element: //button[@id='addNewRecordButton']
-INFO  | 2026-03-01 11:49:35 | [main] common.keyword.WebUI (WebUI.java:click:226) - Clicked on element: //button[@id='addNewRecordButton']
-DEBUG | 2026-03-01 11:49:35 | [main] internal.path.CompiledPath (CompiledPath.java:evaluate:93) - Evaluating path: $['REGISTRATION_FORM_POPUP_TXT_FIRST_NAME']
-INFO  | 2026-03-01 11:49:35 | [main] common.keyword.WebUI (WebUI.java:type:210) - Sending keys to element: //form[@id='userForm']//input[@id='firstName']
-INFO  | 2026-03-01 11:49:36 | [main] common.keyword.WebUI (WebUI.java:type:213) - Sending keys to element: //form[@id='userForm']//input[@id='firstName']
-DEBUG | 2026-03-01 11:49:36 | [main] internal.path.CompiledPath (CompiledPath.java:evaluate:93) - Evaluating path: $['REGISTRATION_FORM_POPUP_TXT_LAST_NAME']
-INFO  | 2026-03-01 11:49:36 | [main] common.keyword.WebUI (WebUI.java:type:210) - Sending keys to element: //form[@id='userForm']//input[@id='lastName']
-INFO  | 2026-03-01 11:49:36 | [main] common.keyword.WebUI (WebUI.java:type:213) - Sending keys to element: //form[@id='userForm']//input[@id='lastName']
-DEBUG | 2026-03-01 11:49:36 | [main] internal.path.CompiledPath (CompiledPath.java:evaluate:93) - Evaluating path: $['REGISTRATION_FORM_POPUP_TXT_EMAIL']
-INFO  | 2026-03-01 11:49:36 | [main] common.keyword.WebUI (WebUI.java:type:210) - Sending keys to element: //form[@id='userForm']//input[@id='userEmail']
-INFO  | 2026-03-01 11:49:36 | [main] common.keyword.WebUI (WebUI.java:type:213) - Sending keys to element: //form[@id='userForm']//input[@id='userEmail']
-DEBUG | 2026-03-01 11:49:36 | [main] internal.path.CompiledPath (CompiledPath.java:evaluate:93) - Evaluating path: $['REGISTRATION_FORM_POPUP_TXT_AGE']
-INFO  | 2026-03-01 11:49:36 | [main] common.keyword.WebUI (WebUI.java:type:210) - Sending keys to element: //form[@id='userForm']//input[@id='age']
-INFO  | 2026-03-01 11:49:36 | [main] common.keyword.WebUI (WebUI.java:type:213) - Sending keys to element: //form[@id='userForm']//input[@id='age']
-DEBUG | 2026-03-01 11:49:36 | [main] internal.path.CompiledPath (CompiledPath.java:evaluate:93) - Evaluating path: $['REGISTRATION_FORM_POPUP_TXT_SALARY']
-INFO  | 2026-03-01 11:49:36 | [main] common.keyword.WebUI (WebUI.java:type:210) - Sending keys to element: //form[@id='userForm']//input[@id='salary']
-INFO  | 2026-03-01 11:49:36 | [main] common.keyword.WebUI (WebUI.java:type:213) - Sending keys to element: //form[@id='userForm']//input[@id='salary']
-DEBUG | 2026-03-01 11:49:36 | [main] internal.path.CompiledPath (CompiledPath.java:evaluate:93) - Evaluating path: $['REGISTRATION_FORM_POPUP_TXT_DEPARTMENT']
-INFO  | 2026-03-01 11:49:36 | [main] common.keyword.WebUI (WebUI.java:type:210) - Sending keys to element: //form[@id='userForm']//input[@id='department']
-INFO  | 2026-03-01 11:49:36 | [main] common.keyword.WebUI (WebUI.java:type:213) - Sending keys to element: //form[@id='userForm']//input[@id='department']
-DEBUG | 2026-03-01 11:49:36 | [main] internal.path.CompiledPath (CompiledPath.java:evaluate:93) - Evaluating path: $['REGISTRATION_FORM_POPUP_BTN_SUBMIT']
-INFO  | 2026-03-01 11:49:36 | [main] common.keyword.WebUI (WebUI.java:click:222) - Clicking on element: //button[@id='submit']
-INFO  | 2026-03-01 11:49:36 | [main] common.keyword.WebUI (WebUI.java:click:226) - Clicked on element: //button[@id='submit']
-DEBUG | 2026-03-01 11:49:36 | [main] internal.path.CompiledPath (CompiledPath.java:evaluate:93) - Evaluating path: $['TXT_SEARCH_USER']
-INFO  | 2026-03-01 11:49:36 | [main] common.keyword.WebUI (WebUI.java:type:210) - Sending keys to element: //input[@id='searchBox']
-INFO  | 2026-03-01 11:49:36 | [main] common.keyword.WebUI (WebUI.java:type:213) - Sending keys to element: //input[@id='searchBox']
-DEBUG | 2026-03-01 11:49:36 | [main] internal.path.CompiledPath (CompiledPath.java:evaluate:93) - Evaluating path: $['USER_TABLE_LBL_FIRST_NAMES']
-INFO  | 2026-03-01 11:49:36 | [main] common.keyword.WebUI (WebUI.java:findWebElements:343) - Finding web elements: '//div[@role='grid']//div[@role='gridcell'][1]'
-INFO  | 2026-03-01 11:49:36 | [main] common.keyword.WebUI (WebUI.java:findWebElements:345) - Found web elements: '//div[@role='grid']//div[@role='gridcell'][1]'
-INFO  | 2026-03-01 11:49:37 | [main] testng.log4testng.Logger (Logger.java:info:112) - ================================== Tear down ===================================
-INFO  | 2026-03-01 11:49:37 | [main] testng.log4testng.Logger (Logger.java:info:112) - ================================ Start method ==================================
-DEBUG | 2026-03-01 11:49:37 | [main] internal.path.CompiledPath (CompiledPath.java:evaluate:93) - Evaluating path: $['BTN_ADD']
-INFO  | 2026-03-01 11:49:37 | [main] common.keyword.WebUI (WebUI.java:click:222) - Clicking on element: //button[@id='addNewRecordButton']
-ERROR | 2026-03-01 11:49:38 | [main] common.keyword.WebUI (WebUI.java:click:228) - Failed to click on element: //button[@id='addNewRecordButton']. Root cause: element click intercepted: Element <button type="button" id="addNewRecordButton" class="btn btn-primary">...</button> is not clickable at point (315, 249). Other element would receive the click: <div role="dialog" aria-modal="true" class="fade modal show" tabindex="-1" style="padding-right: 15px; display: block;">...</div>
-  (Session info: chrome=145.0.7632.117)
-Build info: version: '4.31.0', revision: '1ef9f18787*'
-System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '25'
-Driver info: org.openqa.selenium.chrome.ChromeDriver
-Command: [64fe7cf85a848c8ce933ea007f0ad62e, clickElement {id=f.32CDD83602CA8DD32C5414B6A2EFFD29.d.36E9F87FD06FD875F5CA2ED299EB57F6.e.272}]
-Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 145.0.7632.117, chrome: {chromedriverVersion: 145.0.7632.117 (de4e5d6e13b..., userDataDir: C:\Users\NGHIA\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:64219}, goog:processID: 11596, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:64219/devtoo..., se:cdpVersion: 145.0.7632.117, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
-Element: [[ChromeDriver: chrome on windows (64fe7cf85a848c8ce933ea007f0ad62e)] -> xpath: //button[@id='addNewRecordButton']]
-Session ID: 64fe7cf85a848c8ce933ea007f0ad62e
-DEBUG | 2026-03-01 11:49:38 | [main] internal.path.CompiledPath (CompiledPath.java:evaluate:93) - Evaluating path: $['REGISTRATION_FORM_POPUP_TXT_FIRST_NAME']
-INFO  | 2026-03-01 11:49:38 | [main] common.keyword.WebUI (WebUI.java:type:210) - Sending keys to element: //form[@id='userForm']//input[@id='firstName']
-INFO  | 2026-03-01 11:49:38 | [main] common.keyword.WebUI (WebUI.java:type:213) - Sending keys to element: //form[@id='userForm']//input[@id='firstName']
-DEBUG | 2026-03-01 11:49:38 | [main] internal.path.CompiledPath (CompiledPath.java:evaluate:93) - Evaluating path: $['REGISTRATION_FORM_POPUP_TXT_LAST_NAME']
-INFO  | 2026-03-01 11:49:38 | [main] common.keyword.WebUI (WebUI.java:type:210) - Sending keys to element: //form[@id='userForm']//input[@id='lastName']
-INFO  | 2026-03-01 11:49:38 | [main] common.keyword.WebUI (WebUI.java:type:213) - Sending keys to element: //form[@id='userForm']//input[@id='lastName']
-DEBUG | 2026-03-01 11:49:38 | [main] internal.path.CompiledPath (CompiledPath.java:evaluate:93) - Evaluating path: $['REGISTRATION_FORM_POPUP_TXT_EMAIL']
-INFO  | 2026-03-01 11:49:38 | [main] common.keyword.WebUI (WebUI.java:type:210) - Sending keys to element: //form[@id='userForm']//input[@id='userEmail']
-INFO  | 2026-03-01 11:49:38 | [main] common.keyword.WebUI (WebUI.java:type:213) - Sending keys to element: //form[@id='userForm']//input[@id='userEmail']
-DEBUG | 2026-03-01 11:49:38 | [main] internal.path.CompiledPath (CompiledPath.java:evaluate:93) - Evaluating path: $['REGISTRATION_FORM_POPUP_TXT_AGE']
-INFO  | 2026-03-01 11:49:38 | [main] common.keyword.WebUI (WebUI.java:type:210) - Sending keys to element: //form[@id='userForm']//input[@id='age']
-INFO  | 2026-03-01 11:49:38 | [main] common.keyword.WebUI (WebUI.java:type:213) - Sending keys to element: //form[@id='userForm']//input[@id='age']
-DEBUG | 2026-03-01 11:49:38 | [main] internal.path.CompiledPath (CompiledPath.java:evaluate:93) - Evaluating path: $['REGISTRATION_FORM_POPUP_TXT_SALARY']
-INFO  | 2026-03-01 11:49:38 | [main] common.keyword.WebUI (WebUI.java:type:210) - Sending keys to element: //form[@id='userForm']//input[@id='salary']
-INFO  | 2026-03-01 11:49:38 | [main] common.keyword.WebUI (WebUI.java:type:213) - Sending keys to element: //form[@id='userForm']//input[@id='salary']
-DEBUG | 2026-03-01 11:49:38 | [main] internal.path.CompiledPath (CompiledPath.java:evaluate:93) - Evaluating path: $['REGISTRATION_FORM_POPUP_TXT_DEPARTMENT']
-INFO  | 2026-03-01 11:49:38 | [main] common.keyword.WebUI (WebUI.java:type:210) - Sending keys to element: //form[@id='userForm']//input[@id='department']
-INFO  | 2026-03-01 11:49:38 | [main] common.keyword.WebUI (WebUI.java:type:213) - Sending keys to element: //form[@id='userForm']//input[@id='department']
-DEBUG | 2026-03-01 11:49:38 | [main] internal.path.CompiledPath (CompiledPath.java:evaluate:93) - Evaluating path: $['REGISTRATION_FORM_POPUP_BTN_SUBMIT']
-INFO  | 2026-03-01 11:49:38 | [main] common.keyword.WebUI (WebUI.java:click:222) - Clicking on element: //button[@id='submit']
-INFO  | 2026-03-01 11:49:39 | [main] common.keyword.WebUI (WebUI.java:click:226) - Clicked on element: //button[@id='submit']
-INFO  | 2026-03-01 11:49:39 | [main] testng.log4testng.Logger (Logger.java:info:112) - ================================== Tear down ===================================
-INFO  | 2026-03-01 11:49:39 | [main] common.keyword.WebUI (WebUI.java:closeBrowser:61) - Closing browser
-INFO  | 2026-03-01 11:49:39 | [main] common.keyword.WebUI (WebUI.java:closeBrowser:63) - Closed browser
+INFO  | 2026-03-07 21:24:32 | [main] testng.log4testng.Logger (Logger.java:info:112) - ===================Before Test==================
+INFO  | 2026-03-07 21:24:33 | [main] common.keyword.WebUI (WebUI.java:openBrowser:30) - Opening browser: CHROME
+DEBUG | 2026-03-07 21:24:33 | [main] bonigarcia.wdm.WebDriverManager (WebDriverManager.java:<init>:229) - Using WebDriverManager 6.1.0
+DEBUG | 2026-03-07 21:24:34 | [main] wdm.cache.ResolutionCache (ResolutionCache.java:checkKeyInResolutionCache:186) - Resolution chrome=145 in cache (valid until 21:31:56 07/03/2026 GMT+07:00)
+DEBUG | 2026-03-07 21:24:34 | [main] wdm.cache.ResolutionCache (ResolutionCache.java:checkKeyInResolutionCache:186) - Resolution chrome145=145.0.7632.117 in cache (valid until 15:45:08 08/03/2026 GMT+07:00)
+INFO  | 2026-03-07 21:24:34 | [main] bonigarcia.wdm.WebDriverManager (WebDriverManager.java:resolveDriverVersion:1246) - Using chromedriver 145.0.7632.117 (resolved driver for Chrome 145)
+DEBUG | 2026-03-07 21:24:34 | [main] bonigarcia.wdm.WebDriverManager (WebDriverManager.java:manage:1195) - Driver chromedriver 145.0.7632.117 found in cache
+INFO  | 2026-03-07 21:24:34 | [main] bonigarcia.wdm.WebDriverManager (WebDriverManager.java:exportDriver:1308) - Exporting webdriver.chrome.driver as C:\Users\NGHIA\.cache\selenium\chromedriver\win64\145.0.7632.117\chromedriver.exe
+INFO  | 2026-03-07 21:24:38 | [main] common.keyword.WebUI (WebUI.java:openBrowser:51) - Navigating to URL: https://demoqa.com/webtables
+INFO  | 2026-03-07 21:25:13 | [main] common.keyword.WebUI (WebUI.java:openBrowser:53) - Navigated to URL: https://demoqa.com/webtables
+INFO  | 2026-03-07 21:25:13 | [main] common.keyword.WebUI (WebUI.java:maximizeWindow:138) - Maximizing window
+INFO  | 2026-03-07 21:25:13 | [main] common.keyword.WebUI (WebUI.java:maximizeWindow:140) - Maximized window
+INFO  | 2026-03-07 21:25:13 | [main] testng.log4testng.Logger (Logger.java:info:112) - ================================ Start method ==================================
+DEBUG | 2026-03-07 21:25:14 | [main] internal.path.CompiledPath (CompiledPath.java:evaluate:93) - Evaluating path: $['BTN_ADD']
+INFO  | 2026-03-07 21:25:15 | [main] common.keyword.WebUI (WebUI.java:findWebElement:161) - Finding web element: //button[@id='addNewRecordButton']
+INFO  | 2026-03-07 21:25:15 | [main] common.keyword.WebUI (WebUI.java:findWebElement:169) - Found web element: //button[@id='addNewRecordButton']
+INFO  | 2026-03-07 21:25:15 | [main] common.keyword.WebUI (WebUI.java:findWebElement:170) - Time taken to find web element: 0.0
+INFO  | 2026-03-07 21:25:15 | [main] common.keyword.WebUI (WebUI.java:takeScreenSHotAndHighlight:859) - Taking screenshot
+INFO  | 2026-03-07 21:25:16 | [main] common.keyword.WebUI (WebUI.java:takeScreenSHotAndHighlight:866) - Taking screenshot successful
+DEBUG | 2026-03-07 21:25:16 | [main] internal.path.CompiledPath (CompiledPath.java:evaluate:93) - Evaluating path: $['BTN_ADD']
+INFO  | 2026-03-07 21:25:16 | [main] common.keyword.WebUI (WebUI.java:click:226) - Clicking on element: //button[@id='addNewRecordButton']
+INFO  | 2026-03-07 21:25:16 | [main] common.keyword.WebUI (WebUI.java:click:230) - Clicked on element: //button[@id='addNewRecordButton']
+INFO  | 2026-03-07 21:25:16 | [main] common.keyword.WebUI (WebUI.java:takeScreenshot:842) - Taking screenshot
+INFO  | 2026-03-07 21:25:17 | [main] common.keyword.WebUI (WebUI.java:takeScreenshot:845) - Taking screenshot successful
+DEBUG | 2026-03-07 21:25:17 | [main] internal.path.CompiledPath (CompiledPath.java:evaluate:93) - Evaluating path: $['REGISTRATION_FORM_POPUP_TXT_FIRST_NAME']
+INFO  | 2026-03-07 21:25:17 | [main] common.keyword.WebUI (WebUI.java:findWebElement:161) - Finding web element: //form[@id='userForm']//input[@id='firstName']
+INFO  | 2026-03-07 21:25:17 | [main] common.keyword.WebUI (WebUI.java:findWebElement:169) - Found web element: //form[@id='userForm']//input[@id='firstName']
+INFO  | 2026-03-07 21:25:17 | [main] common.keyword.WebUI (WebUI.java:findWebElement:170) - Time taken to find web element: 0.0
+INFO  | 2026-03-07 21:25:17 | [main] common.keyword.WebUI (WebUI.java:takeScreenSHotAndHighlight:859) - Taking screenshot
+INFO  | 2026-03-07 21:25:17 | [main] common.keyword.WebUI (WebUI.java:takeScreenSHotAndHighlight:866) - Taking screenshot successful
+DEBUG | 2026-03-07 21:25:17 | [main] internal.path.CompiledPath (CompiledPath.java:evaluate:93) - Evaluating path: $['REGISTRATION_FORM_POPUP_TXT_FIRST_NAME']
+INFO  | 2026-03-07 21:25:17 | [main] common.keyword.WebUI (WebUI.java:type:214) - Sending keys to element: //form[@id='userForm']//input[@id='firstName']
+INFO  | 2026-03-07 21:25:18 | [main] common.keyword.WebUI (WebUI.java:type:217) - Sending keys to element: //form[@id='userForm']//input[@id='firstName']
+INFO  | 2026-03-07 21:25:18 | [main] common.keyword.WebUI (WebUI.java:takeScreenshot:842) - Taking screenshot
+INFO  | 2026-03-07 21:25:18 | [main] common.keyword.WebUI (WebUI.java:takeScreenshot:845) - Taking screenshot successful
+DEBUG | 2026-03-07 21:25:18 | [main] internal.path.CompiledPath (CompiledPath.java:evaluate:93) - Evaluating path: $['REGISTRATION_FORM_POPUP_TXT_LAST_NAME']
+INFO  | 2026-03-07 21:25:18 | [main] common.keyword.WebUI (WebUI.java:findWebElement:161) - Finding web element: //form[@id='userForm']//input[@id='lastName']
+INFO  | 2026-03-07 21:25:18 | [main] common.keyword.WebUI (WebUI.java:findWebElement:169) - Found web element: //form[@id='userForm']//input[@id='lastName']
+INFO  | 2026-03-07 21:25:18 | [main] common.keyword.WebUI (WebUI.java:findWebElement:170) - Time taken to find web element: 0.0
+INFO  | 2026-03-07 21:25:18 | [main] common.keyword.WebUI (WebUI.java:takeScreenSHotAndHighlight:859) - Taking screenshot
+INFO  | 2026-03-07 21:25:19 | [main] common.keyword.WebUI (WebUI.java:takeScreenSHotAndHighlight:866) - Taking screenshot successful
+DEBUG | 2026-03-07 21:25:19 | [main] internal.path.CompiledPath (CompiledPath.java:evaluate:93) - Evaluating path: $['REGISTRATION_FORM_POPUP_TXT_LAST_NAME']
+INFO  | 2026-03-07 21:25:19 | [main] common.keyword.WebUI (WebUI.java:type:214) - Sending keys to element: //form[@id='userForm']//input[@id='lastName']
+INFO  | 2026-03-07 21:25:19 | [main] common.keyword.WebUI (WebUI.java:type:217) - Sending keys to element: //form[@id='userForm']//input[@id='lastName']
+INFO  | 2026-03-07 21:25:19 | [main] common.keyword.WebUI (WebUI.java:takeScreenshot:842) - Taking screenshot
+INFO  | 2026-03-07 21:25:20 | [main] common.keyword.WebUI (WebUI.java:takeScreenshot:845) - Taking screenshot successful
+DEBUG | 2026-03-07 21:25:20 | [main] internal.path.CompiledPath (CompiledPath.java:evaluate:93) - Evaluating path: $['REGISTRATION_FORM_POPUP_TXT_EMAIL']
+INFO  | 2026-03-07 21:25:20 | [main] common.keyword.WebUI (WebUI.java:findWebElement:161) - Finding web element: //form[@id='userForm']//input[@id='userEmail']
+INFO  | 2026-03-07 21:25:20 | [main] common.keyword.WebUI (WebUI.java:findWebElement:169) - Found web element: //form[@id='userForm']//input[@id='userEmail']
+INFO  | 2026-03-07 21:25:20 | [main] common.keyword.WebUI (WebUI.java:findWebElement:170) - Time taken to find web element: 0.0
+INFO  | 2026-03-07 21:25:20 | [main] common.keyword.WebUI (WebUI.java:takeScreenSHotAndHighlight:859) - Taking screenshot
+INFO  | 2026-03-07 21:25:20 | [main] common.keyword.WebUI (WebUI.java:takeScreenSHotAndHighlight:866) - Taking screenshot successful
+DEBUG | 2026-03-07 21:25:20 | [main] internal.path.CompiledPath (CompiledPath.java:evaluate:93) - Evaluating path: $['REGISTRATION_FORM_POPUP_TXT_EMAIL']
+INFO  | 2026-03-07 21:25:20 | [main] common.keyword.WebUI (WebUI.java:type:214) - Sending keys to element: //form[@id='userForm']//input[@id='userEmail']
+INFO  | 2026-03-07 21:25:20 | [main] common.keyword.WebUI (WebUI.java:type:217) - Sending keys to element: //form[@id='userForm']//input[@id='userEmail']
+INFO  | 2026-03-07 21:25:20 | [main] common.keyword.WebUI (WebUI.java:takeScreenshot:842) - Taking screenshot
+INFO  | 2026-03-07 21:25:21 | [main] common.keyword.WebUI (WebUI.java:takeScreenshot:845) - Taking screenshot successful
+DEBUG | 2026-03-07 21:25:21 | [main] internal.path.CompiledPath (CompiledPath.java:evaluate:93) - Evaluating path: $['REGISTRATION_FORM_POPUP_TXT_AGE']
+INFO  | 2026-03-07 21:25:21 | [main] common.keyword.WebUI (WebUI.java:findWebElement:161) - Finding web element: //form[@id='userForm']//input[@id='age']
+INFO  | 2026-03-07 21:25:21 | [main] common.keyword.WebUI (WebUI.java:findWebElement:169) - Found web element: //form[@id='userForm']//input[@id='age']
+INFO  | 2026-03-07 21:25:21 | [main] common.keyword.WebUI (WebUI.java:findWebElement:170) - Time taken to find web element: 0.0
+INFO  | 2026-03-07 21:25:21 | [main] common.keyword.WebUI (WebUI.java:takeScreenSHotAndHighlight:859) - Taking screenshot
+INFO  | 2026-03-07 21:25:21 | [main] common.keyword.WebUI (WebUI.java:takeScreenSHotAndHighlight:866) - Taking screenshot successful
+DEBUG | 2026-03-07 21:25:21 | [main] internal.path.CompiledPath (CompiledPath.java:evaluate:93) - Evaluating path: $['REGISTRATION_FORM_POPUP_TXT_AGE']
+INFO  | 2026-03-07 21:25:21 | [main] common.keyword.WebUI (WebUI.java:type:214) - Sending keys to element: //form[@id='userForm']//input[@id='age']
+INFO  | 2026-03-07 21:25:22 | [main] common.keyword.WebUI (WebUI.java:type:217) - Sending keys to element: //form[@id='userForm']//input[@id='age']
+INFO  | 2026-03-07 21:25:22 | [main] common.keyword.WebUI (WebUI.java:takeScreenshot:842) - Taking screenshot
+INFO  | 2026-03-07 21:25:22 | [main] common.keyword.WebUI (WebUI.java:takeScreenshot:845) - Taking screenshot successful
+DEBUG | 2026-03-07 21:25:22 | [main] internal.path.CompiledPath (CompiledPath.java:evaluate:93) - Evaluating path: $['REGISTRATION_FORM_POPUP_TXT_SALARY']
+INFO  | 2026-03-07 21:25:22 | [main] common.keyword.WebUI (WebUI.java:findWebElement:161) - Finding web element: //form[@id='userForm']//input[@id='salary']
+INFO  | 2026-03-07 21:25:22 | [main] common.keyword.WebUI (WebUI.java:findWebElement:169) - Found web element: //form[@id='userForm']//input[@id='salary']
+INFO  | 2026-03-07 21:25:22 | [main] common.keyword.WebUI (WebUI.java:findWebElement:170) - Time taken to find web element: 0.0
+INFO  | 2026-03-07 21:25:22 | [main] common.keyword.WebUI (WebUI.java:takeScreenSHotAndHighlight:859) - Taking screenshot
+INFO  | 2026-03-07 21:25:22 | [main] common.keyword.WebUI (WebUI.java:takeScreenSHotAndHighlight:866) - Taking screenshot successful
+DEBUG | 2026-03-07 21:25:22 | [main] internal.path.CompiledPath (CompiledPath.java:evaluate:93) - Evaluating path: $['REGISTRATION_FORM_POPUP_TXT_SALARY']
+INFO  | 2026-03-07 21:25:23 | [main] common.keyword.WebUI (WebUI.java:type:214) - Sending keys to element: //form[@id='userForm']//input[@id='salary']
+INFO  | 2026-03-07 21:25:24 | [main] common.keyword.WebUI (WebUI.java:type:217) - Sending keys to element: //form[@id='userForm']//input[@id='salary']
+INFO  | 2026-03-07 21:25:24 | [main] common.keyword.WebUI (WebUI.java:takeScreenshot:842) - Taking screenshot
+INFO  | 2026-03-07 21:25:25 | [main] common.keyword.WebUI (WebUI.java:takeScreenshot:845) - Taking screenshot successful
+DEBUG | 2026-03-07 21:25:25 | [main] internal.path.CompiledPath (CompiledPath.java:evaluate:93) - Evaluating path: $['REGISTRATION_FORM_POPUP_TXT_DEPARTMENT']
+INFO  | 2026-03-07 21:25:25 | [main] common.keyword.WebUI (WebUI.java:findWebElement:161) - Finding web element: //form[@id='userForm']//input[@id='department']
+INFO  | 2026-03-07 21:25:25 | [main] common.keyword.WebUI (WebUI.java:findWebElement:169) - Found web element: //form[@id='userForm']//input[@id='department']
+INFO  | 2026-03-07 21:25:25 | [main] common.keyword.WebUI (WebUI.java:findWebElement:170) - Time taken to find web element: 0.0
+INFO  | 2026-03-07 21:25:25 | [main] common.keyword.WebUI (WebUI.java:takeScreenSHotAndHighlight:859) - Taking screenshot
+INFO  | 2026-03-07 21:25:26 | [main] common.keyword.WebUI (WebUI.java:takeScreenSHotAndHighlight:866) - Taking screenshot successful
+DEBUG | 2026-03-07 21:25:26 | [main] internal.path.CompiledPath (CompiledPath.java:evaluate:93) - Evaluating path: $['REGISTRATION_FORM_POPUP_TXT_DEPARTMENT']
+INFO  | 2026-03-07 21:25:26 | [main] common.keyword.WebUI (WebUI.java:type:214) - Sending keys to element: //form[@id='userForm']//input[@id='department']
+INFO  | 2026-03-07 21:25:26 | [main] common.keyword.WebUI (WebUI.java:type:217) - Sending keys to element: //form[@id='userForm']//input[@id='department']
+INFO  | 2026-03-07 21:25:26 | [main] common.keyword.WebUI (WebUI.java:takeScreenshot:842) - Taking screenshot
+INFO  | 2026-03-07 21:25:26 | [main] common.keyword.WebUI (WebUI.java:takeScreenshot:845) - Taking screenshot successful
+DEBUG | 2026-03-07 21:25:26 | [main] internal.path.CompiledPath (CompiledPath.java:evaluate:93) - Evaluating path: $['REGISTRATION_FORM_POPUP_BTN_SUBMIT']
+INFO  | 2026-03-07 21:25:26 | [main] common.keyword.WebUI (WebUI.java:findWebElement:161) - Finding web element: //button[@id='submit']
+INFO  | 2026-03-07 21:25:27 | [main] common.keyword.WebUI (WebUI.java:findWebElement:169) - Found web element: //button[@id='submit']
+INFO  | 2026-03-07 21:25:27 | [main] common.keyword.WebUI (WebUI.java:findWebElement:170) - Time taken to find web element: 0.0
+INFO  | 2026-03-07 21:25:27 | [main] common.keyword.WebUI (WebUI.java:takeScreenSHotAndHighlight:859) - Taking screenshot
+INFO  | 2026-03-07 21:25:27 | [main] common.keyword.WebUI (WebUI.java:takeScreenSHotAndHighlight:866) - Taking screenshot successful
+DEBUG | 2026-03-07 21:25:27 | [main] internal.path.CompiledPath (CompiledPath.java:evaluate:93) - Evaluating path: $['REGISTRATION_FORM_POPUP_BTN_SUBMIT']
+INFO  | 2026-03-07 21:25:27 | [main] common.keyword.WebUI (WebUI.java:click:226) - Clicking on element: //button[@id='submit']
+INFO  | 2026-03-07 21:25:28 | [main] common.keyword.WebUI (WebUI.java:click:230) - Clicked on element: //button[@id='submit']
+INFO  | 2026-03-07 21:25:28 | [main] common.keyword.WebUI (WebUI.java:takeScreenshot:842) - Taking screenshot
+INFO  | 2026-03-07 21:25:28 | [main] common.keyword.WebUI (WebUI.java:takeScreenshot:845) - Taking screenshot successful
+DEBUG | 2026-03-07 21:25:28 | [main] internal.path.CompiledPath (CompiledPath.java:evaluate:93) - Evaluating path: $['USER_TABLE_LBL_FIRST_NAMES']
+INFO  | 2026-03-07 21:25:28 | [main] common.keyword.WebUI (WebUI.java:findWebElements:347) - Finding web elements: '//div[@role='grid']//div[@role='gridcell'][1]'
+INFO  | 2026-03-07 21:25:28 | [main] common.keyword.WebUI (WebUI.java:findWebElements:349) - Found web elements: '//div[@role='grid']//div[@role='gridcell'][1]'
+INFO  | 2026-03-07 21:25:28 | [main] common.keyword.WebUI (WebUI.java:takeScreenshot:842) - Taking screenshot
+INFO  | 2026-03-07 21:25:29 | [main] common.keyword.WebUI (WebUI.java:takeScreenshot:845) - Taking screenshot successful
+INFO  | 2026-03-07 21:25:29 | [main] testng.log4testng.Logger (Logger.java:info:112) - ================================== Tear down ===================================
+INFO  | 2026-03-07 21:25:29 | [main] testng.log4testng.Logger (Logger.java:info:112) - ================================ Start method ==================================
+DEBUG | 2026-03-07 21:25:29 | [main] internal.path.CompiledPath (CompiledPath.java:evaluate:93) - Evaluating path: $['USER_TABLE_LBL_EMAILS']
+INFO  | 2026-03-07 21:25:29 | [main] common.keyword.WebUI (WebUI.java:findWebElements:347) - Finding web elements: '//div[@role='grid']//div[@role='gridcell'][4]'
+INFO  | 2026-03-07 21:25:29 | [main] common.keyword.WebUI (WebUI.java:findWebElements:349) - Found web elements: '//div[@role='grid']//div[@role='gridcell'][4]'
+DEBUG | 2026-03-07 21:25:29 | [main] internal.path.CompiledPath (CompiledPath.java:evaluate:93) - Evaluating path: $['USER_TABLE_ICON_EDITS']
+INFO  | 2026-03-07 21:25:29 | [main] common.keyword.WebUI (WebUI.java:findWebElements:347) - Finding web elements: '//div[@class='action-buttons']/span[starts-with(@id,'edit-record')]'
+INFO  | 2026-03-07 21:25:29 | [main] common.keyword.WebUI (WebUI.java:findWebElements:349) - Found web elements: '//div[@class='action-buttons']/span[starts-with(@id,'edit-record')]'
+DEBUG | 2026-03-07 21:25:29 | [main] internal.path.CompiledPath (CompiledPath.java:evaluate:93) - Evaluating path: $['REGISTRATION_FORM_POPUP_TXT_FIRST_NAME']
+INFO  | 2026-03-07 21:25:29 | [main] common.keyword.WebUI (WebUI.java:findWebElement:161) - Finding web element: //form[@id='userForm']//input[@id='firstName']
+ERROR | 2026-03-07 21:25:59 | [main] common.keyword.WebUI (WebUI.java:findWebElement:175) - Failed to find web element: //form[@id='userForm']//input[@id='firstName']. Root cause: Expected condition failed: waiting for presence of element located by: By.xpath: //form[@id='userForm']//input[@id='firstName'] (tried for 30 second(s) with 500 milliseconds interval)
+INFO  | 2026-03-07 21:25:59 | [main] common.keyword.WebUI (WebUI.java:takeScreenSHotAndHighlight:859) - Taking screenshot
+ERROR | 2026-03-07 21:25:59 | [main] common.keyword.WebUI (WebUI.java:takeScreenSHotAndHighlight:871) - Failed to take screenshot: 'Cannot invoke "org.openqa.selenium.WebElement.getAttribute(String)" because "element" is null', Root cause: Cannot invoke "org.openqa.selenium.WebElement.getAttribute(String)" because "element" is null
+DEBUG | 2026-03-07 21:25:59 | [main] internal.path.CompiledPath (CompiledPath.java:evaluate:93) - Evaluating path: $['REGISTRATION_FORM_POPUP_TXT_FIRST_NAME']
+INFO  | 2026-03-07 21:26:10 | [main] testng.log4testng.Logger (Logger.java:info:112) - ================================== Tear down ===================================
+INFO  | 2026-03-07 21:26:10 | [main] testng.log4testng.Logger (Logger.java:info:112) - ================================ Start method ==================================
+DEBUG | 2026-03-07 21:26:10 | [main] internal.path.CompiledPath (CompiledPath.java:evaluate:93) - Evaluating path: $['USER_TABLE_LBL_EMAILS']
+INFO  | 2026-03-07 21:26:10 | [main] common.keyword.WebUI (WebUI.java:findWebElements:347) - Finding web elements: '//div[@role='grid']//div[@role='gridcell'][4]'
+INFO  | 2026-03-07 21:26:10 | [main] common.keyword.WebUI (WebUI.java:findWebElements:349) - Found web elements: '//div[@role='grid']//div[@role='gridcell'][4]'
+DEBUG | 2026-03-07 21:26:10 | [main] internal.path.CompiledPath (CompiledPath.java:evaluate:93) - Evaluating path: $['USER_TABLE_ICON_DELETES']
+INFO  | 2026-03-07 21:26:10 | [main] common.keyword.WebUI (WebUI.java:findWebElements:347) - Finding web elements: '//div[@class='action-buttons']/span[starts-with(@id,'delete-record')]'
+INFO  | 2026-03-07 21:26:10 | [main] common.keyword.WebUI (WebUI.java:findWebElements:349) - Found web elements: '//div[@class='action-buttons']/span[starts-with(@id,'delete-record')]'
+DEBUG | 2026-03-07 21:26:10 | [main] internal.path.CompiledPath (CompiledPath.java:evaluate:93) - Evaluating path: $['USER_TABLE_LBL_FIRST_NAMES']
+INFO  | 2026-03-07 21:26:10 | [main] common.keyword.WebUI (WebUI.java:findWebElements:347) - Finding web elements: '//div[@role='grid']//div[@role='gridcell'][1]'
+INFO  | 2026-03-07 21:26:10 | [main] common.keyword.WebUI (WebUI.java:findWebElements:349) - Found web elements: '//div[@role='grid']//div[@role='gridcell'][1]'
+INFO  | 2026-03-07 21:26:10 | [main] common.keyword.WebUI (WebUI.java:takeScreenshot:842) - Taking screenshot
+INFO  | 2026-03-07 21:26:10 | [main] common.keyword.WebUI (WebUI.java:takeScreenshot:845) - Taking screenshot successful
+INFO  | 2026-03-07 21:26:10 | [main] testng.log4testng.Logger (Logger.java:info:112) - ================================== Tear down ===================================
+INFO  | 2026-03-07 21:26:10 | [main] testng.log4testng.Logger (Logger.java:info:112) - ================================ Start method ==================================
+DEBUG | 2026-03-07 21:26:10 | [main] internal.path.CompiledPath (CompiledPath.java:evaluate:93) - Evaluating path: $['BTN_ADD']
+INFO  | 2026-03-07 21:26:10 | [main] common.keyword.WebUI (WebUI.java:findWebElement:161) - Finding web element: //button[@id='addNewRecordButton']
+INFO  | 2026-03-07 21:26:10 | [main] common.keyword.WebUI (WebUI.java:findWebElement:169) - Found web element: //button[@id='addNewRecordButton']
+INFO  | 2026-03-07 21:26:10 | [main] common.keyword.WebUI (WebUI.java:findWebElement:170) - Time taken to find web element: 0.0
+INFO  | 2026-03-07 21:26:10 | [main] common.keyword.WebUI (WebUI.java:takeScreenSHotAndHighlight:859) - Taking screenshot
+INFO  | 2026-03-07 21:26:10 | [main] common.keyword.WebUI (WebUI.java:takeScreenSHotAndHighlight:866) - Taking screenshot successful
+DEBUG | 2026-03-07 21:26:10 | [main] internal.path.CompiledPath (CompiledPath.java:evaluate:93) - Evaluating path: $['BTN_ADD']
+INFO  | 2026-03-07 21:26:10 | [main] common.keyword.WebUI (WebUI.java:click:226) - Clicking on element: //button[@id='addNewRecordButton']
+INFO  | 2026-03-07 21:26:10 | [main] common.keyword.WebUI (WebUI.java:click:230) - Clicked on element: //button[@id='addNewRecordButton']
+INFO  | 2026-03-07 21:26:10 | [main] common.keyword.WebUI (WebUI.java:takeScreenshot:842) - Taking screenshot
+INFO  | 2026-03-07 21:26:11 | [main] common.keyword.WebUI (WebUI.java:takeScreenshot:845) - Taking screenshot successful
+DEBUG | 2026-03-07 21:26:11 | [main] internal.path.CompiledPath (CompiledPath.java:evaluate:93) - Evaluating path: $['REGISTRATION_FORM_POPUP_TXT_FIRST_NAME']
+INFO  | 2026-03-07 21:26:11 | [main] common.keyword.WebUI (WebUI.java:findWebElement:161) - Finding web element: //form[@id='userForm']//input[@id='firstName']
+INFO  | 2026-03-07 21:26:11 | [main] common.keyword.WebUI (WebUI.java:findWebElement:169) - Found web element: //form[@id='userForm']//input[@id='firstName']
+INFO  | 2026-03-07 21:26:11 | [main] common.keyword.WebUI (WebUI.java:findWebElement:170) - Time taken to find web element: 0.0
+INFO  | 2026-03-07 21:26:11 | [main] common.keyword.WebUI (WebUI.java:takeScreenSHotAndHighlight:859) - Taking screenshot
+INFO  | 2026-03-07 21:26:11 | [main] common.keyword.WebUI (WebUI.java:takeScreenSHotAndHighlight:866) - Taking screenshot successful
+DEBUG | 2026-03-07 21:26:11 | [main] internal.path.CompiledPath (CompiledPath.java:evaluate:93) - Evaluating path: $['REGISTRATION_FORM_POPUP_TXT_FIRST_NAME']
+INFO  | 2026-03-07 21:26:11 | [main] common.keyword.WebUI (WebUI.java:type:214) - Sending keys to element: //form[@id='userForm']//input[@id='firstName']
+INFO  | 2026-03-07 21:26:11 | [main] common.keyword.WebUI (WebUI.java:type:217) - Sending keys to element: //form[@id='userForm']//input[@id='firstName']
+INFO  | 2026-03-07 21:26:11 | [main] common.keyword.WebUI (WebUI.java:takeScreenshot:842) - Taking screenshot
+INFO  | 2026-03-07 21:26:11 | [main] common.keyword.WebUI (WebUI.java:takeScreenshot:845) - Taking screenshot successful
+DEBUG | 2026-03-07 21:26:11 | [main] internal.path.CompiledPath (CompiledPath.java:evaluate:93) - Evaluating path: $['REGISTRATION_FORM_POPUP_TXT_LAST_NAME']
+INFO  | 2026-03-07 21:26:11 | [main] common.keyword.WebUI (WebUI.java:findWebElement:161) - Finding web element: //form[@id='userForm']//input[@id='lastName']
+INFO  | 2026-03-07 21:26:12 | [main] common.keyword.WebUI (WebUI.java:findWebElement:169) - Found web element: //form[@id='userForm']//input[@id='lastName']
+INFO  | 2026-03-07 21:26:12 | [main] common.keyword.WebUI (WebUI.java:findWebElement:170) - Time taken to find web element: 0.0
+INFO  | 2026-03-07 21:26:12 | [main] common.keyword.WebUI (WebUI.java:takeScreenSHotAndHighlight:859) - Taking screenshot
+INFO  | 2026-03-07 21:26:12 | [main] common.keyword.WebUI (WebUI.java:takeScreenSHotAndHighlight:866) - Taking screenshot successful
+DEBUG | 2026-03-07 21:26:12 | [main] internal.path.CompiledPath (CompiledPath.java:evaluate:93) - Evaluating path: $['REGISTRATION_FORM_POPUP_TXT_LAST_NAME']
+INFO  | 2026-03-07 21:26:12 | [main] common.keyword.WebUI (WebUI.java:type:214) - Sending keys to element: //form[@id='userForm']//input[@id='lastName']
+INFO  | 2026-03-07 21:26:12 | [main] common.keyword.WebUI (WebUI.java:type:217) - Sending keys to element: //form[@id='userForm']//input[@id='lastName']
+INFO  | 2026-03-07 21:26:12 | [main] common.keyword.WebUI (WebUI.java:takeScreenshot:842) - Taking screenshot
+INFO  | 2026-03-07 21:26:12 | [main] common.keyword.WebUI (WebUI.java:takeScreenshot:845) - Taking screenshot successful
+DEBUG | 2026-03-07 21:26:12 | [main] internal.path.CompiledPath (CompiledPath.java:evaluate:93) - Evaluating path: $['REGISTRATION_FORM_POPUP_TXT_EMAIL']
+INFO  | 2026-03-07 21:26:12 | [main] common.keyword.WebUI (WebUI.java:findWebElement:161) - Finding web element: //form[@id='userForm']//input[@id='userEmail']
+INFO  | 2026-03-07 21:26:12 | [main] common.keyword.WebUI (WebUI.java:findWebElement:169) - Found web element: //form[@id='userForm']//input[@id='userEmail']
+INFO  | 2026-03-07 21:26:12 | [main] common.keyword.WebUI (WebUI.java:findWebElement:170) - Time taken to find web element: 0.0
+INFO  | 2026-03-07 21:26:12 | [main] common.keyword.WebUI (WebUI.java:takeScreenSHotAndHighlight:859) - Taking screenshot
+INFO  | 2026-03-07 21:26:13 | [main] common.keyword.WebUI (WebUI.java:takeScreenSHotAndHighlight:866) - Taking screenshot successful
+DEBUG | 2026-03-07 21:26:13 | [main] internal.path.CompiledPath (CompiledPath.java:evaluate:93) - Evaluating path: $['REGISTRATION_FORM_POPUP_TXT_EMAIL']
+INFO  | 2026-03-07 21:26:13 | [main] common.keyword.WebUI (WebUI.java:type:214) - Sending keys to element: //form[@id='userForm']//input[@id='userEmail']
+INFO  | 2026-03-07 21:26:13 | [main] common.keyword.WebUI (WebUI.java:type:217) - Sending keys to element: //form[@id='userForm']//input[@id='userEmail']
+INFO  | 2026-03-07 21:26:13 | [main] common.keyword.WebUI (WebUI.java:takeScreenshot:842) - Taking screenshot
+INFO  | 2026-03-07 21:26:13 | [main] common.keyword.WebUI (WebUI.java:takeScreenshot:845) - Taking screenshot successful
+DEBUG | 2026-03-07 21:26:13 | [main] internal.path.CompiledPath (CompiledPath.java:evaluate:93) - Evaluating path: $['REGISTRATION_FORM_POPUP_TXT_AGE']
+INFO  | 2026-03-07 21:26:13 | [main] common.keyword.WebUI (WebUI.java:findWebElement:161) - Finding web element: //form[@id='userForm']//input[@id='age']
+INFO  | 2026-03-07 21:26:13 | [main] common.keyword.WebUI (WebUI.java:findWebElement:169) - Found web element: //form[@id='userForm']//input[@id='age']
+INFO  | 2026-03-07 21:26:13 | [main] common.keyword.WebUI (WebUI.java:findWebElement:170) - Time taken to find web element: 0.0
+INFO  | 2026-03-07 21:26:13 | [main] common.keyword.WebUI (WebUI.java:takeScreenSHotAndHighlight:859) - Taking screenshot
+INFO  | 2026-03-07 21:26:14 | [main] common.keyword.WebUI (WebUI.java:takeScreenSHotAndHighlight:866) - Taking screenshot successful
+DEBUG | 2026-03-07 21:26:14 | [main] internal.path.CompiledPath (CompiledPath.java:evaluate:93) - Evaluating path: $['REGISTRATION_FORM_POPUP_TXT_AGE']
+INFO  | 2026-03-07 21:26:14 | [main] common.keyword.WebUI (WebUI.java:type:214) - Sending keys to element: //form[@id='userForm']//input[@id='age']
+INFO  | 2026-03-07 21:26:14 | [main] common.keyword.WebUI (WebUI.java:type:217) - Sending keys to element: //form[@id='userForm']//input[@id='age']
+INFO  | 2026-03-07 21:26:14 | [main] common.keyword.WebUI (WebUI.java:takeScreenshot:842) - Taking screenshot
+INFO  | 2026-03-07 21:26:14 | [main] common.keyword.WebUI (WebUI.java:takeScreenshot:845) - Taking screenshot successful
+DEBUG | 2026-03-07 21:26:14 | [main] internal.path.CompiledPath (CompiledPath.java:evaluate:93) - Evaluating path: $['REGISTRATION_FORM_POPUP_TXT_SALARY']
+INFO  | 2026-03-07 21:26:14 | [main] common.keyword.WebUI (WebUI.java:findWebElement:161) - Finding web element: //form[@id='userForm']//input[@id='salary']
+INFO  | 2026-03-07 21:26:14 | [main] common.keyword.WebUI (WebUI.java:findWebElement:169) - Found web element: //form[@id='userForm']//input[@id='salary']
+INFO  | 2026-03-07 21:26:14 | [main] common.keyword.WebUI (WebUI.java:findWebElement:170) - Time taken to find web element: 0.0
+INFO  | 2026-03-07 21:26:14 | [main] common.keyword.WebUI (WebUI.java:takeScreenSHotAndHighlight:859) - Taking screenshot
+INFO  | 2026-03-07 21:26:15 | [main] common.keyword.WebUI (WebUI.java:takeScreenSHotAndHighlight:866) - Taking screenshot successful
+DEBUG | 2026-03-07 21:26:15 | [main] internal.path.CompiledPath (CompiledPath.java:evaluate:93) - Evaluating path: $['REGISTRATION_FORM_POPUP_TXT_SALARY']
+INFO  | 2026-03-07 21:26:15 | [main] common.keyword.WebUI (WebUI.java:type:214) - Sending keys to element: //form[@id='userForm']//input[@id='salary']
+INFO  | 2026-03-07 21:26:15 | [main] common.keyword.WebUI (WebUI.java:type:217) - Sending keys to element: //form[@id='userForm']//input[@id='salary']
+INFO  | 2026-03-07 21:26:15 | [main] common.keyword.WebUI (WebUI.java:takeScreenshot:842) - Taking screenshot
+INFO  | 2026-03-07 21:26:15 | [main] common.keyword.WebUI (WebUI.java:takeScreenshot:845) - Taking screenshot successful
+DEBUG | 2026-03-07 21:26:15 | [main] internal.path.CompiledPath (CompiledPath.java:evaluate:93) - Evaluating path: $['REGISTRATION_FORM_POPUP_TXT_DEPARTMENT']
+INFO  | 2026-03-07 21:26:15 | [main] common.keyword.WebUI (WebUI.java:findWebElement:161) - Finding web element: //form[@id='userForm']//input[@id='department']
+INFO  | 2026-03-07 21:26:15 | [main] common.keyword.WebUI (WebUI.java:findWebElement:169) - Found web element: //form[@id='userForm']//input[@id='department']
+INFO  | 2026-03-07 21:26:15 | [main] common.keyword.WebUI (WebUI.java:findWebElement:170) - Time taken to find web element: 0.0
+INFO  | 2026-03-07 21:26:15 | [main] common.keyword.WebUI (WebUI.java:takeScreenSHotAndHighlight:859) - Taking screenshot
+INFO  | 2026-03-07 21:26:15 | [main] common.keyword.WebUI (WebUI.java:takeScreenSHotAndHighlight:866) - Taking screenshot successful
+DEBUG | 2026-03-07 21:26:15 | [main] internal.path.CompiledPath (CompiledPath.java:evaluate:93) - Evaluating path: $['REGISTRATION_FORM_POPUP_TXT_DEPARTMENT']
+INFO  | 2026-03-07 21:26:16 | [main] common.keyword.WebUI (WebUI.java:type:214) - Sending keys to element: //form[@id='userForm']//input[@id='department']
+INFO  | 2026-03-07 21:26:16 | [main] common.keyword.WebUI (WebUI.java:type:217) - Sending keys to element: //form[@id='userForm']//input[@id='department']
+INFO  | 2026-03-07 21:26:16 | [main] common.keyword.WebUI (WebUI.java:takeScreenshot:842) - Taking screenshot
+INFO  | 2026-03-07 21:26:16 | [main] common.keyword.WebUI (WebUI.java:takeScreenshot:845) - Taking screenshot successful
+DEBUG | 2026-03-07 21:26:16 | [main] internal.path.CompiledPath (CompiledPath.java:evaluate:93) - Evaluating path: $['REGISTRATION_FORM_POPUP_BTN_SUBMIT']
+INFO  | 2026-03-07 21:26:16 | [main] common.keyword.WebUI (WebUI.java:findWebElement:161) - Finding web element: //button[@id='submit']
+INFO  | 2026-03-07 21:26:16 | [main] common.keyword.WebUI (WebUI.java:findWebElement:169) - Found web element: //button[@id='submit']
+INFO  | 2026-03-07 21:26:16 | [main] common.keyword.WebUI (WebUI.java:findWebElement:170) - Time taken to find web element: 0.0
+INFO  | 2026-03-07 21:26:16 | [main] common.keyword.WebUI (WebUI.java:takeScreenSHotAndHighlight:859) - Taking screenshot
+INFO  | 2026-03-07 21:26:16 | [main] common.keyword.WebUI (WebUI.java:takeScreenSHotAndHighlight:866) - Taking screenshot successful
+DEBUG | 2026-03-07 21:26:16 | [main] internal.path.CompiledPath (CompiledPath.java:evaluate:93) - Evaluating path: $['REGISTRATION_FORM_POPUP_BTN_SUBMIT']
+INFO  | 2026-03-07 21:26:16 | [main] common.keyword.WebUI (WebUI.java:click:226) - Clicking on element: //button[@id='submit']
+INFO  | 2026-03-07 21:26:17 | [main] common.keyword.WebUI (WebUI.java:click:230) - Clicked on element: //button[@id='submit']
+INFO  | 2026-03-07 21:26:17 | [main] common.keyword.WebUI (WebUI.java:takeScreenshot:842) - Taking screenshot
+INFO  | 2026-03-07 21:26:17 | [main] common.keyword.WebUI (WebUI.java:takeScreenshot:845) - Taking screenshot successful
+DEBUG | 2026-03-07 21:26:17 | [main] internal.path.CompiledPath (CompiledPath.java:evaluate:93) - Evaluating path: $['TXT_SEARCH_USER']
+INFO  | 2026-03-07 21:26:17 | [main] common.keyword.WebUI (WebUI.java:findWebElement:161) - Finding web element: //input[@id='searchBox']
+INFO  | 2026-03-07 21:26:17 | [main] common.keyword.WebUI (WebUI.java:findWebElement:169) - Found web element: //input[@id='searchBox']
+INFO  | 2026-03-07 21:26:17 | [main] common.keyword.WebUI (WebUI.java:findWebElement:170) - Time taken to find web element: 0.0
+INFO  | 2026-03-07 21:26:17 | [main] common.keyword.WebUI (WebUI.java:takeScreenSHotAndHighlight:859) - Taking screenshot
+INFO  | 2026-03-07 21:26:17 | [main] common.keyword.WebUI (WebUI.java:takeScreenSHotAndHighlight:866) - Taking screenshot successful
+DEBUG | 2026-03-07 21:26:17 | [main] internal.path.CompiledPath (CompiledPath.java:evaluate:93) - Evaluating path: $['TXT_SEARCH_USER']
+INFO  | 2026-03-07 21:26:17 | [main] common.keyword.WebUI (WebUI.java:type:214) - Sending keys to element: //input[@id='searchBox']
+INFO  | 2026-03-07 21:26:18 | [main] common.keyword.WebUI (WebUI.java:type:217) - Sending keys to element: //input[@id='searchBox']
+INFO  | 2026-03-07 21:26:18 | [main] common.keyword.WebUI (WebUI.java:takeScreenshot:842) - Taking screenshot
+INFO  | 2026-03-07 21:26:18 | [main] common.keyword.WebUI (WebUI.java:takeScreenshot:845) - Taking screenshot successful
+DEBUG | 2026-03-07 21:26:18 | [main] internal.path.CompiledPath (CompiledPath.java:evaluate:93) - Evaluating path: $['USER_TABLE_LBL_FIRST_NAMES']
+INFO  | 2026-03-07 21:26:18 | [main] common.keyword.WebUI (WebUI.java:findWebElements:347) - Finding web elements: '//div[@role='grid']//div[@role='gridcell'][1]'
+INFO  | 2026-03-07 21:26:18 | [main] common.keyword.WebUI (WebUI.java:findWebElements:349) - Found web elements: '//div[@role='grid']//div[@role='gridcell'][1]'
+INFO  | 2026-03-07 21:26:18 | [main] common.keyword.WebUI (WebUI.java:takeScreenshot:842) - Taking screenshot
+INFO  | 2026-03-07 21:26:19 | [main] common.keyword.WebUI (WebUI.java:takeScreenshot:845) - Taking screenshot successful
+INFO  | 2026-03-07 21:26:19 | [main] testng.log4testng.Logger (Logger.java:info:112) - ================================== Tear down ===================================
+INFO  | 2026-03-07 21:26:19 | [main] testng.log4testng.Logger (Logger.java:info:112) - ================================ Start method ==================================
+DEBUG | 2026-03-07 21:26:19 | [main] internal.path.CompiledPath (CompiledPath.java:evaluate:93) - Evaluating path: $['BTN_ADD']
+INFO  | 2026-03-07 21:26:19 | [main] common.keyword.WebUI (WebUI.java:findWebElement:161) - Finding web element: //button[@id='addNewRecordButton']
+INFO  | 2026-03-07 21:26:19 | [main] common.keyword.WebUI (WebUI.java:findWebElement:169) - Found web element: //button[@id='addNewRecordButton']
+INFO  | 2026-03-07 21:26:19 | [main] common.keyword.WebUI (WebUI.java:findWebElement:170) - Time taken to find web element: 0.0
+INFO  | 2026-03-07 21:26:19 | [main] common.keyword.WebUI (WebUI.java:takeScreenSHotAndHighlight:859) - Taking screenshot
+INFO  | 2026-03-07 21:26:20 | [main] common.keyword.WebUI (WebUI.java:takeScreenSHotAndHighlight:866) - Taking screenshot successful
+DEBUG | 2026-03-07 21:26:20 | [main] internal.path.CompiledPath (CompiledPath.java:evaluate:93) - Evaluating path: $['BTN_ADD']
+INFO  | 2026-03-07 21:26:20 | [main] common.keyword.WebUI (WebUI.java:click:226) - Clicking on element: //button[@id='addNewRecordButton']
+INFO  | 2026-03-07 21:26:21 | [main] common.keyword.WebUI (WebUI.java:click:230) - Clicked on element: //button[@id='addNewRecordButton']
+INFO  | 2026-03-07 21:26:21 | [main] common.keyword.WebUI (WebUI.java:takeScreenshot:842) - Taking screenshot
+INFO  | 2026-03-07 21:26:21 | [main] common.keyword.WebUI (WebUI.java:takeScreenshot:845) - Taking screenshot successful
+DEBUG | 2026-03-07 21:26:21 | [main] internal.path.CompiledPath (CompiledPath.java:evaluate:93) - Evaluating path: $['REGISTRATION_FORM_POPUP_TXT_FIRST_NAME']
+INFO  | 2026-03-07 21:26:21 | [main] common.keyword.WebUI (WebUI.java:findWebElement:161) - Finding web element: //form[@id='userForm']//input[@id='firstName']
+INFO  | 2026-03-07 21:26:21 | [main] common.keyword.WebUI (WebUI.java:findWebElement:169) - Found web element: //form[@id='userForm']//input[@id='firstName']
+INFO  | 2026-03-07 21:26:21 | [main] common.keyword.WebUI (WebUI.java:findWebElement:170) - Time taken to find web element: 0.0
+INFO  | 2026-03-07 21:26:21 | [main] common.keyword.WebUI (WebUI.java:takeScreenSHotAndHighlight:859) - Taking screenshot
+INFO  | 2026-03-07 21:26:21 | [main] common.keyword.WebUI (WebUI.java:takeScreenSHotAndHighlight:866) - Taking screenshot successful
+DEBUG | 2026-03-07 21:26:21 | [main] internal.path.CompiledPath (CompiledPath.java:evaluate:93) - Evaluating path: $['REGISTRATION_FORM_POPUP_TXT_FIRST_NAME']
+INFO  | 2026-03-07 21:26:21 | [main] common.keyword.WebUI (WebUI.java:type:214) - Sending keys to element: //form[@id='userForm']//input[@id='firstName']
+INFO  | 2026-03-07 21:26:21 | [main] common.keyword.WebUI (WebUI.java:type:217) - Sending keys to element: //form[@id='userForm']//input[@id='firstName']
+INFO  | 2026-03-07 21:26:21 | [main] common.keyword.WebUI (WebUI.java:takeScreenshot:842) - Taking screenshot
+INFO  | 2026-03-07 21:26:22 | [main] common.keyword.WebUI (WebUI.java:takeScreenshot:845) - Taking screenshot successful
+DEBUG | 2026-03-07 21:26:22 | [main] internal.path.CompiledPath (CompiledPath.java:evaluate:93) - Evaluating path: $['REGISTRATION_FORM_POPUP_TXT_LAST_NAME']
+INFO  | 2026-03-07 21:26:22 | [main] common.keyword.WebUI (WebUI.java:findWebElement:161) - Finding web element: //form[@id='userForm']//input[@id='lastName']
+INFO  | 2026-03-07 21:26:22 | [main] common.keyword.WebUI (WebUI.java:findWebElement:169) - Found web element: //form[@id='userForm']//input[@id='lastName']
+INFO  | 2026-03-07 21:26:22 | [main] common.keyword.WebUI (WebUI.java:findWebElement:170) - Time taken to find web element: 0.0
+INFO  | 2026-03-07 21:26:22 | [main] common.keyword.WebUI (WebUI.java:takeScreenSHotAndHighlight:859) - Taking screenshot
+INFO  | 2026-03-07 21:26:22 | [main] common.keyword.WebUI (WebUI.java:takeScreenSHotAndHighlight:866) - Taking screenshot successful
+DEBUG | 2026-03-07 21:26:22 | [main] internal.path.CompiledPath (CompiledPath.java:evaluate:93) - Evaluating path: $['REGISTRATION_FORM_POPUP_TXT_LAST_NAME']
+INFO  | 2026-03-07 21:26:22 | [main] common.keyword.WebUI (WebUI.java:type:214) - Sending keys to element: //form[@id='userForm']//input[@id='lastName']
+INFO  | 2026-03-07 21:26:22 | [main] common.keyword.WebUI (WebUI.java:type:217) - Sending keys to element: //form[@id='userForm']//input[@id='lastName']
+INFO  | 2026-03-07 21:26:22 | [main] common.keyword.WebUI (WebUI.java:takeScreenshot:842) - Taking screenshot
+INFO  | 2026-03-07 21:26:23 | [main] common.keyword.WebUI (WebUI.java:takeScreenshot:845) - Taking screenshot successful
+DEBUG | 2026-03-07 21:26:23 | [main] internal.path.CompiledPath (CompiledPath.java:evaluate:93) - Evaluating path: $['REGISTRATION_FORM_POPUP_TXT_EMAIL']
+INFO  | 2026-03-07 21:26:23 | [main] common.keyword.WebUI (WebUI.java:findWebElement:161) - Finding web element: //form[@id='userForm']//input[@id='userEmail']
+INFO  | 2026-03-07 21:26:23 | [main] common.keyword.WebUI (WebUI.java:findWebElement:169) - Found web element: //form[@id='userForm']//input[@id='userEmail']
+INFO  | 2026-03-07 21:26:23 | [main] common.keyword.WebUI (WebUI.java:findWebElement:170) - Time taken to find web element: 0.0
+INFO  | 2026-03-07 21:26:23 | [main] common.keyword.WebUI (WebUI.java:takeScreenSHotAndHighlight:859) - Taking screenshot
+INFO  | 2026-03-07 21:26:23 | [main] common.keyword.WebUI (WebUI.java:takeScreenSHotAndHighlight:866) - Taking screenshot successful
+DEBUG | 2026-03-07 21:26:23 | [main] internal.path.CompiledPath (CompiledPath.java:evaluate:93) - Evaluating path: $['REGISTRATION_FORM_POPUP_TXT_EMAIL']
+INFO  | 2026-03-07 21:26:24 | [main] common.keyword.WebUI (WebUI.java:type:214) - Sending keys to element: //form[@id='userForm']//input[@id='userEmail']
+INFO  | 2026-03-07 21:26:24 | [main] common.keyword.WebUI (WebUI.java:type:217) - Sending keys to element: //form[@id='userForm']//input[@id='userEmail']
+INFO  | 2026-03-07 21:26:24 | [main] common.keyword.WebUI (WebUI.java:takeScreenshot:842) - Taking screenshot
+INFO  | 2026-03-07 21:26:25 | [main] common.keyword.WebUI (WebUI.java:takeScreenshot:845) - Taking screenshot successful
+DEBUG | 2026-03-07 21:26:25 | [main] internal.path.CompiledPath (CompiledPath.java:evaluate:93) - Evaluating path: $['REGISTRATION_FORM_POPUP_TXT_AGE']
+INFO  | 2026-03-07 21:26:25 | [main] common.keyword.WebUI (WebUI.java:findWebElement:161) - Finding web element: //form[@id='userForm']//input[@id='age']
+INFO  | 2026-03-07 21:26:25 | [main] common.keyword.WebUI (WebUI.java:findWebElement:169) - Found web element: //form[@id='userForm']//input[@id='age']
+INFO  | 2026-03-07 21:26:25 | [main] common.keyword.WebUI (WebUI.java:findWebElement:170) - Time taken to find web element: 0.0
+INFO  | 2026-03-07 21:26:25 | [main] common.keyword.WebUI (WebUI.java:takeScreenSHotAndHighlight:859) - Taking screenshot
+INFO  | 2026-03-07 21:26:25 | [main] common.keyword.WebUI (WebUI.java:takeScreenSHotAndHighlight:866) - Taking screenshot successful
+DEBUG | 2026-03-07 21:26:25 | [main] internal.path.CompiledPath (CompiledPath.java:evaluate:93) - Evaluating path: $['REGISTRATION_FORM_POPUP_TXT_AGE']
+INFO  | 2026-03-07 21:26:25 | [main] common.keyword.WebUI (WebUI.java:type:214) - Sending keys to element: //form[@id='userForm']//input[@id='age']
+INFO  | 2026-03-07 21:26:26 | [main] common.keyword.WebUI (WebUI.java:type:217) - Sending keys to element: //form[@id='userForm']//input[@id='age']
+INFO  | 2026-03-07 21:26:26 | [main] common.keyword.WebUI (WebUI.java:takeScreenshot:842) - Taking screenshot
+INFO  | 2026-03-07 21:26:26 | [main] common.keyword.WebUI (WebUI.java:takeScreenshot:845) - Taking screenshot successful
+DEBUG | 2026-03-07 21:26:26 | [main] internal.path.CompiledPath (CompiledPath.java:evaluate:93) - Evaluating path: $['REGISTRATION_FORM_POPUP_TXT_SALARY']
+INFO  | 2026-03-07 21:26:26 | [main] common.keyword.WebUI (WebUI.java:findWebElement:161) - Finding web element: //form[@id='userForm']//input[@id='salary']
+INFO  | 2026-03-07 21:26:26 | [main] common.keyword.WebUI (WebUI.java:findWebElement:169) - Found web element: //form[@id='userForm']//input[@id='salary']
+INFO  | 2026-03-07 21:26:26 | [main] common.keyword.WebUI (WebUI.java:findWebElement:170) - Time taken to find web element: 0.0
+INFO  | 2026-03-07 21:26:26 | [main] common.keyword.WebUI (WebUI.java:takeScreenSHotAndHighlight:859) - Taking screenshot
+INFO  | 2026-03-07 21:26:26 | [main] common.keyword.WebUI (WebUI.java:takeScreenSHotAndHighlight:866) - Taking screenshot successful
+DEBUG | 2026-03-07 21:26:26 | [main] internal.path.CompiledPath (CompiledPath.java:evaluate:93) - Evaluating path: $['REGISTRATION_FORM_POPUP_TXT_SALARY']
+INFO  | 2026-03-07 21:26:26 | [main] common.keyword.WebUI (WebUI.java:type:214) - Sending keys to element: //form[@id='userForm']//input[@id='salary']
+INFO  | 2026-03-07 21:26:26 | [main] common.keyword.WebUI (WebUI.java:type:217) - Sending keys to element: //form[@id='userForm']//input[@id='salary']
+INFO  | 2026-03-07 21:26:26 | [main] common.keyword.WebUI (WebUI.java:takeScreenshot:842) - Taking screenshot
+INFO  | 2026-03-07 21:26:27 | [main] common.keyword.WebUI (WebUI.java:takeScreenshot:845) - Taking screenshot successful
+DEBUG | 2026-03-07 21:26:27 | [main] internal.path.CompiledPath (CompiledPath.java:evaluate:93) - Evaluating path: $['REGISTRATION_FORM_POPUP_TXT_DEPARTMENT']
+INFO  | 2026-03-07 21:26:27 | [main] common.keyword.WebUI (WebUI.java:findWebElement:161) - Finding web element: //form[@id='userForm']//input[@id='department']
+INFO  | 2026-03-07 21:26:27 | [main] common.keyword.WebUI (WebUI.java:findWebElement:169) - Found web element: //form[@id='userForm']//input[@id='department']
+INFO  | 2026-03-07 21:26:27 | [main] common.keyword.WebUI (WebUI.java:findWebElement:170) - Time taken to find web element: 0.0
+INFO  | 2026-03-07 21:26:27 | [main] common.keyword.WebUI (WebUI.java:takeScreenSHotAndHighlight:859) - Taking screenshot
+INFO  | 2026-03-07 21:26:27 | [main] common.keyword.WebUI (WebUI.java:takeScreenSHotAndHighlight:866) - Taking screenshot successful
+DEBUG | 2026-03-07 21:26:27 | [main] internal.path.CompiledPath (CompiledPath.java:evaluate:93) - Evaluating path: $['REGISTRATION_FORM_POPUP_TXT_DEPARTMENT']
+INFO  | 2026-03-07 21:26:27 | [main] common.keyword.WebUI (WebUI.java:type:214) - Sending keys to element: //form[@id='userForm']//input[@id='department']
+INFO  | 2026-03-07 21:26:27 | [main] common.keyword.WebUI (WebUI.java:type:217) - Sending keys to element: //form[@id='userForm']//input[@id='department']
+INFO  | 2026-03-07 21:26:27 | [main] common.keyword.WebUI (WebUI.java:takeScreenshot:842) - Taking screenshot
+INFO  | 2026-03-07 21:26:28 | [main] common.keyword.WebUI (WebUI.java:takeScreenshot:845) - Taking screenshot successful
+DEBUG | 2026-03-07 21:26:28 | [main] internal.path.CompiledPath (CompiledPath.java:evaluate:93) - Evaluating path: $['REGISTRATION_FORM_POPUP_BTN_SUBMIT']
+INFO  | 2026-03-07 21:26:28 | [main] common.keyword.WebUI (WebUI.java:findWebElement:161) - Finding web element: //button[@id='submit']
+INFO  | 2026-03-07 21:26:28 | [main] common.keyword.WebUI (WebUI.java:findWebElement:169) - Found web element: //button[@id='submit']
+INFO  | 2026-03-07 21:26:28 | [main] common.keyword.WebUI (WebUI.java:findWebElement:170) - Time taken to find web element: 0.0
+INFO  | 2026-03-07 21:26:28 | [main] common.keyword.WebUI (WebUI.java:takeScreenSHotAndHighlight:859) - Taking screenshot
+INFO  | 2026-03-07 21:26:28 | [main] common.keyword.WebUI (WebUI.java:takeScreenSHotAndHighlight:866) - Taking screenshot successful
+DEBUG | 2026-03-07 21:26:28 | [main] internal.path.CompiledPath (CompiledPath.java:evaluate:93) - Evaluating path: $['REGISTRATION_FORM_POPUP_BTN_SUBMIT']
+INFO  | 2026-03-07 21:26:28 | [main] common.keyword.WebUI (WebUI.java:click:226) - Clicking on element: //button[@id='submit']
+INFO  | 2026-03-07 21:26:29 | [main] common.keyword.WebUI (WebUI.java:click:230) - Clicked on element: //button[@id='submit']
+INFO  | 2026-03-07 21:26:29 | [main] common.keyword.WebUI (WebUI.java:takeScreenshot:842) - Taking screenshot
+INFO  | 2026-03-07 21:26:29 | [main] common.keyword.WebUI (WebUI.java:takeScreenshot:845) - Taking screenshot successful
+INFO  | 2026-03-07 21:26:29 | [main] testng.log4testng.Logger (Logger.java:info:112) - ================================== Tear down ===================================
+INFO  | 2026-03-07 21:26:29 | [main] common.keyword.WebUI (WebUI.java:closeBrowser:62) - Closing browser
+INFO  | 2026-03-07 21:26:31 | [main] common.keyword.WebUI (WebUI.java:closeBrowser:64) - Closed browser

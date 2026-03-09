@@ -2,6 +2,9 @@ package com.automation.exercise.tests;
 
 import com.automation.exercise.common.keyword.WebUI;
 import com.automation.exercise.pages.Users;
+import io.qameta.allure.Description;
+import io.qameta.allure.Issue;
+import io.qameta.allure.TmsLink;
 import org.testng.Assert;
 import org.testng.annotations.*;
 import org.testng.log4testng.Logger;
@@ -27,22 +30,24 @@ public class POM_UserTest extends BaseTest {
 //    }
 
     @DataProvider(name = "US001")
-    public Object[][] user001Data(){
+    public Object[][] user001Data() {
         return new Object[][]{
                 {"Lily", "Nguyen", "lily@gmail.com", "23", "100", "IT"}
         };
     }
 
-
     @Test(description = "US001_Create_a_user_successfully", dataProvider = "US001")
+    @Description("US001_Create_a_user_successfully")
+    @Issue("US001-001")
+    @TmsLink("US001-001")
     public void US001_Create_a_user_successfully(String firstName, String lastName, String email, String age, String salary, String department) {
         objUsers.addNewUser(firstName, lastName, email, age, salary, department);
-//        Assert.assertTrue(objUsers.shouldShowFirstName("Lily"));
-//        Assert.assertTrue(objUsers.shouldShowLastName("Nguyen"));
-//        Assert.assertTrue(objUsers.shouldShowEmail("lily@gmail.com"));
-//        Assert.assertTrue(objUsers.shouldShowAge("23"));
-//        Assert.assertTrue(objUsers.shouldShowSalary("100"));
-//        Assert.assertTrue(objUsers.shouldShowDepartment("IT"));
+        Assert.assertTrue(objUsers.shouldShowFirstName("Lily"));
+        Assert.assertTrue(objUsers.shouldShowLastName("Nguyen"));
+        Assert.assertTrue(objUsers.shouldShowEmail("lily@gmail.com"));
+        Assert.assertTrue(objUsers.shouldShowAge("23"));
+        Assert.assertTrue(objUsers.shouldShowSalary("100"));
+        Assert.assertTrue(objUsers.shouldShowDepartment("IT"));
     }
 
     @Test
@@ -75,7 +80,6 @@ public class POM_UserTest extends BaseTest {
 
     }
 
-    //1h05
 
 //    @AfterMethod
 //    public void tearDown() {

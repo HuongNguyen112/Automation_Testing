@@ -25,9 +25,8 @@ public class BasePage {
 
     private final String UI_FOLDER_PATH =
             Paths.get(System.getProperty("user.dir"),
-                            "src", "test", "java",
-                            "com", "automation",
-                            "exercise", "ui")
+                            "src", "test",
+                            "resources", "ui")
                     .toString();
 
 

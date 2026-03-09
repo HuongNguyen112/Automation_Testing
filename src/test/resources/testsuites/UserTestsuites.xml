@@ -4,8 +4,15 @@
 <suite name="AutomationExerciseSuite">
     <test verbose="2" preserve-order="true"
           name="Users Test suite">
+        <parameter name="browser" value="Chrome"/>
+        <parameter name="url" value="https://demoqa.com/webtables"/>
         <classes>
-            <class name="com.automation.exercise.tests.POM_UserTest"></class>
+            <class name="com.automation.exercise.tests.POM_UserTest">
+            <methods>
+                <include name="US001_Create_a_user_successfully"/>
+                <include name="search_user"/>
+            </methods>
+            </class>
         </classes>
     </test>
 </suite>
