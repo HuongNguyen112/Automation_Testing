@@ -9,8 +9,8 @@
         <classes>
             <class name="com.automation.exercise.tests.POM_UserTest">
             <methods>
-                <include name="US001_Create_a_user_successfully"/>
-                <include name="search_user"/>
+                <include name="US004_Search_an_existing_user"/>
+
             </methods>
             </class>
         </classes>

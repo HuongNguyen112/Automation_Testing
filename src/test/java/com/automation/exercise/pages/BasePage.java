@@ -1,5 +1,6 @@
 package com.automation.exercise.pages;
 
+import com.automation.exercise.common.helper.FileHelper;
 import com.automation.exercise.common.keyword.WebUI;
 import com.google.gson.JsonParser;
 import com.jayway.jsonpath.JsonPath;
@@ -43,12 +44,12 @@ public class BasePage {
     }
 
     public String findTestObject(String objectName) {
-        File repoFile = new File(getRepoFile());
-        try {
-            return JsonPath.parse(repoFile).read("$." + objectName);
-        } catch (Exception e) {
-            LOGGER.error("Failed to find test object '{}' in json file. Root cause: '{}'" + objectName, e.getMessage());
-        }
-        return null;
+//        File repoFile = new File(getRepoFile());
+//        try {
+//            return JsonPath.parse(repoFile).read("$." + objectName);
+//        } catch (Exception e) {
+//            LOGGER.error("Failed to find test object '{}' in json file. Root cause: '{}'" + objectName, e.getMessage());
+//        }
+        return FileHelper.getValueFromJsonFile(getRepoFile(), objectName);
     }
 }

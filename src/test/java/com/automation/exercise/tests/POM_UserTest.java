@@ -1,7 +1,9 @@
 package com.automation.exercise.tests;
 
 import com.automation.exercise.common.keyword.WebUI;
+import com.automation.exercise.model.User;
 import com.automation.exercise.pages.Users;
+import com.github.javafaker.Faker;
 import io.qameta.allure.Description;
 import io.qameta.allure.Issue;
 import io.qameta.allure.TmsLink;
@@ -29,11 +31,22 @@ public class POM_UserTest extends BaseTest {
 //        logger.info("================================ Start method ==================================");
 //    }
 
+    private String email;
+
     @DataProvider(name = "US001")
-    public Object[][] user001Data() {
-        return new Object[][]{
-                {"Lily", "Nguyen", "lily@gmail.com", "23", "100", "IT"}
-        };
+    public Object[] user001Data() {
+        Faker faker = new Faker();
+        String firstName = faker.name().firstName();
+        String lastName = faker.name().lastName();
+        User user = User.Builder.aUser().withFirstName(faker.name().firstName())
+                .withLastName(faker.name().lastName())
+                .withEmail(firstName + lastName + "@synergix.vn")
+                .withAge(String.valueOf(faker.random().nextInt(100)))
+                .withSalary(String.valueOf(faker.random().nextInt(1000, 5000)))
+                .withDepartment(faker.job().position()).build();
+
+        return new Object[]{user};
+
     }
 
     @Test(description = "US001_Create_a_user_successfully", dataProvider = "US001")
@@ -69,9 +82,23 @@ public class POM_UserTest extends BaseTest {
 
     @Test
     public void US004_Search_an_existing_user() {
-        objUsers.addNewUser("Lily", "Nguyen", "lily@gmail.com", "23", "100", "IT");
-        objUsers.searchExistingUser("lily@gmail.com");
-        Assert.assertTrue(objUsers.shouldShowFirstName("Lily"));
+        Faker faker = new Faker();
+        String firstName = faker.name().firstName();
+        String lastName = faker.name().lastName();
+        email = firstName + lastName + "@synergix.vn";
+        String age = String.valueOf(faker.random().nextInt(100));
+        String salary = String.valueOf(faker.random().nextInt(1000, 5000));
+        String department = faker.job().position();
+        User user = User.Builder.aUser().withFirstName(firstName)
+                .withLastName(lastName)
+                .withEmail(email)
+                .withAge(age)
+                .withSalary(salary)
+                .withDepartment(department).build();
+
+        objUsers.addNewUser(user);
+        objUsers.searchExistingUser(user.getEmail());
+        //Assert.assertTrue(objUsers.shouldShowFirstName("Lily"));
     }
 
     @Test

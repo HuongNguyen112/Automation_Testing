@@ -1,16 +1,27 @@
 package com.automation.exercise.tests;
 
+import com.automation.exercise.common.helper.FileHelper;
 import com.automation.exercise.common.keyword.WebUI;
 import com.automation.exercise.pages.Users;
 import org.testng.annotations.*;
 import org.testng.log4testng.Logger;
+
+import java.io.File;
 
 public class BaseTest {
     private WebUI webUI;
     private final String BROWSER = "Chrome";
     private final String URL = "https://demoqa.com/webtables";
     protected Users objUsers;
-    private final Logger logger = Logger.getLogger(BaseTest.class);
+    private static final Logger logger = Logger.getLogger(BaseTest.class);
+    private static final String ALLURE_RESULTS_FOLDER = System.getProperty("user.dir") + File.separator + "target" + File.separator + "allure-results";
+
+    @BeforeSuite
+    public void beforeSuite() {
+        logger.info("============================Starting test suite=========================");
+        webUI = new WebUI();
+        FileHelper.deleteFolder(ALLURE_RESULTS_FOLDER);
+    }
 
     @BeforeTest
     @Parameters(value = {"browser", "url"})

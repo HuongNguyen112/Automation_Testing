@@ -1,6 +1,7 @@
 package com.automation.exercise.pages;
 
 import com.automation.exercise.common.keyword.WebUI;
+import com.automation.exercise.model.User;
 import io.qameta.allure.Step;
 import org.openqa.selenium.Keys;
 import org.openqa.selenium.WebElement;
@@ -99,6 +100,19 @@ public class Users extends BasePage {
         inputSalary(salary);
         inputDepartment(department);
         submitButtonSubmit();
+    }
+
+    @Step("Add new user: {0}")
+    public void addNewUser(User user) {
+        clickAddButton();
+        inputFirstName(user.getFirstName());
+        inputLastName(user.getLastName());
+        inputEmail(user.getEmail());
+        inputAge(user.getAge());
+        inputSalary(user.getSalary());
+        inputDepartment(user.getDepartment());
+        submitButtonSubmit();
+        webUI.delayInSeconds(3);
     }
 
     @Step("Should show first name {0} in the user table")
