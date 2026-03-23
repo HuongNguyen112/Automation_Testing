@@ -1,0 +1,10 @@
+{
+  "US001": {
+    "firstName": "John",
+    "lastName": "Doe",
+    "email": "john.doe@sample.com",
+    "age": "30",
+    "salary": "50000",
+    "department": "IT"
+  }
+}

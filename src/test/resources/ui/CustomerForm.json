@@ -1,0 +1,5 @@
+{
+  "TXT_CUSTOMER_NAME": "//input[@name='name']",
+  "RDO_GENDER_MALE": "//input[@value='m']",
+  "RDO_GENDER_FEMALE": "//input[@value='l']"
+}

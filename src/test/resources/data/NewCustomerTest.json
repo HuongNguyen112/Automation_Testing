@@ -1,0 +1,18 @@
+{
+  "NC001": {
+    "customerName": "",
+    "expectedErrorMessage": "Customer name must not be blank"
+  },
+  "NC002": {
+    "customerName": "112",
+    "expectedErrorMessage": "Numbers are not allowed"
+  },
+  "NC003": {
+    "customerName": "!@",
+    "expectedErrorMessage": "Special characters are not allowed"
+  },
+  "NC004": {
+    "customerName": " wei",
+    "expectedErrorMessage": "First character can not have space"
+  }
+}

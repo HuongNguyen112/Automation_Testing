@@ -18,24 +18,24 @@ public class FileHelper {
 
     public static void deleteFolder(String folderPath) {
         try {
-            LOGGER.info("Deleting folder: " + folderPath);
+            LOGGER.info("Deleting folder: {}", folderPath);
             File folder = new File(folderPath);
             if (!folder.exists()) {
                 return;
             }
-            if (folder.isDirectory()) {
+            if(folder.isDirectory()) {
                 File[] files = folder.listFiles();
-                if (files != null) {
+
+                if (files != null)
                     for (File file : files) {
                         deleteFolder(file.getPath());
                     }
-                } else {
-                    folder.delete();
-                }
-                LOGGER.info("Folder successfully deleted");
+            } else {
+                folder.delete();
             }
+            LOGGER.info("Deleted folder: {}", folderPath);
         } catch (Exception e) {
-            LOGGER.error("Failed to delete folder: " + folderPath, e.getMessage());
+            LOGGER.error("Failed to delete folder {}. Root cause: {}", folderPath, e.getMessage());
         }
     }
 

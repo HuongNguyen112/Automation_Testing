@@ -853,7 +853,7 @@ public class WebUI {
     }
 
     @Attachment(value =  "Page Screenshot", type = "image/png")
-    public byte[] takeScreenSHotAndHighlight(String locator) {
+    public byte[] takeScreenShortAndHighlight(String locator) {
         WebElement element = findWebElement(locator);
         try {
             LOGGER.info("Taking screenshot");
@@ -874,7 +874,7 @@ public class WebUI {
     }
 
     @Attachment(value =  "Page Screenshot", type = "image/png")
-    public byte[] takeScreenSHotAndHighlight(WebElement element) {
+    public byte[] takeScreenShortAndHighlight(WebElement element) {
         try {
             LOGGER.info("Taking screenshot");
             String originalStyle = element.getAttribute("style");

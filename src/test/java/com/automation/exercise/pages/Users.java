@@ -36,56 +36,56 @@ public class Users extends BasePage {
 
     @Step("Click Add button")
     public void clickAddButton() {
-        webUI.takeScreenSHotAndHighlight(findTestObject("BTN_ADD"));
+        webUI.takeScreenShortAndHighlight(findTestObject("BTN_ADD"));
         webUI.click(findTestObject("BTN_ADD"));
         webUI.takeScreenshot();
     }
 
     @Step("Input First Name {0}")
     public void inputFirstName(String firstName) {
-        webUI.takeScreenSHotAndHighlight(findTestObject("REGISTRATION_FORM_POPUP_TXT_FIRST_NAME"));
+        webUI.takeScreenShortAndHighlight(findTestObject("REGISTRATION_FORM_POPUP_TXT_FIRST_NAME"));
         webUI.type(findTestObject("REGISTRATION_FORM_POPUP_TXT_FIRST_NAME"), firstName);
         webUI.takeScreenshot();
     }
 
     @Step("Input Last Name {0} ")
     public void inputLastName(String lastName) {
-        webUI.takeScreenSHotAndHighlight(findTestObject("REGISTRATION_FORM_POPUP_TXT_LAST_NAME"));
+        webUI.takeScreenShortAndHighlight(findTestObject("REGISTRATION_FORM_POPUP_TXT_LAST_NAME"));
         webUI.type(findTestObject("REGISTRATION_FORM_POPUP_TXT_LAST_NAME"), lastName);
         webUI.takeScreenshot();
     }
 
     @Step("Input Email {0}")
     public void inputEmail(String email) {
-        webUI.takeScreenSHotAndHighlight(findTestObject("REGISTRATION_FORM_POPUP_TXT_EMAIL"));
+        webUI.takeScreenShortAndHighlight(findTestObject("REGISTRATION_FORM_POPUP_TXT_EMAIL"));
         webUI.type(findTestObject("REGISTRATION_FORM_POPUP_TXT_EMAIL"), email);
         webUI.takeScreenshot();
     }
 
     @Step("Input Age {0}")
     public void inputAge(String age) {
-        webUI.takeScreenSHotAndHighlight(findTestObject("REGISTRATION_FORM_POPUP_TXT_AGE"));
+        webUI.takeScreenShortAndHighlight(findTestObject("REGISTRATION_FORM_POPUP_TXT_AGE"));
         webUI.type(findTestObject("REGISTRATION_FORM_POPUP_TXT_AGE"), age);
         webUI.takeScreenshot();
     }
 
     @Step("Input Salary {0}")
     public void inputSalary(String salary) {
-        webUI.takeScreenSHotAndHighlight(findTestObject("REGISTRATION_FORM_POPUP_TXT_SALARY"));
+        webUI.takeScreenShortAndHighlight(findTestObject("REGISTRATION_FORM_POPUP_TXT_SALARY"));
         webUI.type(findTestObject("REGISTRATION_FORM_POPUP_TXT_SALARY"), salary);
         webUI.takeScreenshot();
     }
 
     @Step("Input Department {0}")
     public void inputDepartment(String department) {
-        webUI.takeScreenSHotAndHighlight(findTestObject("REGISTRATION_FORM_POPUP_TXT_DEPARTMENT"));
+        webUI.takeScreenShortAndHighlight(findTestObject("REGISTRATION_FORM_POPUP_TXT_DEPARTMENT"));
         webUI.type(findTestObject("REGISTRATION_FORM_POPUP_TXT_DEPARTMENT"), department);
         webUI.takeScreenshot();
     }
 
     @Step("Click Submit button")
     public void submitButtonSubmit() {
-        webUI.takeScreenSHotAndHighlight(findTestObject("REGISTRATION_FORM_POPUP_BTN_SUBMIT"));
+        webUI.takeScreenShortAndHighlight(findTestObject("REGISTRATION_FORM_POPUP_BTN_SUBMIT"));
         webUI.click(findTestObject("REGISTRATION_FORM_POPUP_BTN_SUBMIT"));
         webUI.takeScreenshot();
     }
@@ -116,31 +116,38 @@ public class Users extends BasePage {
     }
 
     @Step("Should show first name {0} in the user table")
-    public boolean shouldShowFirstName(String firstName) {
-        List<WebElement> lblFirstName = webUI.findWebElements(findTestObject("USER_TABLE_LBL_FIRST_NAMES"));
-        for (WebElement element : lblFirstName) {
-            String actualFirstName = webUI.getText(element);
-            if (actualFirstName.equals(firstName)) {
-                webUI.takeScreenshot();
-                return true;
-            }
-        }
-        webUI.takeScreenshot();
-        return false;
+    public boolean shouldShowFirstName(String email, String expectedFirstName) {
+//        List<WebElement> lblFirstName = webUI.findWebElements(findTestObject("USER_TABLE_LBL_FIRST_NAMES"));
+//        for (WebElement element : lblFirstName) {
+//            String actualFirstName = webUI.getText(element);
+//            if (actualFirstName.equals(firstName)) {
+//                webUI.takeScreenshot();
+//                return true;
+//            }
+//        }
+//        webUI.takeScreenshot();
+
+        String actualFirstName = webUI.getText(webUI.findWebElement(String.format(findTestObject("USER_TABLE_LBL_FIRST_NAMES"), email)));
+        webUI.takeScreenShortAndHighlight(actualFirstName);
+        return expectedFirstName.equals(actualFirstName);
     }
 
     @Step("Should show last name {0} in the user table")
-    public boolean shouldShowLastName(String lastName) {
-        List<WebElement> lblLastName = webUI.findWebElements(findTestObject("USER_TABLE_LBL_LAST_NAMES"));
-        for (WebElement element : lblLastName) {
-            String actualLastName = webUI.getText(element);
-            if (actualLastName.equals(lastName)) {
-                webUI.takeScreenshot();
-                return true;
-            }
-        }
-        webUI.takeScreenshot();
-        return false;
+    public boolean shouldShowLastName(String email, String expectedLastName) {
+//        List<WebElement> lblLastName = webUI.findWebElements(findTestObject("USER_TABLE_LBL_LAST_NAMES"));
+//        for (WebElement element : lblLastName) {
+//            String actualLastName = webUI.getText(element);
+//            if (actualLastName.equals(lastName)) {
+//                webUI.takeScreenshot();
+//                return true;
+//            }
+//        }
+//        webUI.takeScreenshot();
+//        return false;
+
+        String actualLastName = webUI.getText(webUI.findWebElement(String.format(findTestObject("USER_TABLE_LBL_LAST_NAMES"), email)));
+        webUI.takeScreenShortAndHighlight(actualLastName);
+        return expectedLastName.equals(actualLastName);
     }
 
     @Step("Should show email {0} in the user table")
@@ -201,20 +208,22 @@ public class Users extends BasePage {
 
     @Step("Click edit user: {0}")
     public void clickEditButton(String email) {
-        List<WebElement> lblEmails = webUI.findWebElements(findTestObject("USER_TABLE_LBL_EMAILS"));
-        List<WebElement> btnEdits = webUI.findWebElements(findTestObject("USER_TABLE_ICON_EDITS"));
-        for (int i = 0; i < lblEmails.size(); i++) {
-            String actualEmail = webUI.getText(lblEmails.get(i));
-            if (actualEmail.equals(email)) {
-                WebElement editButton = btnEdits.get(i);
+//        List<WebElement> lblEmails = webUI.findWebElements(findTestObject("USER_TABLE_LBL_EMAILS"));
+//        List<WebElement> btnEdits = webUI.findWebElements(findTestObject("USER_TABLE_ICON_EDITS"));
+//        for (int i = 0; i < lblEmails.size(); i++) {
+//            String actualEmail = webUI.getText(lblEmails.get(i));
+//            if (actualEmail.equals(email)) {
+//                WebElement editButton = btnEdits.get(i);
+////                webUI.takeScreenshot();
+////                editButton.click();
+//                webUI.takeScreenShortAndHighlight(editButton);
+//                webUI.enhancedClick(editButton);
 //                webUI.takeScreenshot();
-//                editButton.click();
-                webUI.takeScreenSHotAndHighlight(editButton);
-                webUI.enhancedClick(editButton);
-                webUI.takeScreenshot();
-                break;
-            }
-        }
+//                break;
+//            }
+//        }
+        webUI.click(webUI.findWebElement(String.format(findTestObject("USER_TABLE_ICON_EDITS"), email)));
+        webUI.takeScreenShortAndHighlight(webUI.findWebElement(String.format(findTestObject("USER_TABLE_ICON_EDITS"), email)));
     }
 
     @Step("Click edit user: {0}")
@@ -224,7 +233,7 @@ public class Users extends BasePage {
         for (int i = 0; i < lblEmails.size(); i++) {
             String actualEmail = webUI.getText(lblEmails.get(i));
             if (actualEmail.equals(email)) {
-                webUI.takeScreenSHotAndHighlight(btnEdits.get(i));
+                webUI.takeScreenShortAndHighlight(btnEdits.get(i));
                 webUI.clickOffset(btnEdits.get(i), -25, 0);
                 webUI.takeScreenshot();
                 break;
@@ -234,17 +243,23 @@ public class Users extends BasePage {
 
     @Step("Click delete user: {0}")
     public void clickDeleteButton(String email) {
-        List<WebElement> lblEmails = webUI.findWebElements(findTestObject("USER_TABLE_LBL_EMAILS"));
-        List<WebElement> btnDeletes = webUI.findWebElements(findTestObject("USER_TABLE_ICON_DELETES"));
-        for (int i = 0; i < lblEmails.size(); i++) {
-            String actualEmail = webUI.getText(lblEmails.get(i));
-            if (actualEmail.equals(email)) {
-                webUI.takeScreenSHotAndHighlight(btnDeletes.get(i));
-                btnDeletes.get(i).click();
-                webUI.takeScreenshot();
-                break;
-            }
-        }
+//        List<WebElement> lblEmails = webUI.findWebElements(findTestObject("USER_TABLE_LBL_EMAILS"));
+//        List<WebElement> btnDeletes = webUI.findWebElements(findTestObject("USER_TABLE_ICON_DELETES"));
+//        for (int i = 0; i < lblEmails.size(); i++) {
+//            String actualEmail = webUI.getText(lblEmails.get(i));
+//            if (actualEmail.equals(email)) {
+//                webUI.takeScreenShortAndHighlight(btnDeletes.get(i));
+//                btnDeletes.get(i).click();
+//                webUI.takeScreenshot();
+//                break;
+//            }
+//        }
+        webUI.click(webUI.findWebElement(String.format(findTestObject("USER_TABLE_ICON_DELETES"), email)));
+        webUI.takeScreenShortAndHighlight(webUI.findWebElement(String.format(findTestObject("USER_TABLE_ICON_DELETES"), email)));
+    }
+
+    public boolean isUserDisplayed(String email){
+        return webUI.verifyElementIsVisible(String.format(findTestObject("USER_TABLE_LBL_EMAILS"), email));
     }
 
     @Step("Click delete user: {0}")
@@ -254,7 +269,7 @@ public class Users extends BasePage {
         for (int i = 0; i < lblEmails.size(); i++) {
             String actualEmail = webUI.getText(lblEmails.get(i));
             if (actualEmail.equals(email)) {
-                webUI.takeScreenSHotAndHighlight(btnDeletes.get(i));
+                webUI.takeScreenShortAndHighlight(btnDeletes.get(i));
                 webUI.clickOffset(btnDeletes.get(i), 25, 0);
                 webUI.takeScreenshot();
                 break;
@@ -276,7 +291,7 @@ public class Users extends BasePage {
 
     @Step("Search user by email: {0}")
     public void searchExistingUser(String email) {
-        webUI.takeScreenSHotAndHighlight(findTestObject("TXT_SEARCH_USER"));
+        webUI.takeScreenShortAndHighlight(findTestObject("TXT_SEARCH_USER"));
         webUI.type(findTestObject("TXT_SEARCH_USER"), Keys.chord(email, Keys.ENTER));
         webUI.takeScreenshot();
     }

@@ -1,211 +1,195 @@
-DEBUG | 2026-03-14 21:27:22 | [main] testng.log4testng.Logger (Logger.java:debug:82) - suiteXmlPath: "C:\Users\NGHIA\OneDrive\Documents\AutoRelearn\Automation_Testing\src\test\resources\testsuites\UserTestsuites.xml"
-INFO  | 2026-03-14 21:27:24 | [main] testng.log4testng.Logger (Logger.java:info:112) - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 57 ms.
-INFO  | 2026-03-14 21:27:24 | [main] testng.log4testng.Logger (Logger.java:info:112) - [Utils] MethodGroupsHelper.sortMethods() took 30 ms.
-INFO  | 2026-03-14 21:27:24 | [main] testng.log4testng.Logger (Logger.java:info:112) - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
-INFO  | 2026-03-14 21:27:24 | [main] testng.log4testng.Logger (Logger.java:info:112) - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
-INFO  | 2026-03-14 21:27:24 | [main] testng.log4testng.Logger (Logger.java:info:112) - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
-INFO  | 2026-03-14 21:27:24 | [main] testng.log4testng.Logger (Logger.java:info:112) - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
-INFO  | 2026-03-14 21:27:24 | [main] testng.log4testng.Logger (Logger.java:info:112) - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
-INFO  | 2026-03-14 21:27:24 | [main] testng.log4testng.Logger (Logger.java:info:112) - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
-INFO  | 2026-03-14 21:27:24 | [main] testng.log4testng.Logger (Logger.java:info:112) - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
-INFO  | 2026-03-14 21:27:24 | [main] testng.log4testng.Logger (Logger.java:info:112) - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
-INFO  | 2026-03-14 21:27:24 | [main] testng.log4testng.Logger (Logger.java:info:112) - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
-INFO  | 2026-03-14 21:27:24 | [main] testng.log4testng.Logger (Logger.java:info:112) - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
-INFO  | 2026-03-14 21:27:24 | [main] testng.log4testng.Logger (Logger.java:info:112) - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
-INFO  | 2026-03-14 21:27:24 | [main] testng.log4testng.Logger (Logger.java:info:112) - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
-INFO  | 2026-03-14 21:27:24 | [main] testng.log4testng.Logger (Logger.java:info:112) - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
-INFO  | 2026-03-14 21:27:24 | [main] testng.log4testng.Logger (Logger.java:info:112) - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
-INFO  | 2026-03-14 21:27:24 | [main] testng.log4testng.Logger (Logger.java:info:112) - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 1 ms.
-INFO  | 2026-03-14 21:27:24 | [main] testng.log4testng.Logger (Logger.java:info:112) - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
-INFO  | 2026-03-14 21:27:24 | [main] testng.log4testng.Logger (Logger.java:info:112) - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
-INFO  | 2026-03-14 21:27:24 | [main] testng.log4testng.Logger (Logger.java:info:112) - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
-INFO  | 2026-03-14 21:27:24 | [main] testng.log4testng.Logger (Logger.java:info:112) - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
-INFO  | 2026-03-14 21:27:24 | [main] testng.log4testng.Logger (Logger.java:info:112) - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
-INFO  | 2026-03-14 21:27:24 | [main] testng.log4testng.Logger (Logger.java:info:112) - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
-INFO  | 2026-03-14 21:27:24 | [main] testng.log4testng.Logger (Logger.java:info:112) - [Utils] MethodGroupsHelper.sortMethods() took 8 ms.
-INFO  | 2026-03-14 21:27:24 | [main] testng.log4testng.Logger (Logger.java:info:112) - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 10 ms.
-INFO  | 2026-03-14 21:27:24 | [main] testng.log4testng.Logger (Logger.java:info:112) - [Utils] MethodGroupsHelper.sortMethods() took 2 ms.
-INFO  | 2026-03-14 21:27:24 | [main] testng.log4testng.Logger (Logger.java:info:112) - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
-INFO  | 2026-03-14 21:27:24 | [main] testng.log4testng.Logger (Logger.java:info:112) - [Utils] MethodGroupsHelper.sortMethods() took 2 ms.
-INFO  | 2026-03-14 21:27:24 | [main] testng.log4testng.Logger (Logger.java:info:112) - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
-INFO  | 2026-03-14 21:27:24 | [main] testng.log4testng.Logger (Logger.java:info:112) - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
-INFO  | 2026-03-14 21:27:24 | [main] testng.log4testng.Logger (Logger.java:info:112) - [TestNG] Running:
-  C:\Users\NGHIA\OneDrive\Documents\AutoRelearn\Automation_Testing\src\test\resources\testsuites\UserTestsuites.xml
+DEBUG | 2026-03-22 18:12:08 | [main] testng.log4testng.Logger (Logger.java:debug:82) - suiteXmlPath: "C:\Users\NGHIA\OneDrive\Documents\AutoRelearn\Automation_Testing\src\test\resources\testsuites\NewCustomerTestSuites.yaml"
+INFO  | 2026-03-22 18:12:09 | [main] testng.log4testng.Logger (Logger.java:info:112) - [TestNG] Running:
+  C:\Users\NGHIA\OneDrive\Documents\AutoRelearn\Automation_Testing\src\test\resources\testsuites\NewCustomerTestSuites.yaml
 
-INFO  | 2026-03-14 21:27:24 | [main] testng.log4testng.Logger (Logger.java:info:112) - ============================Starting test suite=========================
-INFO  | 2026-03-14 21:27:24 | [main] common.helper.FileHelper (FileHelper.java:deleteFolder:21) - Deleting folder: C:\Users\NGHIA\OneDrive\Documents\AutoRelearn\Automation_Testing\target\allure-results
-INFO  | 2026-03-14 21:27:24 | [main] common.helper.FileHelper (FileHelper.java:deleteFolder:21) - Deleting folder: C:\Users\NGHIA\OneDrive\Documents\AutoRelearn\Automation_Testing\target\allure-results\009aecae-9023-4e55-9bce-8f8cb0dea527-container.json
-INFO  | 2026-03-14 21:27:24 | [main] common.helper.FileHelper (FileHelper.java:deleteFolder:21) - Deleting folder: C:\Users\NGHIA\OneDrive\Documents\AutoRelearn\Automation_Testing\target\allure-results\01c00712-1212-4dd3-80e1-b5daad64f595-container.json
-INFO  | 2026-03-14 21:27:24 | [main] common.helper.FileHelper (FileHelper.java:deleteFolder:21) - Deleting folder: C:\Users\NGHIA\OneDrive\Documents\AutoRelearn\Automation_Testing\target\allure-results\01e0adc6-d50d-499e-af14-8fee0d0830c8-attachment
-INFO  | 2026-03-14 21:27:24 | [main] common.helper.FileHelper (FileHelper.java:deleteFolder:21) - Deleting folder: C:\Users\NGHIA\OneDrive\Documents\AutoRelearn\Automation_Testing\target\allure-results\05a03ac7-f4e2-4861-bb6d-fd634009f04c-attachment
-INFO  | 2026-03-14 21:27:24 | [main] common.helper.FileHelper (FileHelper.java:deleteFolder:21) - Deleting folder: C:\Users\NGHIA\OneDrive\Documents\AutoRelearn\Automation_Testing\target\allure-results\0628d266-dbf2-4740-b88e-4560dcd2b7dc-attachment
-INFO  | 2026-03-14 21:27:24 | [main] common.helper.FileHelper (FileHelper.java:deleteFolder:21) - Deleting folder: C:\Users\NGHIA\OneDrive\Documents\AutoRelearn\Automation_Testing\target\allure-results\092f99e2-6186-4351-b9be-45b32d2cfa68-result.json
-INFO  | 2026-03-14 21:27:24 | [main] common.helper.FileHelper (FileHelper.java:deleteFolder:21) - Deleting folder: C:\Users\NGHIA\OneDrive\Documents\AutoRelearn\Automation_Testing\target\allure-results\0b170834-8951-4487-8ffe-d4b581ce0b70-attachment
-INFO  | 2026-03-14 21:27:24 | [main] common.helper.FileHelper (FileHelper.java:deleteFolder:21) - Deleting folder: C:\Users\NGHIA\OneDrive\Documents\AutoRelearn\Automation_Testing\target\allure-results\0bffd9bb-82fc-4710-8985-97053975cb6f-container.json
-INFO  | 2026-03-14 21:27:24 | [main] common.helper.FileHelper (FileHelper.java:deleteFolder:21) - Deleting folder: C:\Users\NGHIA\OneDrive\Documents\AutoRelearn\Automation_Testing\target\allure-results\0efa3b13-7b94-4c4c-bf47-fe1d0ecc6a77-container.json
-INFO  | 2026-03-14 21:27:24 | [main] common.helper.FileHelper (FileHelper.java:deleteFolder:21) - Deleting folder: C:\Users\NGHIA\OneDrive\Documents\AutoRelearn\Automation_Testing\target\allure-results\11a74464-74c6-478e-af4d-6eb1d17c1abe-attachment
-INFO  | 2026-03-14 21:27:24 | [main] common.helper.FileHelper (FileHelper.java:deleteFolder:21) - Deleting folder: C:\Users\NGHIA\OneDrive\Documents\AutoRelearn\Automation_Testing\target\allure-results\185babc7-9b2b-454e-9929-3ad5d328cbac-attachment
-INFO  | 2026-03-14 21:27:24 | [main] common.helper.FileHelper (FileHelper.java:deleteFolder:21) - Deleting folder: C:\Users\NGHIA\OneDrive\Documents\AutoRelearn\Automation_Testing\target\allure-results\1b3d1c81-ba2c-415b-8963-e38cb68ed4d1-attachment
-INFO  | 2026-03-14 21:27:24 | [main] common.helper.FileHelper (FileHelper.java:deleteFolder:21) - Deleting folder: C:\Users\NGHIA\OneDrive\Documents\AutoRelearn\Automation_Testing\target\allure-results\23007660-e43a-4890-9e83-7dc7608fa91e-attachment
-INFO  | 2026-03-14 21:27:24 | [main] common.helper.FileHelper (FileHelper.java:deleteFolder:21) - Deleting folder: C:\Users\NGHIA\OneDrive\Documents\AutoRelearn\Automation_Testing\target\allure-results\24ee82e2-19a5-4472-bb03-53764306fe1a-container.json
-INFO  | 2026-03-14 21:27:24 | [main] common.helper.FileHelper (FileHelper.java:deleteFolder:21) - Deleting folder: C:\Users\NGHIA\OneDrive\Documents\AutoRelearn\Automation_Testing\target\allure-results\2abb4e53-7534-4497-894c-2837e97d13bc-attachment
-INFO  | 2026-03-14 21:27:24 | [main] common.helper.FileHelper (FileHelper.java:deleteFolder:21) - Deleting folder: C:\Users\NGHIA\OneDrive\Documents\AutoRelearn\Automation_Testing\target\allure-results\3373ad75-1b7e-4ed7-bbe7-6f78b0da8193-attachment
-INFO  | 2026-03-14 21:27:24 | [main] common.helper.FileHelper (FileHelper.java:deleteFolder:21) - Deleting folder: C:\Users\NGHIA\OneDrive\Documents\AutoRelearn\Automation_Testing\target\allure-results\3a2f2fd7-1e44-4529-922c-5e7275b6788d-attachment
-INFO  | 2026-03-14 21:27:24 | [main] common.helper.FileHelper (FileHelper.java:deleteFolder:21) - Deleting folder: C:\Users\NGHIA\OneDrive\Documents\AutoRelearn\Automation_Testing\target\allure-results\43998693-e52d-45d0-a6d8-9288642732c1-container.json
-INFO  | 2026-03-14 21:27:24 | [main] common.helper.FileHelper (FileHelper.java:deleteFolder:21) - Deleting folder: C:\Users\NGHIA\OneDrive\Documents\AutoRelearn\Automation_Testing\target\allure-results\5062cecc-8282-4e69-bf0f-0c006e8c6184-attachment
-INFO  | 2026-03-14 21:27:24 | [main] common.helper.FileHelper (FileHelper.java:deleteFolder:21) - Deleting folder: C:\Users\NGHIA\OneDrive\Documents\AutoRelearn\Automation_Testing\target\allure-results\59965026-be9c-499d-bddf-dea059308648-container.json
-INFO  | 2026-03-14 21:27:24 | [main] common.helper.FileHelper (FileHelper.java:deleteFolder:21) - Deleting folder: C:\Users\NGHIA\OneDrive\Documents\AutoRelearn\Automation_Testing\target\allure-results\5d600634-6e70-4db9-ae04-ddc4f4f12c5a-attachment
-INFO  | 2026-03-14 21:27:24 | [main] common.helper.FileHelper (FileHelper.java:deleteFolder:21) - Deleting folder: C:\Users\NGHIA\OneDrive\Documents\AutoRelearn\Automation_Testing\target\allure-results\5db9a546-ac67-43b0-8929-1793755c9f7f-attachment
-INFO  | 2026-03-14 21:27:24 | [main] common.helper.FileHelper (FileHelper.java:deleteFolder:21) - Deleting folder: C:\Users\NGHIA\OneDrive\Documents\AutoRelearn\Automation_Testing\target\allure-results\602744ed-c4c4-4c0f-90f7-b8925d49ddd1-attachment
-INFO  | 2026-03-14 21:27:24 | [main] common.helper.FileHelper (FileHelper.java:deleteFolder:21) - Deleting folder: C:\Users\NGHIA\OneDrive\Documents\AutoRelearn\Automation_Testing\target\allure-results\65d7301a-3a2f-4a0d-937c-ac8918237527-attachment
-INFO  | 2026-03-14 21:27:24 | [main] common.helper.FileHelper (FileHelper.java:deleteFolder:21) - Deleting folder: C:\Users\NGHIA\OneDrive\Documents\AutoRelearn\Automation_Testing\target\allure-results\65d768af-3a60-407d-8094-9498db234fcc-attachment
-INFO  | 2026-03-14 21:27:24 | [main] common.helper.FileHelper (FileHelper.java:deleteFolder:21) - Deleting folder: C:\Users\NGHIA\OneDrive\Documents\AutoRelearn\Automation_Testing\target\allure-results\6ab74491-9eab-4a42-818f-2733f7fd1fca-container.json
-INFO  | 2026-03-14 21:27:24 | [main] common.helper.FileHelper (FileHelper.java:deleteFolder:21) - Deleting folder: C:\Users\NGHIA\OneDrive\Documents\AutoRelearn\Automation_Testing\target\allure-results\6f922a39-822b-4598-9570-63e0715218c9-attachment
-INFO  | 2026-03-14 21:27:24 | [main] common.helper.FileHelper (FileHelper.java:deleteFolder:21) - Deleting folder: C:\Users\NGHIA\OneDrive\Documents\AutoRelearn\Automation_Testing\target\allure-results\754d585d-b13d-49ee-a6ba-f8b9ac042235-attachment
-INFO  | 2026-03-14 21:27:24 | [main] common.helper.FileHelper (FileHelper.java:deleteFolder:21) - Deleting folder: C:\Users\NGHIA\OneDrive\Documents\AutoRelearn\Automation_Testing\target\allure-results\7af43daa-4e00-492b-bb40-5c1f8b083d90-result.json
-INFO  | 2026-03-14 21:27:24 | [main] common.helper.FileHelper (FileHelper.java:deleteFolder:21) - Deleting folder: C:\Users\NGHIA\OneDrive\Documents\AutoRelearn\Automation_Testing\target\allure-results\7b128c38-37cc-48fb-9551-7c26436ef47f-attachment
-INFO  | 2026-03-14 21:27:24 | [main] common.helper.FileHelper (FileHelper.java:deleteFolder:21) - Deleting folder: C:\Users\NGHIA\OneDrive\Documents\AutoRelearn\Automation_Testing\target\allure-results\7f0676b5-c94e-4112-8ca2-e0ea669c0dc0-attachment
-INFO  | 2026-03-14 21:27:24 | [main] common.helper.FileHelper (FileHelper.java:deleteFolder:21) - Deleting folder: C:\Users\NGHIA\OneDrive\Documents\AutoRelearn\Automation_Testing\target\allure-results\7f18e50b-ce38-41a8-b588-c025e7a47558-container.json
-INFO  | 2026-03-14 21:27:24 | [main] common.helper.FileHelper (FileHelper.java:deleteFolder:21) - Deleting folder: C:\Users\NGHIA\OneDrive\Documents\AutoRelearn\Automation_Testing\target\allure-results\82f4137f-7d97-4082-8587-c66c140177bc-attachment
-INFO  | 2026-03-14 21:27:24 | [main] common.helper.FileHelper (FileHelper.java:deleteFolder:21) - Deleting folder: C:\Users\NGHIA\OneDrive\Documents\AutoRelearn\Automation_Testing\target\allure-results\83927d30-932f-4e04-ac55-9f11173905e0-container.json
-INFO  | 2026-03-14 21:27:24 | [main] common.helper.FileHelper (FileHelper.java:deleteFolder:21) - Deleting folder: C:\Users\NGHIA\OneDrive\Documents\AutoRelearn\Automation_Testing\target\allure-results\9012fb34-35d6-466a-8887-5f96ac315467-container.json
-INFO  | 2026-03-14 21:27:24 | [main] common.helper.FileHelper (FileHelper.java:deleteFolder:21) - Deleting folder: C:\Users\NGHIA\OneDrive\Documents\AutoRelearn\Automation_Testing\target\allure-results\9276e34b-9f1a-4bdc-8d8c-62308a7a59dc-attachment
-INFO  | 2026-03-14 21:27:24 | [main] common.helper.FileHelper (FileHelper.java:deleteFolder:21) - Deleting folder: C:\Users\NGHIA\OneDrive\Documents\AutoRelearn\Automation_Testing\target\allure-results\96bfe8ec-c34e-4270-bb06-1f854d35a0f1-attachment
-INFO  | 2026-03-14 21:27:24 | [main] common.helper.FileHelper (FileHelper.java:deleteFolder:21) - Deleting folder: C:\Users\NGHIA\OneDrive\Documents\AutoRelearn\Automation_Testing\target\allure-results\a7ebb6fc-1d6d-4a41-8a04-a3c900c295c5-attachment
-INFO  | 2026-03-14 21:27:24 | [main] common.helper.FileHelper (FileHelper.java:deleteFolder:21) - Deleting folder: C:\Users\NGHIA\OneDrive\Documents\AutoRelearn\Automation_Testing\target\allure-results\aabca42c-77e4-4b48-bc07-1d228972fa68-attachment
-INFO  | 2026-03-14 21:27:24 | [main] common.helper.FileHelper (FileHelper.java:deleteFolder:21) - Deleting folder: C:\Users\NGHIA\OneDrive\Documents\AutoRelearn\Automation_Testing\target\allure-results\b2f02e9a-3b3f-4202-8610-d6b7289be5b0-attachment
-INFO  | 2026-03-14 21:27:24 | [main] common.helper.FileHelper (FileHelper.java:deleteFolder:21) - Deleting folder: C:\Users\NGHIA\OneDrive\Documents\AutoRelearn\Automation_Testing\target\allure-results\b383d62b-db0b-4e7f-92d0-138ddd39c89f-attachment
-INFO  | 2026-03-14 21:27:24 | [main] common.helper.FileHelper (FileHelper.java:deleteFolder:21) - Deleting folder: C:\Users\NGHIA\OneDrive\Documents\AutoRelearn\Automation_Testing\target\allure-results\b75f12c5-1207-4c39-822c-40813f1162ef-attachment
-INFO  | 2026-03-14 21:27:24 | [main] common.helper.FileHelper (FileHelper.java:deleteFolder:21) - Deleting folder: C:\Users\NGHIA\OneDrive\Documents\AutoRelearn\Automation_Testing\target\allure-results\bb5e2199-f5f8-4083-a89a-a9ca73617527-attachment
-INFO  | 2026-03-14 21:27:24 | [main] common.helper.FileHelper (FileHelper.java:deleteFolder:21) - Deleting folder: C:\Users\NGHIA\OneDrive\Documents\AutoRelearn\Automation_Testing\target\allure-results\bc798eba-379f-4ee7-ac19-556795f258f6-attachment
-INFO  | 2026-03-14 21:27:24 | [main] common.helper.FileHelper (FileHelper.java:deleteFolder:21) - Deleting folder: C:\Users\NGHIA\OneDrive\Documents\AutoRelearn\Automation_Testing\target\allure-results\c5c7a130-8d3d-4f0c-9761-8519707e4754-attachment
-INFO  | 2026-03-14 21:27:24 | [main] common.helper.FileHelper (FileHelper.java:deleteFolder:21) - Deleting folder: C:\Users\NGHIA\OneDrive\Documents\AutoRelearn\Automation_Testing\target\allure-results\c609b510-1e05-496c-b6e7-a5e0e29e20e1-container.json
-INFO  | 2026-03-14 21:27:24 | [main] common.helper.FileHelper (FileHelper.java:deleteFolder:21) - Deleting folder: C:\Users\NGHIA\OneDrive\Documents\AutoRelearn\Automation_Testing\target\allure-results\c656dd9a-2dd4-4ada-8edf-eb624f52ac14-attachment
-INFO  | 2026-03-14 21:27:24 | [main] common.helper.FileHelper (FileHelper.java:deleteFolder:21) - Deleting folder: C:\Users\NGHIA\OneDrive\Documents\AutoRelearn\Automation_Testing\target\allure-results\ca840a7e-ab39-4edc-9a55-af532cc03c15-attachment
-INFO  | 2026-03-14 21:27:24 | [main] common.helper.FileHelper (FileHelper.java:deleteFolder:21) - Deleting folder: C:\Users\NGHIA\OneDrive\Documents\AutoRelearn\Automation_Testing\target\allure-results\cf65e252-5d52-40c2-94ce-247a43f50220-container.json
-INFO  | 2026-03-14 21:27:24 | [main] common.helper.FileHelper (FileHelper.java:deleteFolder:21) - Deleting folder: C:\Users\NGHIA\OneDrive\Documents\AutoRelearn\Automation_Testing\target\allure-results\d054f198-4e72-401b-a091-7ffe43550264-container.json
-INFO  | 2026-03-14 21:27:24 | [main] common.helper.FileHelper (FileHelper.java:deleteFolder:21) - Deleting folder: C:\Users\NGHIA\OneDrive\Documents\AutoRelearn\Automation_Testing\target\allure-results\e3f13a47-59ce-42a6-a51d-56c699e1c46f-attachment
-INFO  | 2026-03-14 21:27:24 | [main] common.helper.FileHelper (FileHelper.java:deleteFolder:21) - Deleting folder: C:\Users\NGHIA\OneDrive\Documents\AutoRelearn\Automation_Testing\target\allure-results\eced1f3d-95b1-491f-97bc-77f9cf9d665a-container.json
-INFO  | 2026-03-14 21:27:24 | [main] common.helper.FileHelper (FileHelper.java:deleteFolder:21) - Deleting folder: C:\Users\NGHIA\OneDrive\Documents\AutoRelearn\Automation_Testing\target\allure-results\f10a0c7d-ec17-4b16-bf76-919f3800e735-result.json
-INFO  | 2026-03-14 21:27:24 | [main] common.helper.FileHelper (FileHelper.java:deleteFolder:21) - Deleting folder: C:\Users\NGHIA\OneDrive\Documents\AutoRelearn\Automation_Testing\target\allure-results\f193b0a8-8edd-4059-8c95-fc346c2f646f-attachment
-INFO  | 2026-03-14 21:27:24 | [main] common.helper.FileHelper (FileHelper.java:deleteFolder:21) - Deleting folder: C:\Users\NGHIA\OneDrive\Documents\AutoRelearn\Automation_Testing\target\allure-results\ffa09dc0-bdb0-4037-bc61-fd3559df5b1d-result.json
-INFO  | 2026-03-14 21:27:24 | [main] common.helper.FileHelper (FileHelper.java:deleteFolder:35) - Folder successfully deleted
-INFO  | 2026-03-14 21:27:24 | [main] testng.log4testng.Logger (Logger.java:info:112) - ===================Before Test==================
-INFO  | 2026-03-14 21:27:24 | [main] common.keyword.WebUI (WebUI.java:openBrowser:30) - Opening browser: CHROME
-DEBUG | 2026-03-14 21:27:24 | [main] bonigarcia.wdm.WebDriverManager (WebDriverManager.java:<init>:229) - Using WebDriverManager 6.1.0
-DEBUG | 2026-03-14 21:27:25 | [main] wdm.cache.ResolutionCache (ResolutionCache.java:checkKeyInResolutionCache:186) - Resolution chrome=145 in cache (valid until 22:15:46 14/03/2026 GMT+07:00)
-DEBUG | 2026-03-14 21:27:25 | [main] wdm.cache.ResolutionCache (ResolutionCache.java:checkKeyInResolutionCache:186) - Resolution chrome145=145.0.7632.117 in cache (valid until 21:15:46 15/03/2026 GMT+07:00)
-INFO  | 2026-03-14 21:27:25 | [main] bonigarcia.wdm.WebDriverManager (WebDriverManager.java:resolveDriverVersion:1246) - Using chromedriver 145.0.7632.117 (resolved driver for Chrome 145)
-DEBUG | 2026-03-14 21:27:25 | [main] bonigarcia.wdm.WebDriverManager (WebDriverManager.java:manage:1195) - Driver chromedriver 145.0.7632.117 found in cache
-INFO  | 2026-03-14 21:27:25 | [main] bonigarcia.wdm.WebDriverManager (WebDriverManager.java:exportDriver:1308) - Exporting webdriver.chrome.driver as C:\Users\NGHIA\.cache\selenium\chromedriver\win64\145.0.7632.117\chromedriver.exe
-INFO  | 2026-03-14 21:27:28 | [main] common.keyword.WebUI (WebUI.java:openBrowser:51) - Navigating to URL: https://demoqa.com/webtables
-INFO  | 2026-03-14 21:27:30 | [main] common.keyword.WebUI (WebUI.java:openBrowser:53) - Navigated to URL: https://demoqa.com/webtables
-INFO  | 2026-03-14 21:27:30 | [main] common.keyword.WebUI (WebUI.java:maximizeWindow:138) - Maximizing window
-INFO  | 2026-03-14 21:27:30 | [main] common.keyword.WebUI (WebUI.java:maximizeWindow:140) - Maximized window
-INFO  | 2026-03-14 21:27:30 | [main] testng.log4testng.Logger (Logger.java:info:112) - [Utils] DynamicGraphHelper.createDynamicGraph() took 20 ms.
-INFO  | 2026-03-14 21:27:30 | [main] testng.log4testng.Logger (Logger.java:info:112) - ================================ Start method ==================================
-DEBUG | 2026-03-14 21:27:31 | [main] internal.path.CompiledPath (CompiledPath.java:evaluate:93) - Evaluating path: $['BTN_ADD']
-INFO  | 2026-03-14 21:27:31 | [main] common.keyword.WebUI (WebUI.java:findWebElement:161) - Finding web element: //button[@id='addNewRecordButton']
-INFO  | 2026-03-14 21:27:31 | [main] common.keyword.WebUI (WebUI.java:findWebElement:169) - Found web element: //button[@id='addNewRecordButton']
-INFO  | 2026-03-14 21:27:31 | [main] common.keyword.WebUI (WebUI.java:findWebElement:170) - Time taken to find web element: 0.0
-INFO  | 2026-03-14 21:27:31 | [main] common.keyword.WebUI (WebUI.java:takeScreenSHotAndHighlight:859) - Taking screenshot
-INFO  | 2026-03-14 21:27:32 | [main] common.keyword.WebUI (WebUI.java:takeScreenSHotAndHighlight:866) - Taking screenshot successful
-DEBUG | 2026-03-14 21:27:32 | [main] internal.path.CompiledPath (CompiledPath.java:evaluate:93) - Evaluating path: $['BTN_ADD']
-INFO  | 2026-03-14 21:27:32 | [main] common.keyword.WebUI (WebUI.java:click:226) - Clicking on element: //button[@id='addNewRecordButton']
-INFO  | 2026-03-14 21:27:32 | [main] common.keyword.WebUI (WebUI.java:click:230) - Clicked on element: //button[@id='addNewRecordButton']
-INFO  | 2026-03-14 21:27:32 | [main] common.keyword.WebUI (WebUI.java:takeScreenshot:842) - Taking screenshot
-INFO  | 2026-03-14 21:27:32 | [main] common.keyword.WebUI (WebUI.java:takeScreenshot:845) - Taking screenshot successful
-DEBUG | 2026-03-14 21:27:32 | [main] internal.path.CompiledPath (CompiledPath.java:evaluate:93) - Evaluating path: $['REGISTRATION_FORM_POPUP_TXT_FIRST_NAME']
-INFO  | 2026-03-14 21:27:32 | [main] common.keyword.WebUI (WebUI.java:findWebElement:161) - Finding web element: //form[@id='userForm']//input[@id='firstName']
-INFO  | 2026-03-14 21:27:32 | [main] common.keyword.WebUI (WebUI.java:findWebElement:169) - Found web element: //form[@id='userForm']//input[@id='firstName']
-INFO  | 2026-03-14 21:27:32 | [main] common.keyword.WebUI (WebUI.java:findWebElement:170) - Time taken to find web element: 0.0
-INFO  | 2026-03-14 21:27:32 | [main] common.keyword.WebUI (WebUI.java:takeScreenSHotAndHighlight:859) - Taking screenshot
-INFO  | 2026-03-14 21:27:32 | [main] common.keyword.WebUI (WebUI.java:takeScreenSHotAndHighlight:866) - Taking screenshot successful
-DEBUG | 2026-03-14 21:27:32 | [main] internal.path.CompiledPath (CompiledPath.java:evaluate:93) - Evaluating path: $['REGISTRATION_FORM_POPUP_TXT_FIRST_NAME']
-INFO  | 2026-03-14 21:27:32 | [main] common.keyword.WebUI (WebUI.java:type:214) - Sending keys to element: //form[@id='userForm']//input[@id='firstName']
-INFO  | 2026-03-14 21:27:33 | [main] common.keyword.WebUI (WebUI.java:type:217) - Sending keys to element: //form[@id='userForm']//input[@id='firstName']
-INFO  | 2026-03-14 21:27:33 | [main] common.keyword.WebUI (WebUI.java:takeScreenshot:842) - Taking screenshot
-INFO  | 2026-03-14 21:27:33 | [main] common.keyword.WebUI (WebUI.java:takeScreenshot:845) - Taking screenshot successful
-DEBUG | 2026-03-14 21:27:33 | [main] internal.path.CompiledPath (CompiledPath.java:evaluate:93) - Evaluating path: $['REGISTRATION_FORM_POPUP_TXT_LAST_NAME']
-INFO  | 2026-03-14 21:27:33 | [main] common.keyword.WebUI (WebUI.java:findWebElement:161) - Finding web element: //form[@id='userForm']//input[@id='lastName']
-INFO  | 2026-03-14 21:27:33 | [main] common.keyword.WebUI (WebUI.java:findWebElement:169) - Found web element: //form[@id='userForm']//input[@id='lastName']
-INFO  | 2026-03-14 21:27:33 | [main] common.keyword.WebUI (WebUI.java:findWebElement:170) - Time taken to find web element: 0.0
-INFO  | 2026-03-14 21:27:33 | [main] common.keyword.WebUI (WebUI.java:takeScreenSHotAndHighlight:859) - Taking screenshot
-INFO  | 2026-03-14 21:27:33 | [main] common.keyword.WebUI (WebUI.java:takeScreenSHotAndHighlight:866) - Taking screenshot successful
-DEBUG | 2026-03-14 21:27:33 | [main] internal.path.CompiledPath (CompiledPath.java:evaluate:93) - Evaluating path: $['REGISTRATION_FORM_POPUP_TXT_LAST_NAME']
-INFO  | 2026-03-14 21:27:33 | [main] common.keyword.WebUI (WebUI.java:type:214) - Sending keys to element: //form[@id='userForm']//input[@id='lastName']
-INFO  | 2026-03-14 21:27:33 | [main] common.keyword.WebUI (WebUI.java:type:217) - Sending keys to element: //form[@id='userForm']//input[@id='lastName']
-INFO  | 2026-03-14 21:27:33 | [main] common.keyword.WebUI (WebUI.java:takeScreenshot:842) - Taking screenshot
-INFO  | 2026-03-14 21:27:33 | [main] common.keyword.WebUI (WebUI.java:takeScreenshot:845) - Taking screenshot successful
-DEBUG | 2026-03-14 21:27:33 | [main] internal.path.CompiledPath (CompiledPath.java:evaluate:93) - Evaluating path: $['REGISTRATION_FORM_POPUP_TXT_EMAIL']
-INFO  | 2026-03-14 21:27:33 | [main] common.keyword.WebUI (WebUI.java:findWebElement:161) - Finding web element: //form[@id='userForm']//input[@id='userEmail']
-INFO  | 2026-03-14 21:27:33 | [main] common.keyword.WebUI (WebUI.java:findWebElement:169) - Found web element: //form[@id='userForm']//input[@id='userEmail']
-INFO  | 2026-03-14 21:27:33 | [main] common.keyword.WebUI (WebUI.java:findWebElement:170) - Time taken to find web element: 0.0
-INFO  | 2026-03-14 21:27:33 | [main] common.keyword.WebUI (WebUI.java:takeScreenSHotAndHighlight:859) - Taking screenshot
-INFO  | 2026-03-14 21:27:33 | [main] common.keyword.WebUI (WebUI.java:takeScreenSHotAndHighlight:866) - Taking screenshot successful
-DEBUG | 2026-03-14 21:27:33 | [main] internal.path.CompiledPath (CompiledPath.java:evaluate:93) - Evaluating path: $['REGISTRATION_FORM_POPUP_TXT_EMAIL']
-INFO  | 2026-03-14 21:27:34 | [main] common.keyword.WebUI (WebUI.java:type:214) - Sending keys to element: //form[@id='userForm']//input[@id='userEmail']
-INFO  | 2026-03-14 21:27:34 | [main] common.keyword.WebUI (WebUI.java:type:217) - Sending keys to element: //form[@id='userForm']//input[@id='userEmail']
-INFO  | 2026-03-14 21:27:34 | [main] common.keyword.WebUI (WebUI.java:takeScreenshot:842) - Taking screenshot
-INFO  | 2026-03-14 21:27:34 | [main] common.keyword.WebUI (WebUI.java:takeScreenshot:845) - Taking screenshot successful
-DEBUG | 2026-03-14 21:27:34 | [main] internal.path.CompiledPath (CompiledPath.java:evaluate:93) - Evaluating path: $['REGISTRATION_FORM_POPUP_TXT_AGE']
-INFO  | 2026-03-14 21:27:34 | [main] common.keyword.WebUI (WebUI.java:findWebElement:161) - Finding web element: //form[@id='userForm']//input[@id='age']
-INFO  | 2026-03-14 21:27:34 | [main] common.keyword.WebUI (WebUI.java:findWebElement:169) - Found web element: //form[@id='userForm']//input[@id='age']
-INFO  | 2026-03-14 21:27:34 | [main] common.keyword.WebUI (WebUI.java:findWebElement:170) - Time taken to find web element: 0.0
-INFO  | 2026-03-14 21:27:34 | [main] common.keyword.WebUI (WebUI.java:takeScreenSHotAndHighlight:859) - Taking screenshot
-INFO  | 2026-03-14 21:27:34 | [main] common.keyword.WebUI (WebUI.java:takeScreenSHotAndHighlight:866) - Taking screenshot successful
-DEBUG | 2026-03-14 21:27:34 | [main] internal.path.CompiledPath (CompiledPath.java:evaluate:93) - Evaluating path: $['REGISTRATION_FORM_POPUP_TXT_AGE']
-INFO  | 2026-03-14 21:27:34 | [main] common.keyword.WebUI (WebUI.java:type:214) - Sending keys to element: //form[@id='userForm']//input[@id='age']
-INFO  | 2026-03-14 21:27:34 | [main] common.keyword.WebUI (WebUI.java:type:217) - Sending keys to element: //form[@id='userForm']//input[@id='age']
-INFO  | 2026-03-14 21:27:34 | [main] common.keyword.WebUI (WebUI.java:takeScreenshot:842) - Taking screenshot
-INFO  | 2026-03-14 21:27:34 | [main] common.keyword.WebUI (WebUI.java:takeScreenshot:845) - Taking screenshot successful
-DEBUG | 2026-03-14 21:27:34 | [main] internal.path.CompiledPath (CompiledPath.java:evaluate:93) - Evaluating path: $['REGISTRATION_FORM_POPUP_TXT_SALARY']
-INFO  | 2026-03-14 21:27:34 | [main] common.keyword.WebUI (WebUI.java:findWebElement:161) - Finding web element: //form[@id='userForm']//input[@id='salary']
-INFO  | 2026-03-14 21:27:34 | [main] common.keyword.WebUI (WebUI.java:findWebElement:169) - Found web element: //form[@id='userForm']//input[@id='salary']
-INFO  | 2026-03-14 21:27:34 | [main] common.keyword.WebUI (WebUI.java:findWebElement:170) - Time taken to find web element: 0.0
-INFO  | 2026-03-14 21:27:34 | [main] common.keyword.WebUI (WebUI.java:takeScreenSHotAndHighlight:859) - Taking screenshot
-INFO  | 2026-03-14 21:27:35 | [main] common.keyword.WebUI (WebUI.java:takeScreenSHotAndHighlight:866) - Taking screenshot successful
-DEBUG | 2026-03-14 21:27:35 | [main] internal.path.CompiledPath (CompiledPath.java:evaluate:93) - Evaluating path: $['REGISTRATION_FORM_POPUP_TXT_SALARY']
-INFO  | 2026-03-14 21:27:35 | [main] common.keyword.WebUI (WebUI.java:type:214) - Sending keys to element: //form[@id='userForm']//input[@id='salary']
-INFO  | 2026-03-14 21:27:35 | [main] common.keyword.WebUI (WebUI.java:type:217) - Sending keys to element: //form[@id='userForm']//input[@id='salary']
-INFO  | 2026-03-14 21:27:35 | [main] common.keyword.WebUI (WebUI.java:takeScreenshot:842) - Taking screenshot
-INFO  | 2026-03-14 21:27:35 | [main] common.keyword.WebUI (WebUI.java:takeScreenshot:845) - Taking screenshot successful
-DEBUG | 2026-03-14 21:27:35 | [main] internal.path.CompiledPath (CompiledPath.java:evaluate:93) - Evaluating path: $['REGISTRATION_FORM_POPUP_TXT_DEPARTMENT']
-INFO  | 2026-03-14 21:27:35 | [main] common.keyword.WebUI (WebUI.java:findWebElement:161) - Finding web element: //form[@id='userForm']//input[@id='department']
-INFO  | 2026-03-14 21:27:35 | [main] common.keyword.WebUI (WebUI.java:findWebElement:169) - Found web element: //form[@id='userForm']//input[@id='department']
-INFO  | 2026-03-14 21:27:35 | [main] common.keyword.WebUI (WebUI.java:findWebElement:170) - Time taken to find web element: 0.0
-INFO  | 2026-03-14 21:27:35 | [main] common.keyword.WebUI (WebUI.java:takeScreenSHotAndHighlight:859) - Taking screenshot
-INFO  | 2026-03-14 21:27:35 | [main] common.keyword.WebUI (WebUI.java:takeScreenSHotAndHighlight:866) - Taking screenshot successful
-DEBUG | 2026-03-14 21:27:35 | [main] internal.path.CompiledPath (CompiledPath.java:evaluate:93) - Evaluating path: $['REGISTRATION_FORM_POPUP_TXT_DEPARTMENT']
-INFO  | 2026-03-14 21:27:35 | [main] common.keyword.WebUI (WebUI.java:type:214) - Sending keys to element: //form[@id='userForm']//input[@id='department']
-INFO  | 2026-03-14 21:27:35 | [main] common.keyword.WebUI (WebUI.java:type:217) - Sending keys to element: //form[@id='userForm']//input[@id='department']
-INFO  | 2026-03-14 21:27:35 | [main] common.keyword.WebUI (WebUI.java:takeScreenshot:842) - Taking screenshot
-INFO  | 2026-03-14 21:27:35 | [main] common.keyword.WebUI (WebUI.java:takeScreenshot:845) - Taking screenshot successful
-DEBUG | 2026-03-14 21:27:35 | [main] internal.path.CompiledPath (CompiledPath.java:evaluate:93) - Evaluating path: $['REGISTRATION_FORM_POPUP_BTN_SUBMIT']
-INFO  | 2026-03-14 21:27:35 | [main] common.keyword.WebUI (WebUI.java:findWebElement:161) - Finding web element: //button[@id='submit']
-INFO  | 2026-03-14 21:27:36 | [main] common.keyword.WebUI (WebUI.java:findWebElement:169) - Found web element: //button[@id='submit']
-INFO  | 2026-03-14 21:27:36 | [main] common.keyword.WebUI (WebUI.java:findWebElement:170) - Time taken to find web element: 0.0
-INFO  | 2026-03-14 21:27:36 | [main] common.keyword.WebUI (WebUI.java:takeScreenSHotAndHighlight:859) - Taking screenshot
-INFO  | 2026-03-14 21:27:36 | [main] common.keyword.WebUI (WebUI.java:takeScreenSHotAndHighlight:866) - Taking screenshot successful
-DEBUG | 2026-03-14 21:27:36 | [main] internal.path.CompiledPath (CompiledPath.java:evaluate:93) - Evaluating path: $['REGISTRATION_FORM_POPUP_BTN_SUBMIT']
-INFO  | 2026-03-14 21:27:36 | [main] common.keyword.WebUI (WebUI.java:click:226) - Clicking on element: //button[@id='submit']
-INFO  | 2026-03-14 21:27:36 | [main] common.keyword.WebUI (WebUI.java:click:230) - Clicked on element: //button[@id='submit']
-INFO  | 2026-03-14 21:27:36 | [main] common.keyword.WebUI (WebUI.java:takeScreenshot:842) - Taking screenshot
-INFO  | 2026-03-14 21:27:36 | [main] common.keyword.WebUI (WebUI.java:takeScreenshot:845) - Taking screenshot successful
-INFO  | 2026-03-14 21:27:36 | [main] common.keyword.WebUI (WebUI.java:delayInSeconds:148) - Delaying in 3 seconds
-INFO  | 2026-03-14 21:27:39 | [main] common.keyword.WebUI (WebUI.java:delayInSeconds:150) - Delayed in 3 seconds
-DEBUG | 2026-03-14 21:27:39 | [main] internal.path.CompiledPath (CompiledPath.java:evaluate:93) - Evaluating path: $['TXT_SEARCH_USER']
-INFO  | 2026-03-14 21:27:39 | [main] common.keyword.WebUI (WebUI.java:findWebElement:161) - Finding web element: //input[@id='searchBox']
-INFO  | 2026-03-14 21:27:39 | [main] common.keyword.WebUI (WebUI.java:findWebElement:169) - Found web element: //input[@id='searchBox']
-INFO  | 2026-03-14 21:27:39 | [main] common.keyword.WebUI (WebUI.java:findWebElement:170) - Time taken to find web element: 0.0
-INFO  | 2026-03-14 21:27:39 | [main] common.keyword.WebUI (WebUI.java:takeScreenSHotAndHighlight:859) - Taking screenshot
-INFO  | 2026-03-14 21:27:39 | [main] common.keyword.WebUI (WebUI.java:takeScreenSHotAndHighlight:866) - Taking screenshot successful
-DEBUG | 2026-03-14 21:27:39 | [main] internal.path.CompiledPath (CompiledPath.java:evaluate:93) - Evaluating path: $['TXT_SEARCH_USER']
-INFO  | 2026-03-14 21:27:39 | [main] common.keyword.WebUI (WebUI.java:type:214) - Sending keys to element: //input[@id='searchBox']
-INFO  | 2026-03-14 21:27:39 | [main] common.keyword.WebUI (WebUI.java:type:217) - Sending keys to element: //input[@id='searchBox']
-INFO  | 2026-03-14 21:27:39 | [main] common.keyword.WebUI (WebUI.java:takeScreenshot:842) - Taking screenshot
-INFO  | 2026-03-14 21:27:40 | [main] common.keyword.WebUI (WebUI.java:takeScreenshot:845) - Taking screenshot successful
-INFO  | 2026-03-14 21:27:40 | [main] testng.log4testng.Logger (Logger.java:info:112) - ================================== Tear down ===================================
-INFO  | 2026-03-14 21:27:40 | [main] common.keyword.WebUI (WebUI.java:closeBrowser:62) - Closing browser
-INFO  | 2026-03-14 21:27:40 | [main] common.keyword.WebUI (WebUI.java:closeBrowser:64) - Closed browser
-INFO  | 2026-03-14 21:27:40 | [main] testng.log4testng.Logger (Logger.java:info:112) - [TestNG] Time taken by org.testng.internal.ExitCodeListener@3398ed12: 0 ms
+INFO  | 2026-03-22 18:12:10 | [main] testng.log4testng.Logger (Logger.java:info:112) - ============================Starting test suite=========================
+INFO  | 2026-03-22 18:12:10 | [main] common.helper.FileHelper (FileHelper.java:deleteFolder:21) - Deleting folder: C:\Users\NGHIA\OneDrive\Documents\AutoRelearn\Automation_Testing\target\allure-results
+INFO  | 2026-03-22 18:12:10 | [main] common.helper.FileHelper (FileHelper.java:deleteFolder:21) - Deleting folder: C:\Users\NGHIA\OneDrive\Documents\AutoRelearn\Automation_Testing\target\allure-results\07c7cd57-a662-4d69-b478-93d44d2c64d2-attachment
+INFO  | 2026-03-22 18:12:10 | [main] common.helper.FileHelper (FileHelper.java:deleteFolder:36) - Deleted folder: C:\Users\NGHIA\OneDrive\Documents\AutoRelearn\Automation_Testing\target\allure-results\07c7cd57-a662-4d69-b478-93d44d2c64d2-attachment
+INFO  | 2026-03-22 18:12:10 | [main] common.helper.FileHelper (FileHelper.java:deleteFolder:21) - Deleting folder: C:\Users\NGHIA\OneDrive\Documents\AutoRelearn\Automation_Testing\target\allure-results\190897f6-c5ed-4544-91a4-5e08ab9a8d5d-container.json
+INFO  | 2026-03-22 18:12:10 | [main] common.helper.FileHelper (FileHelper.java:deleteFolder:36) - Deleted folder: C:\Users\NGHIA\OneDrive\Documents\AutoRelearn\Automation_Testing\target\allure-results\190897f6-c5ed-4544-91a4-5e08ab9a8d5d-container.json
+INFO  | 2026-03-22 18:12:10 | [main] common.helper.FileHelper (FileHelper.java:deleteFolder:21) - Deleting folder: C:\Users\NGHIA\OneDrive\Documents\AutoRelearn\Automation_Testing\target\allure-results\21ba4675-3c42-4e9b-9c81-4dfadca5166a-container.json
+INFO  | 2026-03-22 18:12:10 | [main] common.helper.FileHelper (FileHelper.java:deleteFolder:36) - Deleted folder: C:\Users\NGHIA\OneDrive\Documents\AutoRelearn\Automation_Testing\target\allure-results\21ba4675-3c42-4e9b-9c81-4dfadca5166a-container.json
+INFO  | 2026-03-22 18:12:10 | [main] common.helper.FileHelper (FileHelper.java:deleteFolder:21) - Deleting folder: C:\Users\NGHIA\OneDrive\Documents\AutoRelearn\Automation_Testing\target\allure-results\2c7e96dd-760b-4ec9-a9be-76d75c5ca666-attachment
+INFO  | 2026-03-22 18:12:10 | [main] common.helper.FileHelper (FileHelper.java:deleteFolder:36) - Deleted folder: C:\Users\NGHIA\OneDrive\Documents\AutoRelearn\Automation_Testing\target\allure-results\2c7e96dd-760b-4ec9-a9be-76d75c5ca666-attachment
+INFO  | 2026-03-22 18:12:10 | [main] common.helper.FileHelper (FileHelper.java:deleteFolder:21) - Deleting folder: C:\Users\NGHIA\OneDrive\Documents\AutoRelearn\Automation_Testing\target\allure-results\3200e2e6-26b7-43a7-9b74-59537fd4dde9-attachment
+INFO  | 2026-03-22 18:12:10 | [main] common.helper.FileHelper (FileHelper.java:deleteFolder:36) - Deleted folder: C:\Users\NGHIA\OneDrive\Documents\AutoRelearn\Automation_Testing\target\allure-results\3200e2e6-26b7-43a7-9b74-59537fd4dde9-attachment
+INFO  | 2026-03-22 18:12:10 | [main] common.helper.FileHelper (FileHelper.java:deleteFolder:21) - Deleting folder: C:\Users\NGHIA\OneDrive\Documents\AutoRelearn\Automation_Testing\target\allure-results\3249cf99-726b-474a-83d9-ef910ccc10bb-attachment
+INFO  | 2026-03-22 18:12:10 | [main] common.helper.FileHelper (FileHelper.java:deleteFolder:36) - Deleted folder: C:\Users\NGHIA\OneDrive\Documents\AutoRelearn\Automation_Testing\target\allure-results\3249cf99-726b-474a-83d9-ef910ccc10bb-attachment
+INFO  | 2026-03-22 18:12:10 | [main] common.helper.FileHelper (FileHelper.java:deleteFolder:21) - Deleting folder: C:\Users\NGHIA\OneDrive\Documents\AutoRelearn\Automation_Testing\target\allure-results\34cc14f1-bc0f-4656-9ddf-071f0f73d9ea-attachment
+INFO  | 2026-03-22 18:12:10 | [main] common.helper.FileHelper (FileHelper.java:deleteFolder:36) - Deleted folder: C:\Users\NGHIA\OneDrive\Documents\AutoRelearn\Automation_Testing\target\allure-results\34cc14f1-bc0f-4656-9ddf-071f0f73d9ea-attachment
+INFO  | 2026-03-22 18:12:10 | [main] common.helper.FileHelper (FileHelper.java:deleteFolder:21) - Deleting folder: C:\Users\NGHIA\OneDrive\Documents\AutoRelearn\Automation_Testing\target\allure-results\36836a01-fe33-43d1-850c-c5cff73cc3d3-container.json
+INFO  | 2026-03-22 18:12:10 | [main] common.helper.FileHelper (FileHelper.java:deleteFolder:36) - Deleted folder: C:\Users\NGHIA\OneDrive\Documents\AutoRelearn\Automation_Testing\target\allure-results\36836a01-fe33-43d1-850c-c5cff73cc3d3-container.json
+INFO  | 2026-03-22 18:12:10 | [main] common.helper.FileHelper (FileHelper.java:deleteFolder:21) - Deleting folder: C:\Users\NGHIA\OneDrive\Documents\AutoRelearn\Automation_Testing\target\allure-results\5770e42d-9066-4ebe-9ce4-c5107c026450-container.json
+INFO  | 2026-03-22 18:12:10 | [main] common.helper.FileHelper (FileHelper.java:deleteFolder:36) - Deleted folder: C:\Users\NGHIA\OneDrive\Documents\AutoRelearn\Automation_Testing\target\allure-results\5770e42d-9066-4ebe-9ce4-c5107c026450-container.json
+INFO  | 2026-03-22 18:12:10 | [main] common.helper.FileHelper (FileHelper.java:deleteFolder:21) - Deleting folder: C:\Users\NGHIA\OneDrive\Documents\AutoRelearn\Automation_Testing\target\allure-results\6e0f1162-6af9-4224-a45a-3b8fdbfce5c6-result.json
+INFO  | 2026-03-22 18:12:10 | [main] common.helper.FileHelper (FileHelper.java:deleteFolder:36) - Deleted folder: C:\Users\NGHIA\OneDrive\Documents\AutoRelearn\Automation_Testing\target\allure-results\6e0f1162-6af9-4224-a45a-3b8fdbfce5c6-result.json
+INFO  | 2026-03-22 18:12:10 | [main] common.helper.FileHelper (FileHelper.java:deleteFolder:21) - Deleting folder: C:\Users\NGHIA\OneDrive\Documents\AutoRelearn\Automation_Testing\target\allure-results\73394b05-5b66-4197-83bb-2b859f73d594-container.json
+INFO  | 2026-03-22 18:12:10 | [main] common.helper.FileHelper (FileHelper.java:deleteFolder:36) - Deleted folder: C:\Users\NGHIA\OneDrive\Documents\AutoRelearn\Automation_Testing\target\allure-results\73394b05-5b66-4197-83bb-2b859f73d594-container.json
+INFO  | 2026-03-22 18:12:10 | [main] common.helper.FileHelper (FileHelper.java:deleteFolder:21) - Deleting folder: C:\Users\NGHIA\OneDrive\Documents\AutoRelearn\Automation_Testing\target\allure-results\9667db02-c654-4dd4-89be-e9ddc8babc9c-attachment
+INFO  | 2026-03-22 18:12:10 | [main] common.helper.FileHelper (FileHelper.java:deleteFolder:36) - Deleted folder: C:\Users\NGHIA\OneDrive\Documents\AutoRelearn\Automation_Testing\target\allure-results\9667db02-c654-4dd4-89be-e9ddc8babc9c-attachment
+INFO  | 2026-03-22 18:12:10 | [main] common.helper.FileHelper (FileHelper.java:deleteFolder:21) - Deleting folder: C:\Users\NGHIA\OneDrive\Documents\AutoRelearn\Automation_Testing\target\allure-results\9698dafb-dc1a-45b9-8e1f-7f9a6dd46c8f-container.json
+INFO  | 2026-03-22 18:12:10 | [main] common.helper.FileHelper (FileHelper.java:deleteFolder:36) - Deleted folder: C:\Users\NGHIA\OneDrive\Documents\AutoRelearn\Automation_Testing\target\allure-results\9698dafb-dc1a-45b9-8e1f-7f9a6dd46c8f-container.json
+INFO  | 2026-03-22 18:12:10 | [main] common.helper.FileHelper (FileHelper.java:deleteFolder:21) - Deleting folder: C:\Users\NGHIA\OneDrive\Documents\AutoRelearn\Automation_Testing\target\allure-results\9a0025b8-9fdd-41d3-9c72-9e219892abc3-attachment
+INFO  | 2026-03-22 18:12:10 | [main] common.helper.FileHelper (FileHelper.java:deleteFolder:36) - Deleted folder: C:\Users\NGHIA\OneDrive\Documents\AutoRelearn\Automation_Testing\target\allure-results\9a0025b8-9fdd-41d3-9c72-9e219892abc3-attachment
+INFO  | 2026-03-22 18:12:10 | [main] common.helper.FileHelper (FileHelper.java:deleteFolder:21) - Deleting folder: C:\Users\NGHIA\OneDrive\Documents\AutoRelearn\Automation_Testing\target\allure-results\9e20db39-f16f-444b-a43b-5fd0a06bf031-container.json
+INFO  | 2026-03-22 18:12:10 | [main] common.helper.FileHelper (FileHelper.java:deleteFolder:36) - Deleted folder: C:\Users\NGHIA\OneDrive\Documents\AutoRelearn\Automation_Testing\target\allure-results\9e20db39-f16f-444b-a43b-5fd0a06bf031-container.json
+INFO  | 2026-03-22 18:12:10 | [main] common.helper.FileHelper (FileHelper.java:deleteFolder:21) - Deleting folder: C:\Users\NGHIA\OneDrive\Documents\AutoRelearn\Automation_Testing\target\allure-results\a5a4794b-1989-49bf-ba02-fcc113025aac-attachment
+INFO  | 2026-03-22 18:12:10 | [main] common.helper.FileHelper (FileHelper.java:deleteFolder:36) - Deleted folder: C:\Users\NGHIA\OneDrive\Documents\AutoRelearn\Automation_Testing\target\allure-results\a5a4794b-1989-49bf-ba02-fcc113025aac-attachment
+INFO  | 2026-03-22 18:12:10 | [main] common.helper.FileHelper (FileHelper.java:deleteFolder:21) - Deleting folder: C:\Users\NGHIA\OneDrive\Documents\AutoRelearn\Automation_Testing\target\allure-results\a940a66f-056d-411a-8ccb-af81bbba721b-result.json
+INFO  | 2026-03-22 18:12:10 | [main] common.helper.FileHelper (FileHelper.java:deleteFolder:36) - Deleted folder: C:\Users\NGHIA\OneDrive\Documents\AutoRelearn\Automation_Testing\target\allure-results\a940a66f-056d-411a-8ccb-af81bbba721b-result.json
+INFO  | 2026-03-22 18:12:10 | [main] common.helper.FileHelper (FileHelper.java:deleteFolder:21) - Deleting folder: C:\Users\NGHIA\OneDrive\Documents\AutoRelearn\Automation_Testing\target\allure-results\aaf771a5-d7c8-4cd0-9f47-d6d9f2e6f233-attachment
+INFO  | 2026-03-22 18:12:10 | [main] common.helper.FileHelper (FileHelper.java:deleteFolder:36) - Deleted folder: C:\Users\NGHIA\OneDrive\Documents\AutoRelearn\Automation_Testing\target\allure-results\aaf771a5-d7c8-4cd0-9f47-d6d9f2e6f233-attachment
+INFO  | 2026-03-22 18:12:10 | [main] common.helper.FileHelper (FileHelper.java:deleteFolder:21) - Deleting folder: C:\Users\NGHIA\OneDrive\Documents\AutoRelearn\Automation_Testing\target\allure-results\aba84085-7408-4b96-8e3b-728ed4a817fb-container.json
+INFO  | 2026-03-22 18:12:10 | [main] common.helper.FileHelper (FileHelper.java:deleteFolder:36) - Deleted folder: C:\Users\NGHIA\OneDrive\Documents\AutoRelearn\Automation_Testing\target\allure-results\aba84085-7408-4b96-8e3b-728ed4a817fb-container.json
+INFO  | 2026-03-22 18:12:10 | [main] common.helper.FileHelper (FileHelper.java:deleteFolder:21) - Deleting folder: C:\Users\NGHIA\OneDrive\Documents\AutoRelearn\Automation_Testing\target\allure-results\b42f104d-e9b6-418d-91c1-7be08a56bce5-result.json
+INFO  | 2026-03-22 18:12:10 | [main] common.helper.FileHelper (FileHelper.java:deleteFolder:36) - Deleted folder: C:\Users\NGHIA\OneDrive\Documents\AutoRelearn\Automation_Testing\target\allure-results\b42f104d-e9b6-418d-91c1-7be08a56bce5-result.json
+INFO  | 2026-03-22 18:12:10 | [main] common.helper.FileHelper (FileHelper.java:deleteFolder:21) - Deleting folder: C:\Users\NGHIA\OneDrive\Documents\AutoRelearn\Automation_Testing\target\allure-results\c25bdb70-9306-4251-b963-b73a65846bcc-attachment
+INFO  | 2026-03-22 18:12:10 | [main] common.helper.FileHelper (FileHelper.java:deleteFolder:36) - Deleted folder: C:\Users\NGHIA\OneDrive\Documents\AutoRelearn\Automation_Testing\target\allure-results\c25bdb70-9306-4251-b963-b73a65846bcc-attachment
+INFO  | 2026-03-22 18:12:10 | [main] common.helper.FileHelper (FileHelper.java:deleteFolder:21) - Deleting folder: C:\Users\NGHIA\OneDrive\Documents\AutoRelearn\Automation_Testing\target\allure-results\cb2284fa-37f4-41e7-88a4-f6aaee3a9173-container.json
+INFO  | 2026-03-22 18:12:10 | [main] common.helper.FileHelper (FileHelper.java:deleteFolder:36) - Deleted folder: C:\Users\NGHIA\OneDrive\Documents\AutoRelearn\Automation_Testing\target\allure-results\cb2284fa-37f4-41e7-88a4-f6aaee3a9173-container.json
+INFO  | 2026-03-22 18:12:10 | [main] common.helper.FileHelper (FileHelper.java:deleteFolder:21) - Deleting folder: C:\Users\NGHIA\OneDrive\Documents\AutoRelearn\Automation_Testing\target\allure-results\cc934423-b318-4b32-b8f6-50f501e6e09c-container.json
+INFO  | 2026-03-22 18:12:10 | [main] common.helper.FileHelper (FileHelper.java:deleteFolder:36) - Deleted folder: C:\Users\NGHIA\OneDrive\Documents\AutoRelearn\Automation_Testing\target\allure-results\cc934423-b318-4b32-b8f6-50f501e6e09c-container.json
+INFO  | 2026-03-22 18:12:10 | [main] common.helper.FileHelper (FileHelper.java:deleteFolder:21) - Deleting folder: C:\Users\NGHIA\OneDrive\Documents\AutoRelearn\Automation_Testing\target\allure-results\e7075ecf-0ab4-4583-9deb-defd2cc8d238-container.json
+INFO  | 2026-03-22 18:12:10 | [main] common.helper.FileHelper (FileHelper.java:deleteFolder:36) - Deleted folder: C:\Users\NGHIA\OneDrive\Documents\AutoRelearn\Automation_Testing\target\allure-results\e7075ecf-0ab4-4583-9deb-defd2cc8d238-container.json
+INFO  | 2026-03-22 18:12:10 | [main] common.helper.FileHelper (FileHelper.java:deleteFolder:21) - Deleting folder: C:\Users\NGHIA\OneDrive\Documents\AutoRelearn\Automation_Testing\target\allure-results\fe57f1ef-8a1d-4b6b-8c1f-d5e46a9a16d5-result.json
+INFO  | 2026-03-22 18:12:10 | [main] common.helper.FileHelper (FileHelper.java:deleteFolder:36) - Deleted folder: C:\Users\NGHIA\OneDrive\Documents\AutoRelearn\Automation_Testing\target\allure-results\fe57f1ef-8a1d-4b6b-8c1f-d5e46a9a16d5-result.json
+INFO  | 2026-03-22 18:12:10 | [main] common.helper.FileHelper (FileHelper.java:deleteFolder:36) - Deleted folder: C:\Users\NGHIA\OneDrive\Documents\AutoRelearn\Automation_Testing\target\allure-results
+INFO  | 2026-03-22 18:12:10 | [main] testng.log4testng.Logger (Logger.java:info:112) - ===================Before Test==================
+INFO  | 2026-03-22 18:12:10 | [main] common.keyword.WebUI (WebUI.java:openBrowser:30) - Opening browser: CHROME
+DEBUG | 2026-03-22 18:12:10 | [main] bonigarcia.wdm.WebDriverManager (WebDriverManager.java:<init>:229) - Using WebDriverManager 6.1.0
+DEBUG | 2026-03-22 18:12:10 | [main] wdm.cache.ResolutionCache (ResolutionCache.java:checkKeyInResolutionCache:186) - Resolution chrome=146 in cache (valid until 18:56:31 22/03/2026 GMT+07:00)
+DEBUG | 2026-03-22 18:12:10 | [main] wdm.cache.ResolutionCache (ResolutionCache.java:checkKeyInResolutionCache:186) - Resolution chrome146=146.0.7680.153 in cache (valid until 15:12:16 23/03/2026 GMT+07:00)
+INFO  | 2026-03-22 18:12:10 | [main] bonigarcia.wdm.WebDriverManager (WebDriverManager.java:resolveDriverVersion:1246) - Using chromedriver 146.0.7680.153 (resolved driver for Chrome 146)
+DEBUG | 2026-03-22 18:12:10 | [main] bonigarcia.wdm.WebDriverManager (WebDriverManager.java:manage:1195) - Driver chromedriver 146.0.7680.153 found in cache
+INFO  | 2026-03-22 18:12:10 | [main] bonigarcia.wdm.WebDriverManager (WebDriverManager.java:exportDriver:1308) - Exporting webdriver.chrome.driver as C:\Users\NGHIA\.cache\selenium\chromedriver\win64\146.0.7680.153\chromedriver.exe
+INFO  | 2026-03-22 18:12:12 | [main] common.keyword.WebUI (WebUI.java:maximizeWindow:138) - Maximizing window
+INFO  | 2026-03-22 18:12:12 | [main] common.keyword.WebUI (WebUI.java:maximizeWindow:140) - Maximized window
+INFO  | 2026-03-22 18:12:12 | [main] common.keyword.WebUI (WebUI.java:navigateToUrl:98) - Navigating to URL: https://demo.guru99.com/V4
+INFO  | 2026-03-22 18:12:14 | [main] common.keyword.WebUI (WebUI.java:navigateToUrl:100) - Navigated to URL: https://demo.guru99.com/V4
+DEBUG | 2026-03-22 18:12:14 | [main] internal.path.CompiledPath (CompiledPath.java:evaluate:93) - Evaluating path: $['LNK_HERE']
+INFO  | 2026-03-22 18:12:14 | [main] common.keyword.WebUI (WebUI.java:click:226) - Clicking on element: //a[normalize-space()='here']
+INFO  | 2026-03-22 18:12:15 | [main] common.keyword.WebUI (WebUI.java:click:230) - Clicked on element: //a[normalize-space()='here']
+DEBUG | 2026-03-22 18:12:15 | [main] internal.path.CompiledPath (CompiledPath.java:evaluate:93) - Evaluating path: $['TXT_EMAIL']
+INFO  | 2026-03-22 18:12:15 | [main] common.keyword.WebUI (WebUI.java:type:214) - Sending keys to element: //input[@name='emailid']
+INFO  | 2026-03-22 18:12:15 | [main] common.keyword.WebUI (WebUI.java:type:217) - Sending keys to element: //input[@name='emailid']
+DEBUG | 2026-03-22 18:12:15 | [main] internal.path.CompiledPath (CompiledPath.java:evaluate:93) - Evaluating path: $['BTN_SUBMIT']
+INFO  | 2026-03-22 18:12:15 | [main] common.keyword.WebUI (WebUI.java:click:226) - Clicking on element: //input[@name='btnLogin']
+INFO  | 2026-03-22 18:12:18 | [main] common.keyword.WebUI (WebUI.java:click:230) - Clicked on element: //input[@name='btnLogin']
+DEBUG | 2026-03-22 18:12:18 | [main] internal.path.CompiledPath (CompiledPath.java:evaluate:93) - Evaluating path: $['LBL_USER_ID']
+INFO  | 2026-03-22 18:12:18 | [main] common.keyword.WebUI (WebUI.java:findWebElement:161) - Finding web element: //td[normalize-space()='User ID :']/following-sibling::td
+INFO  | 2026-03-22 18:12:18 | [main] common.keyword.WebUI (WebUI.java:findWebElement:169) - Found web element: //td[normalize-space()='User ID :']/following-sibling::td
+INFO  | 2026-03-22 18:12:18 | [main] common.keyword.WebUI (WebUI.java:findWebElement:170) - Time taken to find web element: 0.0
+INFO  | 2026-03-22 18:12:18 | [main] common.keyword.WebUI (WebUI.java:getText:260) - Getting text from element: //td[normalize-space()='User ID :']/following-sibling::td
+INFO  | 2026-03-22 18:12:18 | [main] common.keyword.WebUI (WebUI.java:getText:262) - Getting text from element: //td[normalize-space()='User ID :']/following-sibling::td. Root cause: mngr656908
+DEBUG | 2026-03-22 18:12:18 | [main] internal.path.CompiledPath (CompiledPath.java:evaluate:93) - Evaluating path: $['LBL_USER_PASSWORD']
+INFO  | 2026-03-22 18:12:18 | [main] common.keyword.WebUI (WebUI.java:findWebElement:161) - Finding web element: //td[normalize-space()='Password :']/following-sibling::td
+INFO  | 2026-03-22 18:12:18 | [main] common.keyword.WebUI (WebUI.java:findWebElement:169) - Found web element: //td[normalize-space()='Password :']/following-sibling::td
+INFO  | 2026-03-22 18:12:18 | [main] common.keyword.WebUI (WebUI.java:findWebElement:170) - Time taken to find web element: 0.0
+INFO  | 2026-03-22 18:12:18 | [main] common.keyword.WebUI (WebUI.java:getText:260) - Getting text from element: //td[normalize-space()='Password :']/following-sibling::td
+INFO  | 2026-03-22 18:12:18 | [main] common.keyword.WebUI (WebUI.java:getText:262) - Getting text from element: //td[normalize-space()='Password :']/following-sibling::td. Root cause: pahyned
+INFO  | 2026-03-22 18:12:18 | [main] common.keyword.WebUI (WebUI.java:navigateToUrl:98) - Navigating to URL: https://demo.guru99.com/V4
+INFO  | 2026-03-22 18:12:19 | [main] common.keyword.WebUI (WebUI.java:navigateToUrl:100) - Navigated to URL: https://demo.guru99.com/V4
+INFO  | 2026-03-22 18:12:19 | [main] testng.log4testng.Logger (Logger.java:info:112) - ================================ Start method ==================================
+ERROR | 2026-03-22 18:12:19 | [main] allure.util.NamingUtils (NamingUtils.java:processPattern:60) - Could not process empty pattern
+DEBUG | 2026-03-22 18:12:19 | [main] internal.path.CompiledPath (CompiledPath.java:evaluate:93) - Evaluating path: $['TXT_USER_ID']
+INFO  | 2026-03-22 18:12:19 | [main] common.keyword.WebUI (WebUI.java:type:214) - Sending keys to element: //input[@name='uid']
+INFO  | 2026-03-22 18:12:19 | [main] common.keyword.WebUI (WebUI.java:type:217) - Sending keys to element: //input[@name='uid']
+INFO  | 2026-03-22 18:12:19 | [main] common.keyword.WebUI (WebUI.java:findWebElement:161) - Finding web element: TXT_USER_ID
+ERROR | 2026-03-22 18:12:49 | [main] common.keyword.WebUI (WebUI.java:findWebElement:175) - Failed to find web element: TXT_USER_ID. Root cause: Expected condition failed: waiting for presence of element located by: By.xpath: TXT_USER_ID (tried for 30 second(s) with 500 milliseconds interval)
+INFO  | 2026-03-22 18:12:49 | [main] common.keyword.WebUI (WebUI.java:takeScreenShortAndHighlight:859) - Taking screenshot
+ERROR | 2026-03-22 18:12:49 | [main] common.keyword.WebUI (WebUI.java:takeScreenShortAndHighlight:871) - Failed to take screenshot: 'Cannot invoke "org.openqa.selenium.WebElement.getAttribute(String)" because "element" is null', Root cause: Cannot invoke "org.openqa.selenium.WebElement.getAttribute(String)" because "element" is null
+DEBUG | 2026-03-22 18:12:49 | [main] internal.path.CompiledPath (CompiledPath.java:evaluate:93) - Evaluating path: $['TXT_USER_PASSWORD']
+INFO  | 2026-03-22 18:12:49 | [main] common.keyword.WebUI (WebUI.java:type:214) - Sending keys to element: //input[@name='password']
+INFO  | 2026-03-22 18:12:49 | [main] common.keyword.WebUI (WebUI.java:type:217) - Sending keys to element: //input[@name='password']
+DEBUG | 2026-03-22 18:12:49 | [main] internal.path.CompiledPath (CompiledPath.java:evaluate:93) - Evaluating path: $['BTN_LOGIN']
+INFO  | 2026-03-22 18:12:50 | [main] common.keyword.WebUI (WebUI.java:click:226) - Clicking on element: //input[@name='btnLogin']
+INFO  | 2026-03-22 18:12:50 | [main] common.keyword.WebUI (WebUI.java:click:230) - Clicked on element: //input[@name='btnLogin']
+INFO  | 2026-03-22 18:12:50 | [main] common.keyword.WebUI (WebUI.java:findWebElement:161) - Finding web element: LNK_NEW_CUSTOMER
+ERROR | 2026-03-22 18:13:20 | [main] common.keyword.WebUI (WebUI.java:findWebElement:175) - Failed to find web element: LNK_NEW_CUSTOMER. Root cause: Expected condition failed: waiting for presence of element located by: By.xpath: LNK_NEW_CUSTOMER (tried for 30 second(s) with 500 milliseconds interval)
+INFO  | 2026-03-22 18:13:20 | [main] common.keyword.WebUI (WebUI.java:takeScreenShortAndHighlight:859) - Taking screenshot
+ERROR | 2026-03-22 18:13:20 | [main] common.keyword.WebUI (WebUI.java:takeScreenShortAndHighlight:871) - Failed to take screenshot: 'Cannot invoke "org.openqa.selenium.WebElement.getAttribute(String)" because "element" is null', Root cause: Cannot invoke "org.openqa.selenium.WebElement.getAttribute(String)" because "element" is null
+DEBUG | 2026-03-22 18:13:20 | [main] internal.path.CompiledPath (CompiledPath.java:evaluate:93) - Evaluating path: $['LNK_NEW_CUSTOMER']
+INFO  | 2026-03-22 18:13:20 | [main] common.keyword.WebUI (WebUI.java:click:226) - Clicking on element: //a[normalize-space()='New Customer']
+INFO  | 2026-03-22 18:13:21 | [main] common.keyword.WebUI (WebUI.java:click:230) - Clicked on element: //a[normalize-space()='New Customer']
+INFO  | 2026-03-22 18:13:21 | [main] common.keyword.WebUI (WebUI.java:findWebElement:161) - Finding web element: LNK_NEW_CUSTOMER
+ERROR | 2026-03-22 18:13:51 | [main] common.keyword.WebUI (WebUI.java:findWebElement:175) - Failed to find web element: LNK_NEW_CUSTOMER. Root cause: Expected condition failed: waiting for presence of element located by: By.xpath: LNK_NEW_CUSTOMER (tried for 30 second(s) with 500 milliseconds interval)
+INFO  | 2026-03-22 18:13:51 | [main] common.keyword.WebUI (WebUI.java:takeScreenShortAndHighlight:859) - Taking screenshot
+ERROR | 2026-03-22 18:13:51 | [main] common.keyword.WebUI (WebUI.java:takeScreenShortAndHighlight:871) - Failed to take screenshot: 'Cannot invoke "org.openqa.selenium.WebElement.getAttribute(String)" because "element" is null', Root cause: Cannot invoke "org.openqa.selenium.WebElement.getAttribute(String)" because "element" is null
+DEBUG | 2026-03-22 18:13:51 | [main] internal.path.CompiledPath (CompiledPath.java:evaluate:93) - Evaluating path: $['NC001']['customerName']
+DEBUG | 2026-03-22 18:13:51 | [main] internal.path.CompiledPath (CompiledPath.java:evaluate:93) - Evaluating path: $['TXT_CUSTOMER_NAME']
+INFO  | 2026-03-22 18:13:51 | [main] common.keyword.WebUI (WebUI.java:type:214) - Sending keys to element: //input[@name='name']
+INFO  | 2026-03-22 18:13:51 | [main] common.keyword.WebUI (WebUI.java:type:217) - Sending keys to element: //input[@name='name']
+INFO  | 2026-03-22 18:13:51 | [main] common.keyword.WebUI (WebUI.java:findWebElement:161) - Finding web element: TXT_CUSTOMER_NAME
+ERROR | 2026-03-22 18:14:21 | [main] common.keyword.WebUI (WebUI.java:findWebElement:175) - Failed to find web element: TXT_CUSTOMER_NAME. Root cause: Expected condition failed: waiting for presence of element located by: By.xpath: TXT_CUSTOMER_NAME (tried for 30 second(s) with 500 milliseconds interval)
+INFO  | 2026-03-22 18:14:21 | [main] common.keyword.WebUI (WebUI.java:takeScreenShortAndHighlight:859) - Taking screenshot
+ERROR | 2026-03-22 18:14:21 | [main] common.keyword.WebUI (WebUI.java:takeScreenShortAndHighlight:871) - Failed to take screenshot: 'Cannot invoke "org.openqa.selenium.WebElement.getAttribute(String)" because "element" is null', Root cause: Cannot invoke "org.openqa.selenium.WebElement.getAttribute(String)" because "element" is null
+DEBUG | 2026-03-22 18:14:21 | [main] internal.path.CompiledPath (CompiledPath.java:evaluate:93) - Evaluating path: $['NC001']['expectedErrorMessage']
+DEBUG | 2026-03-22 18:14:21 | [main] internal.path.CompiledPath (CompiledPath.java:evaluate:93) - Evaluating path: $['LBL_CUSTOMER_NAME_ERROR_MESSAGE']
+INFO  | 2026-03-22 18:14:21 | [main] common.keyword.WebUI (WebUI.java:findWebElement:161) - Finding web element: //label[@id='message']
+INFO  | 2026-03-22 18:14:21 | [main] common.keyword.WebUI (WebUI.java:findWebElement:169) - Found web element: //label[@id='message']
+INFO  | 2026-03-22 18:14:21 | [main] common.keyword.WebUI (WebUI.java:findWebElement:170) - Time taken to find web element: 0.0
+INFO  | 2026-03-22 18:14:21 | [main] common.keyword.WebUI (WebUI.java:verifyElementText:335) - Element text '//label[@id='message']' matches expected text 'Customer name must not be blank'
+INFO  | 2026-03-22 18:14:22 | [main] testng.log4testng.Logger (Logger.java:info:112) - ================================== Tear down ===================================
+INFO  | 2026-03-22 18:14:22 | [main] testng.log4testng.Logger (Logger.java:info:112) - ================================ Start method ==================================
+DEBUG | 2026-03-22 18:14:22 | [main] internal.path.CompiledPath (CompiledPath.java:evaluate:93) - Evaluating path: $['NC002']['customerName']
+DEBUG | 2026-03-22 18:14:22 | [main] internal.path.CompiledPath (CompiledPath.java:evaluate:93) - Evaluating path: $['TXT_CUSTOMER_NAME']
+INFO  | 2026-03-22 18:14:22 | [main] common.keyword.WebUI (WebUI.java:type:214) - Sending keys to element: //input[@name='name']
+INFO  | 2026-03-22 18:14:22 | [main] common.keyword.WebUI (WebUI.java:type:217) - Sending keys to element: //input[@name='name']
+INFO  | 2026-03-22 18:14:22 | [main] common.keyword.WebUI (WebUI.java:findWebElement:161) - Finding web element: TXT_CUSTOMER_NAME
+ERROR | 2026-03-22 18:14:52 | [main] common.keyword.WebUI (WebUI.java:findWebElement:175) - Failed to find web element: TXT_CUSTOMER_NAME. Root cause: Expected condition failed: waiting for presence of element located by: By.xpath: TXT_CUSTOMER_NAME (tried for 30 second(s) with 500 milliseconds interval)
+INFO  | 2026-03-22 18:14:52 | [main] common.keyword.WebUI (WebUI.java:takeScreenShortAndHighlight:859) - Taking screenshot
+ERROR | 2026-03-22 18:14:52 | [main] common.keyword.WebUI (WebUI.java:takeScreenShortAndHighlight:871) - Failed to take screenshot: 'Cannot invoke "org.openqa.selenium.WebElement.getAttribute(String)" because "element" is null', Root cause: Cannot invoke "org.openqa.selenium.WebElement.getAttribute(String)" because "element" is null
+INFO  | 2026-03-22 18:14:52 | [main] common.keyword.WebUI (WebUI.java:findWebElement:161) - Finding web element: TXT_CUSTOMER_NAME
+ERROR | 2026-03-22 18:15:22 | [main] common.keyword.WebUI (WebUI.java:findWebElement:175) - Failed to find web element: TXT_CUSTOMER_NAME. Root cause: Expected condition failed: waiting for presence of element located by: By.xpath: TXT_CUSTOMER_NAME (tried for 30 second(s) with 500 milliseconds interval)
+INFO  | 2026-03-22 18:15:22 | [main] common.keyword.WebUI (WebUI.java:takeScreenShortAndHighlight:859) - Taking screenshot
+ERROR | 2026-03-22 18:15:22 | [main] common.keyword.WebUI (WebUI.java:takeScreenShortAndHighlight:871) - Failed to take screenshot: 'Cannot invoke "org.openqa.selenium.WebElement.getAttribute(String)" because "element" is null', Root cause: Cannot invoke "org.openqa.selenium.WebElement.getAttribute(String)" because "element" is null
+DEBUG | 2026-03-22 18:15:22 | [main] internal.path.CompiledPath (CompiledPath.java:evaluate:93) - Evaluating path: $['NC002']['expectedErrorMessage']
+DEBUG | 2026-03-22 18:15:22 | [main] internal.path.CompiledPath (CompiledPath.java:evaluate:93) - Evaluating path: $['LBL_CUSTOMER_NAME_ERROR_MESSAGE']
+INFO  | 2026-03-22 18:15:22 | [main] common.keyword.WebUI (WebUI.java:findWebElement:161) - Finding web element: //label[@id='message']
+INFO  | 2026-03-22 18:15:22 | [main] common.keyword.WebUI (WebUI.java:findWebElement:169) - Found web element: //label[@id='message']
+INFO  | 2026-03-22 18:15:22 | [main] common.keyword.WebUI (WebUI.java:findWebElement:170) - Time taken to find web element: 0.0
+INFO  | 2026-03-22 18:15:22 | [main] common.keyword.WebUI (WebUI.java:verifyElementText:335) - Element text '//label[@id='message']' matches expected text 'Numbers are not allowed'
+INFO  | 2026-03-22 18:15:22 | [main] testng.log4testng.Logger (Logger.java:info:112) - ================================== Tear down ===================================
+INFO  | 2026-03-22 18:15:22 | [main] testng.log4testng.Logger (Logger.java:info:112) - ================================ Start method ==================================
+DEBUG | 2026-03-22 18:15:22 | [main] internal.path.CompiledPath (CompiledPath.java:evaluate:93) - Evaluating path: $['NC003']['customerName']
+DEBUG | 2026-03-22 18:15:22 | [main] internal.path.CompiledPath (CompiledPath.java:evaluate:93) - Evaluating path: $['TXT_CUSTOMER_NAME']
+INFO  | 2026-03-22 18:15:22 | [main] common.keyword.WebUI (WebUI.java:type:214) - Sending keys to element: //input[@name='name']
+INFO  | 2026-03-22 18:15:22 | [main] common.keyword.WebUI (WebUI.java:type:217) - Sending keys to element: //input[@name='name']
+INFO  | 2026-03-22 18:15:22 | [main] common.keyword.WebUI (WebUI.java:findWebElement:161) - Finding web element: TXT_CUSTOMER_NAME
+ERROR | 2026-03-22 18:15:52 | [main] common.keyword.WebUI (WebUI.java:findWebElement:175) - Failed to find web element: TXT_CUSTOMER_NAME. Root cause: Expected condition failed: waiting for presence of element located by: By.xpath: TXT_CUSTOMER_NAME (tried for 30 second(s) with 500 milliseconds interval)
+INFO  | 2026-03-22 18:15:52 | [main] common.keyword.WebUI (WebUI.java:takeScreenShortAndHighlight:859) - Taking screenshot
+ERROR | 2026-03-22 18:15:52 | [main] common.keyword.WebUI (WebUI.java:takeScreenShortAndHighlight:871) - Failed to take screenshot: 'Cannot invoke "org.openqa.selenium.WebElement.getAttribute(String)" because "element" is null', Root cause: Cannot invoke "org.openqa.selenium.WebElement.getAttribute(String)" because "element" is null
+INFO  | 2026-03-22 18:15:52 | [main] common.keyword.WebUI (WebUI.java:findWebElement:161) - Finding web element: TXT_CUSTOMER_NAME
+ERROR | 2026-03-22 18:16:23 | [main] common.keyword.WebUI (WebUI.java:findWebElement:175) - Failed to find web element: TXT_CUSTOMER_NAME. Root cause: Expected condition failed: waiting for presence of element located by: By.xpath: TXT_CUSTOMER_NAME (tried for 30 second(s) with 500 milliseconds interval)
+INFO  | 2026-03-22 18:16:23 | [main] common.keyword.WebUI (WebUI.java:takeScreenShortAndHighlight:859) - Taking screenshot
+ERROR | 2026-03-22 18:16:23 | [main] common.keyword.WebUI (WebUI.java:takeScreenShortAndHighlight:871) - Failed to take screenshot: 'Cannot invoke "org.openqa.selenium.WebElement.getAttribute(String)" because "element" is null', Root cause: Cannot invoke "org.openqa.selenium.WebElement.getAttribute(String)" because "element" is null
+DEBUG | 2026-03-22 18:16:23 | [main] internal.path.CompiledPath (CompiledPath.java:evaluate:93) - Evaluating path: $['NC003']['expectedErrorMessage']
+DEBUG | 2026-03-22 18:16:23 | [main] internal.path.CompiledPath (CompiledPath.java:evaluate:93) - Evaluating path: $['LBL_CUSTOMER_NAME_ERROR_MESSAGE']
+INFO  | 2026-03-22 18:16:23 | [main] common.keyword.WebUI (WebUI.java:findWebElement:161) - Finding web element: //label[@id='message']
+INFO  | 2026-03-22 18:16:23 | [main] common.keyword.WebUI (WebUI.java:findWebElement:169) - Found web element: //label[@id='message']
+INFO  | 2026-03-22 18:16:23 | [main] common.keyword.WebUI (WebUI.java:findWebElement:170) - Time taken to find web element: 0.0
+INFO  | 2026-03-22 18:16:23 | [main] common.keyword.WebUI (WebUI.java:verifyElementText:335) - Element text '//label[@id='message']' matches expected text 'Special characters are not allowed'
+INFO  | 2026-03-22 18:16:23 | [main] testng.log4testng.Logger (Logger.java:info:112) - ================================== Tear down ===================================
+INFO  | 2026-03-22 18:16:23 | [main] testng.log4testng.Logger (Logger.java:info:112) - ================================ Start method ==================================
+DEBUG | 2026-03-22 18:16:23 | [main] internal.path.CompiledPath (CompiledPath.java:evaluate:93) - Evaluating path: $['NC004']['customerName']
+DEBUG | 2026-03-22 18:16:23 | [main] internal.path.CompiledPath (CompiledPath.java:evaluate:93) - Evaluating path: $['TXT_CUSTOMER_NAME']
+INFO  | 2026-03-22 18:16:23 | [main] common.keyword.WebUI (WebUI.java:type:214) - Sending keys to element: //input[@name='name']
+INFO  | 2026-03-22 18:16:23 | [main] common.keyword.WebUI (WebUI.java:type:217) - Sending keys to element: //input[@name='name']
+INFO  | 2026-03-22 18:16:23 | [main] common.keyword.WebUI (WebUI.java:findWebElement:161) - Finding web element: TXT_CUSTOMER_NAME
+ERROR | 2026-03-22 18:16:54 | [main] common.keyword.WebUI (WebUI.java:findWebElement:175) - Failed to find web element: TXT_CUSTOMER_NAME. Root cause: Expected condition failed: waiting for presence of element located by: By.xpath: TXT_CUSTOMER_NAME (tried for 30 second(s) with 500 milliseconds interval)
+INFO  | 2026-03-22 18:16:54 | [main] common.keyword.WebUI (WebUI.java:takeScreenShortAndHighlight:859) - Taking screenshot
+ERROR | 2026-03-22 18:16:54 | [main] common.keyword.WebUI (WebUI.java:takeScreenShortAndHighlight:871) - Failed to take screenshot: 'Cannot invoke "org.openqa.selenium.WebElement.getAttribute(String)" because "element" is null', Root cause: Cannot invoke "org.openqa.selenium.WebElement.getAttribute(String)" because "element" is null
+INFO  | 2026-03-22 18:16:54 | [main] common.keyword.WebUI (WebUI.java:findWebElement:161) - Finding web element: TXT_CUSTOMER_NAME
+ERROR | 2026-03-22 18:17:24 | [main] common.keyword.WebUI (WebUI.java:findWebElement:175) - Failed to find web element: TXT_CUSTOMER_NAME. Root cause: Expected condition failed: waiting for presence of element located by: By.xpath: TXT_CUSTOMER_NAME (tried for 30 second(s) with 500 milliseconds interval)
+INFO  | 2026-03-22 18:17:24 | [main] common.keyword.WebUI (WebUI.java:takeScreenShortAndHighlight:859) - Taking screenshot
+ERROR | 2026-03-22 18:17:24 | [main] common.keyword.WebUI (WebUI.java:takeScreenShortAndHighlight:871) - Failed to take screenshot: 'Cannot invoke "org.openqa.selenium.WebElement.getAttribute(String)" because "element" is null', Root cause: Cannot invoke "org.openqa.selenium.WebElement.getAttribute(String)" because "element" is null
+DEBUG | 2026-03-22 18:17:24 | [main] internal.path.CompiledPath (CompiledPath.java:evaluate:93) - Evaluating path: $['NC004']['expectedErrorMessage']
+DEBUG | 2026-03-22 18:17:24 | [main] internal.path.CompiledPath (CompiledPath.java:evaluate:93) - Evaluating path: $['LBL_CUSTOMER_NAME_ERROR_MESSAGE']
+INFO  | 2026-03-22 18:17:24 | [main] common.keyword.WebUI (WebUI.java:findWebElement:161) - Finding web element: //label[@id='message']
+INFO  | 2026-03-22 18:17:24 | [main] common.keyword.WebUI (WebUI.java:findWebElement:169) - Found web element: //label[@id='message']
+INFO  | 2026-03-22 18:17:24 | [main] common.keyword.WebUI (WebUI.java:findWebElement:170) - Time taken to find web element: 0.0
+INFO  | 2026-03-22 18:17:24 | [main] common.keyword.WebUI (WebUI.java:verifyElementText:335) - Element text '//label[@id='message']' matches expected text 'First character can not have space'
+INFO  | 2026-03-22 18:17:24 | [main] testng.log4testng.Logger (Logger.java:info:112) - ================================== Tear down ===================================
+INFO  | 2026-03-22 18:17:24 | [main] common.keyword.WebUI (WebUI.java:closeBrowser:62) - Closing browser
+INFO  | 2026-03-22 18:17:24 | [main] common.keyword.WebUI (WebUI.java:closeBrowser:64) - Closed browser
