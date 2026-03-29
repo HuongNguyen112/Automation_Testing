@@ -14,9 +14,9 @@ public class LeftMenu extends BasePage {
     }
     @Step("Click new Customer tab")
     public NewCustomer goToCustomerTab() {
-        webUI.takeScreenShortAndHighlight("LNK_NEW_CUSTOMER");
+        //webUI.takeScreenShortAndHighlight("LNK_NEW_CUSTOMER");
         webUI.click(findTestObject("LNK_NEW_CUSTOMER"));
-        webUI.takeScreenShortAndHighlight("LNK_NEW_CUSTOMER");
+        //webUI.takeScreenShortAndHighlight("LNK_NEW_CUSTOMER");
         return new NewCustomer(webUI);
     }
     @Step("Click Edit Customer tab")

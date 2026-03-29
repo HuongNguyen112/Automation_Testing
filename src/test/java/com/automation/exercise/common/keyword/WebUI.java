@@ -5,8 +5,10 @@ import io.qameta.allure.Attachment;
 import org.apache.commons.lang3.StringUtils;
 import org.openqa.selenium.*;
 import org.openqa.selenium.chrome.ChromeDriver;
+import org.openqa.selenium.chrome.ChromeOptions;
 import org.openqa.selenium.edge.EdgeDriver;
 import org.openqa.selenium.firefox.FirefoxDriver;
+import org.openqa.selenium.firefox.FirefoxOptions;
 import org.openqa.selenium.interactions.Actions;
 import org.openqa.selenium.support.ui.ExpectedConditions;
 import org.openqa.selenium.support.ui.Select;
@@ -33,10 +35,19 @@ public class WebUI {
                     WebDriverManager.chromedriver().setup();
                     driver = new ChromeDriver();
                     break;
+                case "CHROME_HEADLESS":
+                    ChromeOptions options1 = new ChromeOptions();
+                    options1.addArguments("--headless=new");
+                    driver = new ChromeDriver(options1);
+                    break;
                 case "FIREFOX":
                     WebDriverManager.firefoxdriver().setup();
                     driver = new FirefoxDriver();
                     break;
+                case "FIREFOX_HEADLESS":
+                    FirefoxOptions options2 = new FirefoxOptions();
+                    options2.addArguments("--headless");
+                    driver = new FirefoxDriver(options2);
                 case "EDGE":
                     WebDriverManager.edgedriver().setup();
                     driver = new EdgeDriver();
@@ -836,7 +847,7 @@ public class WebUI {
         return null;
     }
 
-    @Attachment(value =  "Page Screenshot", type = "image/png")
+    @Attachment(value = "Page Screenshot", type = "image/png")
     public byte[] takeScreenshot() {
         try {
             LOGGER.info("Taking screenshot");
@@ -852,7 +863,7 @@ public class WebUI {
         return null;
     }
 
-    @Attachment(value =  "Page Screenshot", type = "image/png")
+    @Attachment(value = "Page Screenshot", type = "image/png")
     public byte[] takeScreenShortAndHighlight(String locator) {
         WebElement element = findWebElement(locator);
         try {
@@ -873,7 +884,7 @@ public class WebUI {
         return null;
     }
 
-    @Attachment(value =  "Page Screenshot", type = "image/png")
+    @Attachment(value = "Page Screenshot", type = "image/png")
     public byte[] takeScreenShortAndHighlight(WebElement element) {
         try {
             LOGGER.info("Taking screenshot");

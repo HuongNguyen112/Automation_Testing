@@ -1,195 +1,242 @@
-DEBUG | 2026-03-22 18:12:08 | [main] testng.log4testng.Logger (Logger.java:debug:82) - suiteXmlPath: "C:\Users\NGHIA\OneDrive\Documents\AutoRelearn\Automation_Testing\src\test\resources\testsuites\NewCustomerTestSuites.yaml"
-INFO  | 2026-03-22 18:12:09 | [main] testng.log4testng.Logger (Logger.java:info:112) - [TestNG] Running:
-  C:\Users\NGHIA\OneDrive\Documents\AutoRelearn\Automation_Testing\src\test\resources\testsuites\NewCustomerTestSuites.yaml
+DEBUG | 2026-03-29 16:20:13 | [main] testng.log4testng.Logger (Logger.java:debug:82) - suiteXmlPath: "C:\Users\NGHIA\AppData\Local\JetBrains\IntelliJIdea2025.1\temp-testng-customsuite.xml"
+INFO  | 2026-03-29 16:20:15 | [main] testng.log4testng.Logger (Logger.java:info:112) - [TestNG] Running:
+  C:\Users\NGHIA\AppData\Local\JetBrains\IntelliJIdea2025.1\temp-testng-customsuite.xml
 
-INFO  | 2026-03-22 18:12:10 | [main] testng.log4testng.Logger (Logger.java:info:112) - ============================Starting test suite=========================
-INFO  | 2026-03-22 18:12:10 | [main] common.helper.FileHelper (FileHelper.java:deleteFolder:21) - Deleting folder: C:\Users\NGHIA\OneDrive\Documents\AutoRelearn\Automation_Testing\target\allure-results
-INFO  | 2026-03-22 18:12:10 | [main] common.helper.FileHelper (FileHelper.java:deleteFolder:21) - Deleting folder: C:\Users\NGHIA\OneDrive\Documents\AutoRelearn\Automation_Testing\target\allure-results\07c7cd57-a662-4d69-b478-93d44d2c64d2-attachment
-INFO  | 2026-03-22 18:12:10 | [main] common.helper.FileHelper (FileHelper.java:deleteFolder:36) - Deleted folder: C:\Users\NGHIA\OneDrive\Documents\AutoRelearn\Automation_Testing\target\allure-results\07c7cd57-a662-4d69-b478-93d44d2c64d2-attachment
-INFO  | 2026-03-22 18:12:10 | [main] common.helper.FileHelper (FileHelper.java:deleteFolder:21) - Deleting folder: C:\Users\NGHIA\OneDrive\Documents\AutoRelearn\Automation_Testing\target\allure-results\190897f6-c5ed-4544-91a4-5e08ab9a8d5d-container.json
-INFO  | 2026-03-22 18:12:10 | [main] common.helper.FileHelper (FileHelper.java:deleteFolder:36) - Deleted folder: C:\Users\NGHIA\OneDrive\Documents\AutoRelearn\Automation_Testing\target\allure-results\190897f6-c5ed-4544-91a4-5e08ab9a8d5d-container.json
-INFO  | 2026-03-22 18:12:10 | [main] common.helper.FileHelper (FileHelper.java:deleteFolder:21) - Deleting folder: C:\Users\NGHIA\OneDrive\Documents\AutoRelearn\Automation_Testing\target\allure-results\21ba4675-3c42-4e9b-9c81-4dfadca5166a-container.json
-INFO  | 2026-03-22 18:12:10 | [main] common.helper.FileHelper (FileHelper.java:deleteFolder:36) - Deleted folder: C:\Users\NGHIA\OneDrive\Documents\AutoRelearn\Automation_Testing\target\allure-results\21ba4675-3c42-4e9b-9c81-4dfadca5166a-container.json
-INFO  | 2026-03-22 18:12:10 | [main] common.helper.FileHelper (FileHelper.java:deleteFolder:21) - Deleting folder: C:\Users\NGHIA\OneDrive\Documents\AutoRelearn\Automation_Testing\target\allure-results\2c7e96dd-760b-4ec9-a9be-76d75c5ca666-attachment
-INFO  | 2026-03-22 18:12:10 | [main] common.helper.FileHelper (FileHelper.java:deleteFolder:36) - Deleted folder: C:\Users\NGHIA\OneDrive\Documents\AutoRelearn\Automation_Testing\target\allure-results\2c7e96dd-760b-4ec9-a9be-76d75c5ca666-attachment
-INFO  | 2026-03-22 18:12:10 | [main] common.helper.FileHelper (FileHelper.java:deleteFolder:21) - Deleting folder: C:\Users\NGHIA\OneDrive\Documents\AutoRelearn\Automation_Testing\target\allure-results\3200e2e6-26b7-43a7-9b74-59537fd4dde9-attachment
-INFO  | 2026-03-22 18:12:10 | [main] common.helper.FileHelper (FileHelper.java:deleteFolder:36) - Deleted folder: C:\Users\NGHIA\OneDrive\Documents\AutoRelearn\Automation_Testing\target\allure-results\3200e2e6-26b7-43a7-9b74-59537fd4dde9-attachment
-INFO  | 2026-03-22 18:12:10 | [main] common.helper.FileHelper (FileHelper.java:deleteFolder:21) - Deleting folder: C:\Users\NGHIA\OneDrive\Documents\AutoRelearn\Automation_Testing\target\allure-results\3249cf99-726b-474a-83d9-ef910ccc10bb-attachment
-INFO  | 2026-03-22 18:12:10 | [main] common.helper.FileHelper (FileHelper.java:deleteFolder:36) - Deleted folder: C:\Users\NGHIA\OneDrive\Documents\AutoRelearn\Automation_Testing\target\allure-results\3249cf99-726b-474a-83d9-ef910ccc10bb-attachment
-INFO  | 2026-03-22 18:12:10 | [main] common.helper.FileHelper (FileHelper.java:deleteFolder:21) - Deleting folder: C:\Users\NGHIA\OneDrive\Documents\AutoRelearn\Automation_Testing\target\allure-results\34cc14f1-bc0f-4656-9ddf-071f0f73d9ea-attachment
-INFO  | 2026-03-22 18:12:10 | [main] common.helper.FileHelper (FileHelper.java:deleteFolder:36) - Deleted folder: C:\Users\NGHIA\OneDrive\Documents\AutoRelearn\Automation_Testing\target\allure-results\34cc14f1-bc0f-4656-9ddf-071f0f73d9ea-attachment
-INFO  | 2026-03-22 18:12:10 | [main] common.helper.FileHelper (FileHelper.java:deleteFolder:21) - Deleting folder: C:\Users\NGHIA\OneDrive\Documents\AutoRelearn\Automation_Testing\target\allure-results\36836a01-fe33-43d1-850c-c5cff73cc3d3-container.json
-INFO  | 2026-03-22 18:12:10 | [main] common.helper.FileHelper (FileHelper.java:deleteFolder:36) - Deleted folder: C:\Users\NGHIA\OneDrive\Documents\AutoRelearn\Automation_Testing\target\allure-results\36836a01-fe33-43d1-850c-c5cff73cc3d3-container.json
-INFO  | 2026-03-22 18:12:10 | [main] common.helper.FileHelper (FileHelper.java:deleteFolder:21) - Deleting folder: C:\Users\NGHIA\OneDrive\Documents\AutoRelearn\Automation_Testing\target\allure-results\5770e42d-9066-4ebe-9ce4-c5107c026450-container.json
-INFO  | 2026-03-22 18:12:10 | [main] common.helper.FileHelper (FileHelper.java:deleteFolder:36) - Deleted folder: C:\Users\NGHIA\OneDrive\Documents\AutoRelearn\Automation_Testing\target\allure-results\5770e42d-9066-4ebe-9ce4-c5107c026450-container.json
-INFO  | 2026-03-22 18:12:10 | [main] common.helper.FileHelper (FileHelper.java:deleteFolder:21) - Deleting folder: C:\Users\NGHIA\OneDrive\Documents\AutoRelearn\Automation_Testing\target\allure-results\6e0f1162-6af9-4224-a45a-3b8fdbfce5c6-result.json
-INFO  | 2026-03-22 18:12:10 | [main] common.helper.FileHelper (FileHelper.java:deleteFolder:36) - Deleted folder: C:\Users\NGHIA\OneDrive\Documents\AutoRelearn\Automation_Testing\target\allure-results\6e0f1162-6af9-4224-a45a-3b8fdbfce5c6-result.json
-INFO  | 2026-03-22 18:12:10 | [main] common.helper.FileHelper (FileHelper.java:deleteFolder:21) - Deleting folder: C:\Users\NGHIA\OneDrive\Documents\AutoRelearn\Automation_Testing\target\allure-results\73394b05-5b66-4197-83bb-2b859f73d594-container.json
-INFO  | 2026-03-22 18:12:10 | [main] common.helper.FileHelper (FileHelper.java:deleteFolder:36) - Deleted folder: C:\Users\NGHIA\OneDrive\Documents\AutoRelearn\Automation_Testing\target\allure-results\73394b05-5b66-4197-83bb-2b859f73d594-container.json
-INFO  | 2026-03-22 18:12:10 | [main] common.helper.FileHelper (FileHelper.java:deleteFolder:21) - Deleting folder: C:\Users\NGHIA\OneDrive\Documents\AutoRelearn\Automation_Testing\target\allure-results\9667db02-c654-4dd4-89be-e9ddc8babc9c-attachment
-INFO  | 2026-03-22 18:12:10 | [main] common.helper.FileHelper (FileHelper.java:deleteFolder:36) - Deleted folder: C:\Users\NGHIA\OneDrive\Documents\AutoRelearn\Automation_Testing\target\allure-results\9667db02-c654-4dd4-89be-e9ddc8babc9c-attachment
-INFO  | 2026-03-22 18:12:10 | [main] common.helper.FileHelper (FileHelper.java:deleteFolder:21) - Deleting folder: C:\Users\NGHIA\OneDrive\Documents\AutoRelearn\Automation_Testing\target\allure-results\9698dafb-dc1a-45b9-8e1f-7f9a6dd46c8f-container.json
-INFO  | 2026-03-22 18:12:10 | [main] common.helper.FileHelper (FileHelper.java:deleteFolder:36) - Deleted folder: C:\Users\NGHIA\OneDrive\Documents\AutoRelearn\Automation_Testing\target\allure-results\9698dafb-dc1a-45b9-8e1f-7f9a6dd46c8f-container.json
-INFO  | 2026-03-22 18:12:10 | [main] common.helper.FileHelper (FileHelper.java:deleteFolder:21) - Deleting folder: C:\Users\NGHIA\OneDrive\Documents\AutoRelearn\Automation_Testing\target\allure-results\9a0025b8-9fdd-41d3-9c72-9e219892abc3-attachment
-INFO  | 2026-03-22 18:12:10 | [main] common.helper.FileHelper (FileHelper.java:deleteFolder:36) - Deleted folder: C:\Users\NGHIA\OneDrive\Documents\AutoRelearn\Automation_Testing\target\allure-results\9a0025b8-9fdd-41d3-9c72-9e219892abc3-attachment
-INFO  | 2026-03-22 18:12:10 | [main] common.helper.FileHelper (FileHelper.java:deleteFolder:21) - Deleting folder: C:\Users\NGHIA\OneDrive\Documents\AutoRelearn\Automation_Testing\target\allure-results\9e20db39-f16f-444b-a43b-5fd0a06bf031-container.json
-INFO  | 2026-03-22 18:12:10 | [main] common.helper.FileHelper (FileHelper.java:deleteFolder:36) - Deleted folder: C:\Users\NGHIA\OneDrive\Documents\AutoRelearn\Automation_Testing\target\allure-results\9e20db39-f16f-444b-a43b-5fd0a06bf031-container.json
-INFO  | 2026-03-22 18:12:10 | [main] common.helper.FileHelper (FileHelper.java:deleteFolder:21) - Deleting folder: C:\Users\NGHIA\OneDrive\Documents\AutoRelearn\Automation_Testing\target\allure-results\a5a4794b-1989-49bf-ba02-fcc113025aac-attachment
-INFO  | 2026-03-22 18:12:10 | [main] common.helper.FileHelper (FileHelper.java:deleteFolder:36) - Deleted folder: C:\Users\NGHIA\OneDrive\Documents\AutoRelearn\Automation_Testing\target\allure-results\a5a4794b-1989-49bf-ba02-fcc113025aac-attachment
-INFO  | 2026-03-22 18:12:10 | [main] common.helper.FileHelper (FileHelper.java:deleteFolder:21) - Deleting folder: C:\Users\NGHIA\OneDrive\Documents\AutoRelearn\Automation_Testing\target\allure-results\a940a66f-056d-411a-8ccb-af81bbba721b-result.json
-INFO  | 2026-03-22 18:12:10 | [main] common.helper.FileHelper (FileHelper.java:deleteFolder:36) - Deleted folder: C:\Users\NGHIA\OneDrive\Documents\AutoRelearn\Automation_Testing\target\allure-results\a940a66f-056d-411a-8ccb-af81bbba721b-result.json
-INFO  | 2026-03-22 18:12:10 | [main] common.helper.FileHelper (FileHelper.java:deleteFolder:21) - Deleting folder: C:\Users\NGHIA\OneDrive\Documents\AutoRelearn\Automation_Testing\target\allure-results\aaf771a5-d7c8-4cd0-9f47-d6d9f2e6f233-attachment
-INFO  | 2026-03-22 18:12:10 | [main] common.helper.FileHelper (FileHelper.java:deleteFolder:36) - Deleted folder: C:\Users\NGHIA\OneDrive\Documents\AutoRelearn\Automation_Testing\target\allure-results\aaf771a5-d7c8-4cd0-9f47-d6d9f2e6f233-attachment
-INFO  | 2026-03-22 18:12:10 | [main] common.helper.FileHelper (FileHelper.java:deleteFolder:21) - Deleting folder: C:\Users\NGHIA\OneDrive\Documents\AutoRelearn\Automation_Testing\target\allure-results\aba84085-7408-4b96-8e3b-728ed4a817fb-container.json
-INFO  | 2026-03-22 18:12:10 | [main] common.helper.FileHelper (FileHelper.java:deleteFolder:36) - Deleted folder: C:\Users\NGHIA\OneDrive\Documents\AutoRelearn\Automation_Testing\target\allure-results\aba84085-7408-4b96-8e3b-728ed4a817fb-container.json
-INFO  | 2026-03-22 18:12:10 | [main] common.helper.FileHelper (FileHelper.java:deleteFolder:21) - Deleting folder: C:\Users\NGHIA\OneDrive\Documents\AutoRelearn\Automation_Testing\target\allure-results\b42f104d-e9b6-418d-91c1-7be08a56bce5-result.json
-INFO  | 2026-03-22 18:12:10 | [main] common.helper.FileHelper (FileHelper.java:deleteFolder:36) - Deleted folder: C:\Users\NGHIA\OneDrive\Documents\AutoRelearn\Automation_Testing\target\allure-results\b42f104d-e9b6-418d-91c1-7be08a56bce5-result.json
-INFO  | 2026-03-22 18:12:10 | [main] common.helper.FileHelper (FileHelper.java:deleteFolder:21) - Deleting folder: C:\Users\NGHIA\OneDrive\Documents\AutoRelearn\Automation_Testing\target\allure-results\c25bdb70-9306-4251-b963-b73a65846bcc-attachment
-INFO  | 2026-03-22 18:12:10 | [main] common.helper.FileHelper (FileHelper.java:deleteFolder:36) - Deleted folder: C:\Users\NGHIA\OneDrive\Documents\AutoRelearn\Automation_Testing\target\allure-results\c25bdb70-9306-4251-b963-b73a65846bcc-attachment
-INFO  | 2026-03-22 18:12:10 | [main] common.helper.FileHelper (FileHelper.java:deleteFolder:21) - Deleting folder: C:\Users\NGHIA\OneDrive\Documents\AutoRelearn\Automation_Testing\target\allure-results\cb2284fa-37f4-41e7-88a4-f6aaee3a9173-container.json
-INFO  | 2026-03-22 18:12:10 | [main] common.helper.FileHelper (FileHelper.java:deleteFolder:36) - Deleted folder: C:\Users\NGHIA\OneDrive\Documents\AutoRelearn\Automation_Testing\target\allure-results\cb2284fa-37f4-41e7-88a4-f6aaee3a9173-container.json
-INFO  | 2026-03-22 18:12:10 | [main] common.helper.FileHelper (FileHelper.java:deleteFolder:21) - Deleting folder: C:\Users\NGHIA\OneDrive\Documents\AutoRelearn\Automation_Testing\target\allure-results\cc934423-b318-4b32-b8f6-50f501e6e09c-container.json
-INFO  | 2026-03-22 18:12:10 | [main] common.helper.FileHelper (FileHelper.java:deleteFolder:36) - Deleted folder: C:\Users\NGHIA\OneDrive\Documents\AutoRelearn\Automation_Testing\target\allure-results\cc934423-b318-4b32-b8f6-50f501e6e09c-container.json
-INFO  | 2026-03-22 18:12:10 | [main] common.helper.FileHelper (FileHelper.java:deleteFolder:21) - Deleting folder: C:\Users\NGHIA\OneDrive\Documents\AutoRelearn\Automation_Testing\target\allure-results\e7075ecf-0ab4-4583-9deb-defd2cc8d238-container.json
-INFO  | 2026-03-22 18:12:10 | [main] common.helper.FileHelper (FileHelper.java:deleteFolder:36) - Deleted folder: C:\Users\NGHIA\OneDrive\Documents\AutoRelearn\Automation_Testing\target\allure-results\e7075ecf-0ab4-4583-9deb-defd2cc8d238-container.json
-INFO  | 2026-03-22 18:12:10 | [main] common.helper.FileHelper (FileHelper.java:deleteFolder:21) - Deleting folder: C:\Users\NGHIA\OneDrive\Documents\AutoRelearn\Automation_Testing\target\allure-results\fe57f1ef-8a1d-4b6b-8c1f-d5e46a9a16d5-result.json
-INFO  | 2026-03-22 18:12:10 | [main] common.helper.FileHelper (FileHelper.java:deleteFolder:36) - Deleted folder: C:\Users\NGHIA\OneDrive\Documents\AutoRelearn\Automation_Testing\target\allure-results\fe57f1ef-8a1d-4b6b-8c1f-d5e46a9a16d5-result.json
-INFO  | 2026-03-22 18:12:10 | [main] common.helper.FileHelper (FileHelper.java:deleteFolder:36) - Deleted folder: C:\Users\NGHIA\OneDrive\Documents\AutoRelearn\Automation_Testing\target\allure-results
-INFO  | 2026-03-22 18:12:10 | [main] testng.log4testng.Logger (Logger.java:info:112) - ===================Before Test==================
-INFO  | 2026-03-22 18:12:10 | [main] common.keyword.WebUI (WebUI.java:openBrowser:30) - Opening browser: CHROME
-DEBUG | 2026-03-22 18:12:10 | [main] bonigarcia.wdm.WebDriverManager (WebDriverManager.java:<init>:229) - Using WebDriverManager 6.1.0
-DEBUG | 2026-03-22 18:12:10 | [main] wdm.cache.ResolutionCache (ResolutionCache.java:checkKeyInResolutionCache:186) - Resolution chrome=146 in cache (valid until 18:56:31 22/03/2026 GMT+07:00)
-DEBUG | 2026-03-22 18:12:10 | [main] wdm.cache.ResolutionCache (ResolutionCache.java:checkKeyInResolutionCache:186) - Resolution chrome146=146.0.7680.153 in cache (valid until 15:12:16 23/03/2026 GMT+07:00)
-INFO  | 2026-03-22 18:12:10 | [main] bonigarcia.wdm.WebDriverManager (WebDriverManager.java:resolveDriverVersion:1246) - Using chromedriver 146.0.7680.153 (resolved driver for Chrome 146)
-DEBUG | 2026-03-22 18:12:10 | [main] bonigarcia.wdm.WebDriverManager (WebDriverManager.java:manage:1195) - Driver chromedriver 146.0.7680.153 found in cache
-INFO  | 2026-03-22 18:12:10 | [main] bonigarcia.wdm.WebDriverManager (WebDriverManager.java:exportDriver:1308) - Exporting webdriver.chrome.driver as C:\Users\NGHIA\.cache\selenium\chromedriver\win64\146.0.7680.153\chromedriver.exe
-INFO  | 2026-03-22 18:12:12 | [main] common.keyword.WebUI (WebUI.java:maximizeWindow:138) - Maximizing window
-INFO  | 2026-03-22 18:12:12 | [main] common.keyword.WebUI (WebUI.java:maximizeWindow:140) - Maximized window
-INFO  | 2026-03-22 18:12:12 | [main] common.keyword.WebUI (WebUI.java:navigateToUrl:98) - Navigating to URL: https://demo.guru99.com/V4
-INFO  | 2026-03-22 18:12:14 | [main] common.keyword.WebUI (WebUI.java:navigateToUrl:100) - Navigated to URL: https://demo.guru99.com/V4
-DEBUG | 2026-03-22 18:12:14 | [main] internal.path.CompiledPath (CompiledPath.java:evaluate:93) - Evaluating path: $['LNK_HERE']
-INFO  | 2026-03-22 18:12:14 | [main] common.keyword.WebUI (WebUI.java:click:226) - Clicking on element: //a[normalize-space()='here']
-INFO  | 2026-03-22 18:12:15 | [main] common.keyword.WebUI (WebUI.java:click:230) - Clicked on element: //a[normalize-space()='here']
-DEBUG | 2026-03-22 18:12:15 | [main] internal.path.CompiledPath (CompiledPath.java:evaluate:93) - Evaluating path: $['TXT_EMAIL']
-INFO  | 2026-03-22 18:12:15 | [main] common.keyword.WebUI (WebUI.java:type:214) - Sending keys to element: //input[@name='emailid']
-INFO  | 2026-03-22 18:12:15 | [main] common.keyword.WebUI (WebUI.java:type:217) - Sending keys to element: //input[@name='emailid']
-DEBUG | 2026-03-22 18:12:15 | [main] internal.path.CompiledPath (CompiledPath.java:evaluate:93) - Evaluating path: $['BTN_SUBMIT']
-INFO  | 2026-03-22 18:12:15 | [main] common.keyword.WebUI (WebUI.java:click:226) - Clicking on element: //input[@name='btnLogin']
-INFO  | 2026-03-22 18:12:18 | [main] common.keyword.WebUI (WebUI.java:click:230) - Clicked on element: //input[@name='btnLogin']
-DEBUG | 2026-03-22 18:12:18 | [main] internal.path.CompiledPath (CompiledPath.java:evaluate:93) - Evaluating path: $['LBL_USER_ID']
-INFO  | 2026-03-22 18:12:18 | [main] common.keyword.WebUI (WebUI.java:findWebElement:161) - Finding web element: //td[normalize-space()='User ID :']/following-sibling::td
-INFO  | 2026-03-22 18:12:18 | [main] common.keyword.WebUI (WebUI.java:findWebElement:169) - Found web element: //td[normalize-space()='User ID :']/following-sibling::td
-INFO  | 2026-03-22 18:12:18 | [main] common.keyword.WebUI (WebUI.java:findWebElement:170) - Time taken to find web element: 0.0
-INFO  | 2026-03-22 18:12:18 | [main] common.keyword.WebUI (WebUI.java:getText:260) - Getting text from element: //td[normalize-space()='User ID :']/following-sibling::td
-INFO  | 2026-03-22 18:12:18 | [main] common.keyword.WebUI (WebUI.java:getText:262) - Getting text from element: //td[normalize-space()='User ID :']/following-sibling::td. Root cause: mngr656908
-DEBUG | 2026-03-22 18:12:18 | [main] internal.path.CompiledPath (CompiledPath.java:evaluate:93) - Evaluating path: $['LBL_USER_PASSWORD']
-INFO  | 2026-03-22 18:12:18 | [main] common.keyword.WebUI (WebUI.java:findWebElement:161) - Finding web element: //td[normalize-space()='Password :']/following-sibling::td
-INFO  | 2026-03-22 18:12:18 | [main] common.keyword.WebUI (WebUI.java:findWebElement:169) - Found web element: //td[normalize-space()='Password :']/following-sibling::td
-INFO  | 2026-03-22 18:12:18 | [main] common.keyword.WebUI (WebUI.java:findWebElement:170) - Time taken to find web element: 0.0
-INFO  | 2026-03-22 18:12:18 | [main] common.keyword.WebUI (WebUI.java:getText:260) - Getting text from element: //td[normalize-space()='Password :']/following-sibling::td
-INFO  | 2026-03-22 18:12:18 | [main] common.keyword.WebUI (WebUI.java:getText:262) - Getting text from element: //td[normalize-space()='Password :']/following-sibling::td. Root cause: pahyned
-INFO  | 2026-03-22 18:12:18 | [main] common.keyword.WebUI (WebUI.java:navigateToUrl:98) - Navigating to URL: https://demo.guru99.com/V4
-INFO  | 2026-03-22 18:12:19 | [main] common.keyword.WebUI (WebUI.java:navigateToUrl:100) - Navigated to URL: https://demo.guru99.com/V4
-INFO  | 2026-03-22 18:12:19 | [main] testng.log4testng.Logger (Logger.java:info:112) - ================================ Start method ==================================
-ERROR | 2026-03-22 18:12:19 | [main] allure.util.NamingUtils (NamingUtils.java:processPattern:60) - Could not process empty pattern
-DEBUG | 2026-03-22 18:12:19 | [main] internal.path.CompiledPath (CompiledPath.java:evaluate:93) - Evaluating path: $['TXT_USER_ID']
-INFO  | 2026-03-22 18:12:19 | [main] common.keyword.WebUI (WebUI.java:type:214) - Sending keys to element: //input[@name='uid']
-INFO  | 2026-03-22 18:12:19 | [main] common.keyword.WebUI (WebUI.java:type:217) - Sending keys to element: //input[@name='uid']
-INFO  | 2026-03-22 18:12:19 | [main] common.keyword.WebUI (WebUI.java:findWebElement:161) - Finding web element: TXT_USER_ID
-ERROR | 2026-03-22 18:12:49 | [main] common.keyword.WebUI (WebUI.java:findWebElement:175) - Failed to find web element: TXT_USER_ID. Root cause: Expected condition failed: waiting for presence of element located by: By.xpath: TXT_USER_ID (tried for 30 second(s) with 500 milliseconds interval)
-INFO  | 2026-03-22 18:12:49 | [main] common.keyword.WebUI (WebUI.java:takeScreenShortAndHighlight:859) - Taking screenshot
-ERROR | 2026-03-22 18:12:49 | [main] common.keyword.WebUI (WebUI.java:takeScreenShortAndHighlight:871) - Failed to take screenshot: 'Cannot invoke "org.openqa.selenium.WebElement.getAttribute(String)" because "element" is null', Root cause: Cannot invoke "org.openqa.selenium.WebElement.getAttribute(String)" because "element" is null
-DEBUG | 2026-03-22 18:12:49 | [main] internal.path.CompiledPath (CompiledPath.java:evaluate:93) - Evaluating path: $['TXT_USER_PASSWORD']
-INFO  | 2026-03-22 18:12:49 | [main] common.keyword.WebUI (WebUI.java:type:214) - Sending keys to element: //input[@name='password']
-INFO  | 2026-03-22 18:12:49 | [main] common.keyword.WebUI (WebUI.java:type:217) - Sending keys to element: //input[@name='password']
-DEBUG | 2026-03-22 18:12:49 | [main] internal.path.CompiledPath (CompiledPath.java:evaluate:93) - Evaluating path: $['BTN_LOGIN']
-INFO  | 2026-03-22 18:12:50 | [main] common.keyword.WebUI (WebUI.java:click:226) - Clicking on element: //input[@name='btnLogin']
-INFO  | 2026-03-22 18:12:50 | [main] common.keyword.WebUI (WebUI.java:click:230) - Clicked on element: //input[@name='btnLogin']
-INFO  | 2026-03-22 18:12:50 | [main] common.keyword.WebUI (WebUI.java:findWebElement:161) - Finding web element: LNK_NEW_CUSTOMER
-ERROR | 2026-03-22 18:13:20 | [main] common.keyword.WebUI (WebUI.java:findWebElement:175) - Failed to find web element: LNK_NEW_CUSTOMER. Root cause: Expected condition failed: waiting for presence of element located by: By.xpath: LNK_NEW_CUSTOMER (tried for 30 second(s) with 500 milliseconds interval)
-INFO  | 2026-03-22 18:13:20 | [main] common.keyword.WebUI (WebUI.java:takeScreenShortAndHighlight:859) - Taking screenshot
-ERROR | 2026-03-22 18:13:20 | [main] common.keyword.WebUI (WebUI.java:takeScreenShortAndHighlight:871) - Failed to take screenshot: 'Cannot invoke "org.openqa.selenium.WebElement.getAttribute(String)" because "element" is null', Root cause: Cannot invoke "org.openqa.selenium.WebElement.getAttribute(String)" because "element" is null
-DEBUG | 2026-03-22 18:13:20 | [main] internal.path.CompiledPath (CompiledPath.java:evaluate:93) - Evaluating path: $['LNK_NEW_CUSTOMER']
-INFO  | 2026-03-22 18:13:20 | [main] common.keyword.WebUI (WebUI.java:click:226) - Clicking on element: //a[normalize-space()='New Customer']
-INFO  | 2026-03-22 18:13:21 | [main] common.keyword.WebUI (WebUI.java:click:230) - Clicked on element: //a[normalize-space()='New Customer']
-INFO  | 2026-03-22 18:13:21 | [main] common.keyword.WebUI (WebUI.java:findWebElement:161) - Finding web element: LNK_NEW_CUSTOMER
-ERROR | 2026-03-22 18:13:51 | [main] common.keyword.WebUI (WebUI.java:findWebElement:175) - Failed to find web element: LNK_NEW_CUSTOMER. Root cause: Expected condition failed: waiting for presence of element located by: By.xpath: LNK_NEW_CUSTOMER (tried for 30 second(s) with 500 milliseconds interval)
-INFO  | 2026-03-22 18:13:51 | [main] common.keyword.WebUI (WebUI.java:takeScreenShortAndHighlight:859) - Taking screenshot
-ERROR | 2026-03-22 18:13:51 | [main] common.keyword.WebUI (WebUI.java:takeScreenShortAndHighlight:871) - Failed to take screenshot: 'Cannot invoke "org.openqa.selenium.WebElement.getAttribute(String)" because "element" is null', Root cause: Cannot invoke "org.openqa.selenium.WebElement.getAttribute(String)" because "element" is null
-DEBUG | 2026-03-22 18:13:51 | [main] internal.path.CompiledPath (CompiledPath.java:evaluate:93) - Evaluating path: $['NC001']['customerName']
-DEBUG | 2026-03-22 18:13:51 | [main] internal.path.CompiledPath (CompiledPath.java:evaluate:93) - Evaluating path: $['TXT_CUSTOMER_NAME']
-INFO  | 2026-03-22 18:13:51 | [main] common.keyword.WebUI (WebUI.java:type:214) - Sending keys to element: //input[@name='name']
-INFO  | 2026-03-22 18:13:51 | [main] common.keyword.WebUI (WebUI.java:type:217) - Sending keys to element: //input[@name='name']
-INFO  | 2026-03-22 18:13:51 | [main] common.keyword.WebUI (WebUI.java:findWebElement:161) - Finding web element: TXT_CUSTOMER_NAME
-ERROR | 2026-03-22 18:14:21 | [main] common.keyword.WebUI (WebUI.java:findWebElement:175) - Failed to find web element: TXT_CUSTOMER_NAME. Root cause: Expected condition failed: waiting for presence of element located by: By.xpath: TXT_CUSTOMER_NAME (tried for 30 second(s) with 500 milliseconds interval)
-INFO  | 2026-03-22 18:14:21 | [main] common.keyword.WebUI (WebUI.java:takeScreenShortAndHighlight:859) - Taking screenshot
-ERROR | 2026-03-22 18:14:21 | [main] common.keyword.WebUI (WebUI.java:takeScreenShortAndHighlight:871) - Failed to take screenshot: 'Cannot invoke "org.openqa.selenium.WebElement.getAttribute(String)" because "element" is null', Root cause: Cannot invoke "org.openqa.selenium.WebElement.getAttribute(String)" because "element" is null
-DEBUG | 2026-03-22 18:14:21 | [main] internal.path.CompiledPath (CompiledPath.java:evaluate:93) - Evaluating path: $['NC001']['expectedErrorMessage']
-DEBUG | 2026-03-22 18:14:21 | [main] internal.path.CompiledPath (CompiledPath.java:evaluate:93) - Evaluating path: $['LBL_CUSTOMER_NAME_ERROR_MESSAGE']
-INFO  | 2026-03-22 18:14:21 | [main] common.keyword.WebUI (WebUI.java:findWebElement:161) - Finding web element: //label[@id='message']
-INFO  | 2026-03-22 18:14:21 | [main] common.keyword.WebUI (WebUI.java:findWebElement:169) - Found web element: //label[@id='message']
-INFO  | 2026-03-22 18:14:21 | [main] common.keyword.WebUI (WebUI.java:findWebElement:170) - Time taken to find web element: 0.0
-INFO  | 2026-03-22 18:14:21 | [main] common.keyword.WebUI (WebUI.java:verifyElementText:335) - Element text '//label[@id='message']' matches expected text 'Customer name must not be blank'
-INFO  | 2026-03-22 18:14:22 | [main] testng.log4testng.Logger (Logger.java:info:112) - ================================== Tear down ===================================
-INFO  | 2026-03-22 18:14:22 | [main] testng.log4testng.Logger (Logger.java:info:112) - ================================ Start method ==================================
-DEBUG | 2026-03-22 18:14:22 | [main] internal.path.CompiledPath (CompiledPath.java:evaluate:93) - Evaluating path: $['NC002']['customerName']
-DEBUG | 2026-03-22 18:14:22 | [main] internal.path.CompiledPath (CompiledPath.java:evaluate:93) - Evaluating path: $['TXT_CUSTOMER_NAME']
-INFO  | 2026-03-22 18:14:22 | [main] common.keyword.WebUI (WebUI.java:type:214) - Sending keys to element: //input[@name='name']
-INFO  | 2026-03-22 18:14:22 | [main] common.keyword.WebUI (WebUI.java:type:217) - Sending keys to element: //input[@name='name']
-INFO  | 2026-03-22 18:14:22 | [main] common.keyword.WebUI (WebUI.java:findWebElement:161) - Finding web element: TXT_CUSTOMER_NAME
-ERROR | 2026-03-22 18:14:52 | [main] common.keyword.WebUI (WebUI.java:findWebElement:175) - Failed to find web element: TXT_CUSTOMER_NAME. Root cause: Expected condition failed: waiting for presence of element located by: By.xpath: TXT_CUSTOMER_NAME (tried for 30 second(s) with 500 milliseconds interval)
-INFO  | 2026-03-22 18:14:52 | [main] common.keyword.WebUI (WebUI.java:takeScreenShortAndHighlight:859) - Taking screenshot
-ERROR | 2026-03-22 18:14:52 | [main] common.keyword.WebUI (WebUI.java:takeScreenShortAndHighlight:871) - Failed to take screenshot: 'Cannot invoke "org.openqa.selenium.WebElement.getAttribute(String)" because "element" is null', Root cause: Cannot invoke "org.openqa.selenium.WebElement.getAttribute(String)" because "element" is null
-INFO  | 2026-03-22 18:14:52 | [main] common.keyword.WebUI (WebUI.java:findWebElement:161) - Finding web element: TXT_CUSTOMER_NAME
-ERROR | 2026-03-22 18:15:22 | [main] common.keyword.WebUI (WebUI.java:findWebElement:175) - Failed to find web element: TXT_CUSTOMER_NAME. Root cause: Expected condition failed: waiting for presence of element located by: By.xpath: TXT_CUSTOMER_NAME (tried for 30 second(s) with 500 milliseconds interval)
-INFO  | 2026-03-22 18:15:22 | [main] common.keyword.WebUI (WebUI.java:takeScreenShortAndHighlight:859) - Taking screenshot
-ERROR | 2026-03-22 18:15:22 | [main] common.keyword.WebUI (WebUI.java:takeScreenShortAndHighlight:871) - Failed to take screenshot: 'Cannot invoke "org.openqa.selenium.WebElement.getAttribute(String)" because "element" is null', Root cause: Cannot invoke "org.openqa.selenium.WebElement.getAttribute(String)" because "element" is null
-DEBUG | 2026-03-22 18:15:22 | [main] internal.path.CompiledPath (CompiledPath.java:evaluate:93) - Evaluating path: $['NC002']['expectedErrorMessage']
-DEBUG | 2026-03-22 18:15:22 | [main] internal.path.CompiledPath (CompiledPath.java:evaluate:93) - Evaluating path: $['LBL_CUSTOMER_NAME_ERROR_MESSAGE']
-INFO  | 2026-03-22 18:15:22 | [main] common.keyword.WebUI (WebUI.java:findWebElement:161) - Finding web element: //label[@id='message']
-INFO  | 2026-03-22 18:15:22 | [main] common.keyword.WebUI (WebUI.java:findWebElement:169) - Found web element: //label[@id='message']
-INFO  | 2026-03-22 18:15:22 | [main] common.keyword.WebUI (WebUI.java:findWebElement:170) - Time taken to find web element: 0.0
-INFO  | 2026-03-22 18:15:22 | [main] common.keyword.WebUI (WebUI.java:verifyElementText:335) - Element text '//label[@id='message']' matches expected text 'Numbers are not allowed'
-INFO  | 2026-03-22 18:15:22 | [main] testng.log4testng.Logger (Logger.java:info:112) - ================================== Tear down ===================================
-INFO  | 2026-03-22 18:15:22 | [main] testng.log4testng.Logger (Logger.java:info:112) - ================================ Start method ==================================
-DEBUG | 2026-03-22 18:15:22 | [main] internal.path.CompiledPath (CompiledPath.java:evaluate:93) - Evaluating path: $['NC003']['customerName']
-DEBUG | 2026-03-22 18:15:22 | [main] internal.path.CompiledPath (CompiledPath.java:evaluate:93) - Evaluating path: $['TXT_CUSTOMER_NAME']
-INFO  | 2026-03-22 18:15:22 | [main] common.keyword.WebUI (WebUI.java:type:214) - Sending keys to element: //input[@name='name']
-INFO  | 2026-03-22 18:15:22 | [main] common.keyword.WebUI (WebUI.java:type:217) - Sending keys to element: //input[@name='name']
-INFO  | 2026-03-22 18:15:22 | [main] common.keyword.WebUI (WebUI.java:findWebElement:161) - Finding web element: TXT_CUSTOMER_NAME
-ERROR | 2026-03-22 18:15:52 | [main] common.keyword.WebUI (WebUI.java:findWebElement:175) - Failed to find web element: TXT_CUSTOMER_NAME. Root cause: Expected condition failed: waiting for presence of element located by: By.xpath: TXT_CUSTOMER_NAME (tried for 30 second(s) with 500 milliseconds interval)
-INFO  | 2026-03-22 18:15:52 | [main] common.keyword.WebUI (WebUI.java:takeScreenShortAndHighlight:859) - Taking screenshot
-ERROR | 2026-03-22 18:15:52 | [main] common.keyword.WebUI (WebUI.java:takeScreenShortAndHighlight:871) - Failed to take screenshot: 'Cannot invoke "org.openqa.selenium.WebElement.getAttribute(String)" because "element" is null', Root cause: Cannot invoke "org.openqa.selenium.WebElement.getAttribute(String)" because "element" is null
-INFO  | 2026-03-22 18:15:52 | [main] common.keyword.WebUI (WebUI.java:findWebElement:161) - Finding web element: TXT_CUSTOMER_NAME
-ERROR | 2026-03-22 18:16:23 | [main] common.keyword.WebUI (WebUI.java:findWebElement:175) - Failed to find web element: TXT_CUSTOMER_NAME. Root cause: Expected condition failed: waiting for presence of element located by: By.xpath: TXT_CUSTOMER_NAME (tried for 30 second(s) with 500 milliseconds interval)
-INFO  | 2026-03-22 18:16:23 | [main] common.keyword.WebUI (WebUI.java:takeScreenShortAndHighlight:859) - Taking screenshot
-ERROR | 2026-03-22 18:16:23 | [main] common.keyword.WebUI (WebUI.java:takeScreenShortAndHighlight:871) - Failed to take screenshot: 'Cannot invoke "org.openqa.selenium.WebElement.getAttribute(String)" because "element" is null', Root cause: Cannot invoke "org.openqa.selenium.WebElement.getAttribute(String)" because "element" is null
-DEBUG | 2026-03-22 18:16:23 | [main] internal.path.CompiledPath (CompiledPath.java:evaluate:93) - Evaluating path: $['NC003']['expectedErrorMessage']
-DEBUG | 2026-03-22 18:16:23 | [main] internal.path.CompiledPath (CompiledPath.java:evaluate:93) - Evaluating path: $['LBL_CUSTOMER_NAME_ERROR_MESSAGE']
-INFO  | 2026-03-22 18:16:23 | [main] common.keyword.WebUI (WebUI.java:findWebElement:161) - Finding web element: //label[@id='message']
-INFO  | 2026-03-22 18:16:23 | [main] common.keyword.WebUI (WebUI.java:findWebElement:169) - Found web element: //label[@id='message']
-INFO  | 2026-03-22 18:16:23 | [main] common.keyword.WebUI (WebUI.java:findWebElement:170) - Time taken to find web element: 0.0
-INFO  | 2026-03-22 18:16:23 | [main] common.keyword.WebUI (WebUI.java:verifyElementText:335) - Element text '//label[@id='message']' matches expected text 'Special characters are not allowed'
-INFO  | 2026-03-22 18:16:23 | [main] testng.log4testng.Logger (Logger.java:info:112) - ================================== Tear down ===================================
-INFO  | 2026-03-22 18:16:23 | [main] testng.log4testng.Logger (Logger.java:info:112) - ================================ Start method ==================================
-DEBUG | 2026-03-22 18:16:23 | [main] internal.path.CompiledPath (CompiledPath.java:evaluate:93) - Evaluating path: $['NC004']['customerName']
-DEBUG | 2026-03-22 18:16:23 | [main] internal.path.CompiledPath (CompiledPath.java:evaluate:93) - Evaluating path: $['TXT_CUSTOMER_NAME']
-INFO  | 2026-03-22 18:16:23 | [main] common.keyword.WebUI (WebUI.java:type:214) - Sending keys to element: //input[@name='name']
-INFO  | 2026-03-22 18:16:23 | [main] common.keyword.WebUI (WebUI.java:type:217) - Sending keys to element: //input[@name='name']
-INFO  | 2026-03-22 18:16:23 | [main] common.keyword.WebUI (WebUI.java:findWebElement:161) - Finding web element: TXT_CUSTOMER_NAME
-ERROR | 2026-03-22 18:16:54 | [main] common.keyword.WebUI (WebUI.java:findWebElement:175) - Failed to find web element: TXT_CUSTOMER_NAME. Root cause: Expected condition failed: waiting for presence of element located by: By.xpath: TXT_CUSTOMER_NAME (tried for 30 second(s) with 500 milliseconds interval)
-INFO  | 2026-03-22 18:16:54 | [main] common.keyword.WebUI (WebUI.java:takeScreenShortAndHighlight:859) - Taking screenshot
-ERROR | 2026-03-22 18:16:54 | [main] common.keyword.WebUI (WebUI.java:takeScreenShortAndHighlight:871) - Failed to take screenshot: 'Cannot invoke "org.openqa.selenium.WebElement.getAttribute(String)" because "element" is null', Root cause: Cannot invoke "org.openqa.selenium.WebElement.getAttribute(String)" because "element" is null
-INFO  | 2026-03-22 18:16:54 | [main] common.keyword.WebUI (WebUI.java:findWebElement:161) - Finding web element: TXT_CUSTOMER_NAME
-ERROR | 2026-03-22 18:17:24 | [main] common.keyword.WebUI (WebUI.java:findWebElement:175) - Failed to find web element: TXT_CUSTOMER_NAME. Root cause: Expected condition failed: waiting for presence of element located by: By.xpath: TXT_CUSTOMER_NAME (tried for 30 second(s) with 500 milliseconds interval)
-INFO  | 2026-03-22 18:17:24 | [main] common.keyword.WebUI (WebUI.java:takeScreenShortAndHighlight:859) - Taking screenshot
-ERROR | 2026-03-22 18:17:24 | [main] common.keyword.WebUI (WebUI.java:takeScreenShortAndHighlight:871) - Failed to take screenshot: 'Cannot invoke "org.openqa.selenium.WebElement.getAttribute(String)" because "element" is null', Root cause: Cannot invoke "org.openqa.selenium.WebElement.getAttribute(String)" because "element" is null
-DEBUG | 2026-03-22 18:17:24 | [main] internal.path.CompiledPath (CompiledPath.java:evaluate:93) - Evaluating path: $['NC004']['expectedErrorMessage']
-DEBUG | 2026-03-22 18:17:24 | [main] internal.path.CompiledPath (CompiledPath.java:evaluate:93) - Evaluating path: $['LBL_CUSTOMER_NAME_ERROR_MESSAGE']
-INFO  | 2026-03-22 18:17:24 | [main] common.keyword.WebUI (WebUI.java:findWebElement:161) - Finding web element: //label[@id='message']
-INFO  | 2026-03-22 18:17:24 | [main] common.keyword.WebUI (WebUI.java:findWebElement:169) - Found web element: //label[@id='message']
-INFO  | 2026-03-22 18:17:24 | [main] common.keyword.WebUI (WebUI.java:findWebElement:170) - Time taken to find web element: 0.0
-INFO  | 2026-03-22 18:17:24 | [main] common.keyword.WebUI (WebUI.java:verifyElementText:335) - Element text '//label[@id='message']' matches expected text 'First character can not have space'
-INFO  | 2026-03-22 18:17:24 | [main] testng.log4testng.Logger (Logger.java:info:112) - ================================== Tear down ===================================
-INFO  | 2026-03-22 18:17:24 | [main] common.keyword.WebUI (WebUI.java:closeBrowser:62) - Closing browser
-INFO  | 2026-03-22 18:17:24 | [main] common.keyword.WebUI (WebUI.java:closeBrowser:64) - Closed browser
+INFO  | 2026-03-29 16:20:18 | [main] common.keyword.WebUI (WebUI.java:openBrowser:32) - Opening browser: CHROME
+DEBUG | 2026-03-29 16:20:18 | [main] bonigarcia.wdm.WebDriverManager (WebDriverManager.java:<init>:229) - Using WebDriverManager 6.1.0
+DEBUG | 2026-03-29 16:20:19 | [main] wdm.cache.ResolutionCache (ResolutionCache.java:checkKeyInResolutionCache:186) - Resolution chrome=146 in cache (valid until 16:51:57 29/03/2026 GMT+07:00)
+DEBUG | 2026-03-29 16:20:19 | [main] wdm.cache.ResolutionCache (ResolutionCache.java:checkKeyInResolutionCache:186) - Resolution chrome146=146.0.7680.165 in cache (valid until 15:51:57 30/03/2026 GMT+07:00)
+INFO  | 2026-03-29 16:20:19 | [main] bonigarcia.wdm.WebDriverManager (WebDriverManager.java:resolveDriverVersion:1246) - Using chromedriver 146.0.7680.165 (resolved driver for Chrome 146)
+DEBUG | 2026-03-29 16:20:19 | [main] bonigarcia.wdm.WebDriverManager (WebDriverManager.java:manage:1195) - Driver chromedriver 146.0.7680.165 found in cache
+INFO  | 2026-03-29 16:20:19 | [main] bonigarcia.wdm.WebDriverManager (WebDriverManager.java:exportDriver:1308) - Exporting webdriver.chrome.driver as C:\Users\NGHIA\.cache\selenium\chromedriver\win64\146.0.7680.165\chromedriver.exe
+INFO  | 2026-03-29 16:20:21 | [main] common.keyword.WebUI (WebUI.java:openBrowser:62) - Navigating to URL: https://demo.guru99.com/V4/
+INFO  | 2026-03-29 16:20:24 | [main] common.keyword.WebUI (WebUI.java:openBrowser:64) - Navigated to URL: https://demo.guru99.com/V4/
+DEBUG | 2026-03-29 16:20:24 | [main] internal.path.CompiledPath (CompiledPath.java:evaluate:93) - Evaluating path: $['TXT_USER_ID']
+INFO  | 2026-03-29 16:20:24 | [main] common.keyword.WebUI (WebUI.java:type:225) - Sending keys to element: //input[@name='uid']
+INFO  | 2026-03-29 16:20:25 | [main] common.keyword.WebUI (WebUI.java:type:228) - Sending keys to element: //input[@name='uid']
+DEBUG | 2026-03-29 16:20:25 | [main] internal.path.CompiledPath (CompiledPath.java:evaluate:93) - Evaluating path: $['TXT_USER_PASSWORD']
+INFO  | 2026-03-29 16:20:25 | [main] common.keyword.WebUI (WebUI.java:type:225) - Sending keys to element: //input[@name='password']
+INFO  | 2026-03-29 16:20:25 | [main] common.keyword.WebUI (WebUI.java:type:228) - Sending keys to element: //input[@name='password']
+DEBUG | 2026-03-29 16:20:25 | [main] internal.path.CompiledPath (CompiledPath.java:evaluate:93) - Evaluating path: $['BTN_LOGIN']
+INFO  | 2026-03-29 16:20:25 | [main] common.keyword.WebUI (WebUI.java:click:237) - Clicking on element: //input[@name='btnLogin']
+INFO  | 2026-03-29 16:20:25 | [main] common.keyword.WebUI (WebUI.java:click:241) - Clicked on element: //input[@name='btnLogin']
+DEBUG | 2026-03-29 16:20:25 | [main] internal.path.CompiledPath (CompiledPath.java:evaluate:93) - Evaluating path: $['LNK_NEW_CUSTOMER']
+INFO  | 2026-03-29 16:20:28 | [main] common.keyword.WebUI (WebUI.java:click:237) - Clicking on element: //a[normalize-space()='New Customer']
+INFO  | 2026-03-29 16:20:28 | [main] common.keyword.WebUI (WebUI.java:click:241) - Clicked on element: //a[normalize-space()='New Customer']
+DEBUG | 2026-03-29 16:20:28 | [main] internal.path.CompiledPath (CompiledPath.java:evaluate:93) - Evaluating path: $['TXT_CUSTOMER_NAME']
+INFO  | 2026-03-29 16:20:28 | [main] common.keyword.WebUI (WebUI.java:type:225) - Sending keys to element: //input[@name='name']
+INFO  | 2026-03-29 16:20:28 | [main] common.keyword.WebUI (WebUI.java:type:228) - Sending keys to element: //input[@name='name']
+DEBUG | 2026-03-29 16:20:28 | [main] internal.path.CompiledPath (CompiledPath.java:evaluate:93) - Evaluating path: $['LBL_CUSTOMER_NAME_ERROR_MESSAGE']
+INFO  | 2026-03-29 16:20:28 | [main] common.keyword.WebUI (WebUI.java:findWebElement:172) - Finding web element: //label[@id='message']
+INFO  | 2026-03-29 16:20:28 | [main] common.keyword.WebUI (WebUI.java:findWebElement:180) - Found web element: //label[@id='message']
+INFO  | 2026-03-29 16:20:28 | [main] common.keyword.WebUI (WebUI.java:findWebElement:181) - Time taken to find web element: 0.0
+INFO  | 2026-03-29 16:20:28 | [main] common.keyword.WebUI (WebUI.java:verifyElementText:346) - Element text '//label[@id='message']' matches expected text 'Customer name must not be blank'
+INFO  | 2026-03-29 16:20:28 | [main] common.keyword.WebUI (WebUI.java:closeBrowser:73) - Closing browser
+INFO  | 2026-03-29 16:20:29 | [main] common.keyword.WebUI (WebUI.java:closeBrowser:75) - Closed browser
+INFO  | 2026-03-29 16:20:29 | [main] common.keyword.WebUI (WebUI.java:openBrowser:32) - Opening browser: CHROME
+DEBUG | 2026-03-29 16:20:29 | [main] bonigarcia.wdm.WebDriverManager (WebDriverManager.java:<init>:229) - Using WebDriverManager 6.1.0
+DEBUG | 2026-03-29 16:20:29 | [main] wdm.cache.ResolutionCache (ResolutionCache.java:checkKeyInResolutionCache:186) - Resolution chrome=146 in cache (valid until 16:51:57 29/03/2026 GMT+07:00)
+DEBUG | 2026-03-29 16:20:29 | [main] wdm.cache.ResolutionCache (ResolutionCache.java:checkKeyInResolutionCache:186) - Resolution chrome146=146.0.7680.165 in cache (valid until 15:51:57 30/03/2026 GMT+07:00)
+INFO  | 2026-03-29 16:20:29 | [main] bonigarcia.wdm.WebDriverManager (WebDriverManager.java:resolveDriverVersion:1246) - Using chromedriver 146.0.7680.165 (resolved driver for Chrome 146)
+DEBUG | 2026-03-29 16:20:29 | [main] bonigarcia.wdm.WebDriverManager (WebDriverManager.java:manage:1195) - Driver chromedriver 146.0.7680.165 found in cache
+INFO  | 2026-03-29 16:20:29 | [main] bonigarcia.wdm.WebDriverManager (WebDriverManager.java:exportDriver:1308) - Exporting webdriver.chrome.driver as C:\Users\NGHIA\.cache\selenium\chromedriver\win64\146.0.7680.165\chromedriver.exe
+INFO  | 2026-03-29 16:20:30 | [main] common.keyword.WebUI (WebUI.java:openBrowser:62) - Navigating to URL: https://demo.guru99.com/V4/
+INFO  | 2026-03-29 16:20:32 | [main] common.keyword.WebUI (WebUI.java:openBrowser:64) - Navigated to URL: https://demo.guru99.com/V4/
+DEBUG | 2026-03-29 16:20:32 | [main] internal.path.CompiledPath (CompiledPath.java:evaluate:93) - Evaluating path: $['TXT_USER_ID']
+INFO  | 2026-03-29 16:20:32 | [main] common.keyword.WebUI (WebUI.java:type:225) - Sending keys to element: //input[@name='uid']
+INFO  | 2026-03-29 16:20:32 | [main] common.keyword.WebUI (WebUI.java:type:228) - Sending keys to element: //input[@name='uid']
+DEBUG | 2026-03-29 16:20:32 | [main] internal.path.CompiledPath (CompiledPath.java:evaluate:93) - Evaluating path: $['TXT_USER_PASSWORD']
+INFO  | 2026-03-29 16:20:32 | [main] common.keyword.WebUI (WebUI.java:type:225) - Sending keys to element: //input[@name='password']
+INFO  | 2026-03-29 16:20:33 | [main] common.keyword.WebUI (WebUI.java:type:228) - Sending keys to element: //input[@name='password']
+DEBUG | 2026-03-29 16:20:33 | [main] internal.path.CompiledPath (CompiledPath.java:evaluate:93) - Evaluating path: $['BTN_LOGIN']
+INFO  | 2026-03-29 16:20:33 | [main] common.keyword.WebUI (WebUI.java:click:237) - Clicking on element: //input[@name='btnLogin']
+INFO  | 2026-03-29 16:20:33 | [main] common.keyword.WebUI (WebUI.java:click:241) - Clicked on element: //input[@name='btnLogin']
+DEBUG | 2026-03-29 16:20:33 | [main] internal.path.CompiledPath (CompiledPath.java:evaluate:93) - Evaluating path: $['LNK_NEW_CUSTOMER']
+INFO  | 2026-03-29 16:20:34 | [main] common.keyword.WebUI (WebUI.java:click:237) - Clicking on element: //a[normalize-space()='New Customer']
+INFO  | 2026-03-29 16:20:34 | [main] common.keyword.WebUI (WebUI.java:click:241) - Clicked on element: //a[normalize-space()='New Customer']
+DEBUG | 2026-03-29 16:20:34 | [main] internal.path.CompiledPath (CompiledPath.java:evaluate:93) - Evaluating path: $['TXT_CUSTOMER_NAME']
+INFO  | 2026-03-29 16:20:34 | [main] common.keyword.WebUI (WebUI.java:type:225) - Sending keys to element: //input[@name='name']
+INFO  | 2026-03-29 16:20:34 | [main] common.keyword.WebUI (WebUI.java:type:228) - Sending keys to element: //input[@name='name']
+DEBUG | 2026-03-29 16:20:34 | [main] internal.path.CompiledPath (CompiledPath.java:evaluate:93) - Evaluating path: $['LBL_CUSTOMER_NAME_ERROR_MESSAGE']
+INFO  | 2026-03-29 16:20:34 | [main] common.keyword.WebUI (WebUI.java:findWebElement:172) - Finding web element: //label[@id='message']
+INFO  | 2026-03-29 16:20:34 | [main] common.keyword.WebUI (WebUI.java:findWebElement:180) - Found web element: //label[@id='message']
+INFO  | 2026-03-29 16:20:34 | [main] common.keyword.WebUI (WebUI.java:findWebElement:181) - Time taken to find web element: 0.0
+INFO  | 2026-03-29 16:20:34 | [main] common.keyword.WebUI (WebUI.java:verifyElementText:346) - Element text '//label[@id='message']' matches expected text 'Numbers are not allowed'
+INFO  | 2026-03-29 16:20:34 | [main] common.keyword.WebUI (WebUI.java:closeBrowser:73) - Closing browser
+INFO  | 2026-03-29 16:20:35 | [main] common.keyword.WebUI (WebUI.java:closeBrowser:75) - Closed browser
+INFO  | 2026-03-29 16:20:35 | [main] common.keyword.WebUI (WebUI.java:openBrowser:32) - Opening browser: CHROME
+DEBUG | 2026-03-29 16:20:35 | [main] bonigarcia.wdm.WebDriverManager (WebDriverManager.java:<init>:229) - Using WebDriverManager 6.1.0
+DEBUG | 2026-03-29 16:20:35 | [main] wdm.cache.ResolutionCache (ResolutionCache.java:checkKeyInResolutionCache:186) - Resolution chrome=146 in cache (valid until 16:51:57 29/03/2026 GMT+07:00)
+DEBUG | 2026-03-29 16:20:35 | [main] wdm.cache.ResolutionCache (ResolutionCache.java:checkKeyInResolutionCache:186) - Resolution chrome146=146.0.7680.165 in cache (valid until 15:51:57 30/03/2026 GMT+07:00)
+INFO  | 2026-03-29 16:20:35 | [main] bonigarcia.wdm.WebDriverManager (WebDriverManager.java:resolveDriverVersion:1246) - Using chromedriver 146.0.7680.165 (resolved driver for Chrome 146)
+DEBUG | 2026-03-29 16:20:35 | [main] bonigarcia.wdm.WebDriverManager (WebDriverManager.java:manage:1195) - Driver chromedriver 146.0.7680.165 found in cache
+INFO  | 2026-03-29 16:20:35 | [main] bonigarcia.wdm.WebDriverManager (WebDriverManager.java:exportDriver:1308) - Exporting webdriver.chrome.driver as C:\Users\NGHIA\.cache\selenium\chromedriver\win64\146.0.7680.165\chromedriver.exe
+INFO  | 2026-03-29 16:20:36 | [main] common.keyword.WebUI (WebUI.java:openBrowser:62) - Navigating to URL: https://demo.guru99.com/V4/
+INFO  | 2026-03-29 16:20:39 | [main] common.keyword.WebUI (WebUI.java:openBrowser:64) - Navigated to URL: https://demo.guru99.com/V4/
+DEBUG | 2026-03-29 16:20:39 | [main] internal.path.CompiledPath (CompiledPath.java:evaluate:93) - Evaluating path: $['TXT_USER_ID']
+INFO  | 2026-03-29 16:20:39 | [main] common.keyword.WebUI (WebUI.java:type:225) - Sending keys to element: //input[@name='uid']
+INFO  | 2026-03-29 16:20:39 | [main] common.keyword.WebUI (WebUI.java:type:228) - Sending keys to element: //input[@name='uid']
+DEBUG | 2026-03-29 16:20:39 | [main] internal.path.CompiledPath (CompiledPath.java:evaluate:93) - Evaluating path: $['TXT_USER_PASSWORD']
+INFO  | 2026-03-29 16:20:39 | [main] common.keyword.WebUI (WebUI.java:type:225) - Sending keys to element: //input[@name='password']
+INFO  | 2026-03-29 16:20:39 | [main] common.keyword.WebUI (WebUI.java:type:228) - Sending keys to element: //input[@name='password']
+DEBUG | 2026-03-29 16:20:39 | [main] internal.path.CompiledPath (CompiledPath.java:evaluate:93) - Evaluating path: $['BTN_LOGIN']
+INFO  | 2026-03-29 16:20:39 | [main] common.keyword.WebUI (WebUI.java:click:237) - Clicking on element: //input[@name='btnLogin']
+INFO  | 2026-03-29 16:20:40 | [main] common.keyword.WebUI (WebUI.java:click:241) - Clicked on element: //input[@name='btnLogin']
+DEBUG | 2026-03-29 16:20:40 | [main] internal.path.CompiledPath (CompiledPath.java:evaluate:93) - Evaluating path: $['LNK_NEW_CUSTOMER']
+INFO  | 2026-03-29 16:20:41 | [main] common.keyword.WebUI (WebUI.java:click:237) - Clicking on element: //a[normalize-space()='New Customer']
+INFO  | 2026-03-29 16:20:43 | [main] common.keyword.WebUI (WebUI.java:click:241) - Clicked on element: //a[normalize-space()='New Customer']
+DEBUG | 2026-03-29 16:20:43 | [main] internal.path.CompiledPath (CompiledPath.java:evaluate:93) - Evaluating path: $['TXT_CUSTOMER_NAME']
+INFO  | 2026-03-29 16:20:43 | [main] common.keyword.WebUI (WebUI.java:type:225) - Sending keys to element: //input[@name='name']
+INFO  | 2026-03-29 16:20:43 | [main] common.keyword.WebUI (WebUI.java:type:228) - Sending keys to element: //input[@name='name']
+DEBUG | 2026-03-29 16:20:43 | [main] internal.path.CompiledPath (CompiledPath.java:evaluate:93) - Evaluating path: $['LBL_CUSTOMER_NAME_ERROR_MESSAGE']
+INFO  | 2026-03-29 16:20:43 | [main] common.keyword.WebUI (WebUI.java:findWebElement:172) - Finding web element: //label[@id='message']
+INFO  | 2026-03-29 16:20:43 | [main] common.keyword.WebUI (WebUI.java:findWebElement:180) - Found web element: //label[@id='message']
+INFO  | 2026-03-29 16:20:43 | [main] common.keyword.WebUI (WebUI.java:findWebElement:181) - Time taken to find web element: 0.0
+INFO  | 2026-03-29 16:20:43 | [main] common.keyword.WebUI (WebUI.java:verifyElementText:346) - Element text '//label[@id='message']' matches expected text 'Special characters are not allowed'
+INFO  | 2026-03-29 16:20:43 | [main] common.keyword.WebUI (WebUI.java:closeBrowser:73) - Closing browser
+INFO  | 2026-03-29 16:20:44 | [main] common.keyword.WebUI (WebUI.java:closeBrowser:75) - Closed browser
+INFO  | 2026-03-29 16:20:44 | [main] common.keyword.WebUI (WebUI.java:openBrowser:32) - Opening browser: CHROME
+DEBUG | 2026-03-29 16:20:44 | [main] bonigarcia.wdm.WebDriverManager (WebDriverManager.java:<init>:229) - Using WebDriverManager 6.1.0
+DEBUG | 2026-03-29 16:20:44 | [main] wdm.cache.ResolutionCache (ResolutionCache.java:checkKeyInResolutionCache:186) - Resolution chrome=146 in cache (valid until 16:51:57 29/03/2026 GMT+07:00)
+DEBUG | 2026-03-29 16:20:44 | [main] wdm.cache.ResolutionCache (ResolutionCache.java:checkKeyInResolutionCache:186) - Resolution chrome146=146.0.7680.165 in cache (valid until 15:51:57 30/03/2026 GMT+07:00)
+INFO  | 2026-03-29 16:20:44 | [main] bonigarcia.wdm.WebDriverManager (WebDriverManager.java:resolveDriverVersion:1246) - Using chromedriver 146.0.7680.165 (resolved driver for Chrome 146)
+DEBUG | 2026-03-29 16:20:44 | [main] bonigarcia.wdm.WebDriverManager (WebDriverManager.java:manage:1195) - Driver chromedriver 146.0.7680.165 found in cache
+INFO  | 2026-03-29 16:20:44 | [main] bonigarcia.wdm.WebDriverManager (WebDriverManager.java:exportDriver:1308) - Exporting webdriver.chrome.driver as C:\Users\NGHIA\.cache\selenium\chromedriver\win64\146.0.7680.165\chromedriver.exe
+INFO  | 2026-03-29 16:20:47 | [main] common.keyword.WebUI (WebUI.java:openBrowser:62) - Navigating to URL: https://demo.guru99.com/V4/
+INFO  | 2026-03-29 16:20:50 | [main] common.keyword.WebUI (WebUI.java:openBrowser:64) - Navigated to URL: https://demo.guru99.com/V4/
+DEBUG | 2026-03-29 16:20:50 | [main] internal.path.CompiledPath (CompiledPath.java:evaluate:93) - Evaluating path: $['TXT_USER_ID']
+INFO  | 2026-03-29 16:20:50 | [main] common.keyword.WebUI (WebUI.java:type:225) - Sending keys to element: //input[@name='uid']
+INFO  | 2026-03-29 16:20:50 | [main] common.keyword.WebUI (WebUI.java:type:228) - Sending keys to element: //input[@name='uid']
+DEBUG | 2026-03-29 16:20:50 | [main] internal.path.CompiledPath (CompiledPath.java:evaluate:93) - Evaluating path: $['TXT_USER_PASSWORD']
+INFO  | 2026-03-29 16:20:51 | [main] common.keyword.WebUI (WebUI.java:type:225) - Sending keys to element: //input[@name='password']
+INFO  | 2026-03-29 16:20:51 | [main] common.keyword.WebUI (WebUI.java:type:228) - Sending keys to element: //input[@name='password']
+DEBUG | 2026-03-29 16:20:51 | [main] internal.path.CompiledPath (CompiledPath.java:evaluate:93) - Evaluating path: $['BTN_LOGIN']
+INFO  | 2026-03-29 16:20:51 | [main] common.keyword.WebUI (WebUI.java:click:237) - Clicking on element: //input[@name='btnLogin']
+INFO  | 2026-03-29 16:20:51 | [main] common.keyword.WebUI (WebUI.java:click:241) - Clicked on element: //input[@name='btnLogin']
+DEBUG | 2026-03-29 16:20:51 | [main] internal.path.CompiledPath (CompiledPath.java:evaluate:93) - Evaluating path: $['LNK_NEW_CUSTOMER']
+INFO  | 2026-03-29 16:20:52 | [main] common.keyword.WebUI (WebUI.java:click:237) - Clicking on element: //a[normalize-space()='New Customer']
+INFO  | 2026-03-29 16:20:53 | [main] common.keyword.WebUI (WebUI.java:click:241) - Clicked on element: //a[normalize-space()='New Customer']
+DEBUG | 2026-03-29 16:20:53 | [main] internal.path.CompiledPath (CompiledPath.java:evaluate:93) - Evaluating path: $['TXT_CUSTOMER_NAME']
+INFO  | 2026-03-29 16:20:53 | [main] common.keyword.WebUI (WebUI.java:type:225) - Sending keys to element: //input[@name='name']
+INFO  | 2026-03-29 16:20:53 | [main] common.keyword.WebUI (WebUI.java:type:228) - Sending keys to element: //input[@name='name']
+DEBUG | 2026-03-29 16:20:53 | [main] internal.path.CompiledPath (CompiledPath.java:evaluate:93) - Evaluating path: $['LBL_CUSTOMER_NAME_ERROR_MESSAGE']
+INFO  | 2026-03-29 16:20:53 | [main] common.keyword.WebUI (WebUI.java:findWebElement:172) - Finding web element: //label[@id='message']
+INFO  | 2026-03-29 16:20:53 | [main] common.keyword.WebUI (WebUI.java:findWebElement:180) - Found web element: //label[@id='message']
+INFO  | 2026-03-29 16:20:53 | [main] common.keyword.WebUI (WebUI.java:findWebElement:181) - Time taken to find web element: 0.0
+INFO  | 2026-03-29 16:20:53 | [main] common.keyword.WebUI (WebUI.java:verifyElementText:346) - Element text '//label[@id='message']' matches expected text 'First character can not have space'
+INFO  | 2026-03-29 16:20:53 | [main] common.keyword.WebUI (WebUI.java:closeBrowser:73) - Closing browser
+INFO  | 2026-03-29 16:20:53 | [main] common.keyword.WebUI (WebUI.java:closeBrowser:75) - Closed browser
+INFO  | 2026-03-29 16:20:53 | [main] common.keyword.WebUI (WebUI.java:openBrowser:32) - Opening browser: CHROME
+DEBUG | 2026-03-29 16:20:53 | [main] bonigarcia.wdm.WebDriverManager (WebDriverManager.java:<init>:229) - Using WebDriverManager 6.1.0
+DEBUG | 2026-03-29 16:20:53 | [main] wdm.cache.ResolutionCache (ResolutionCache.java:checkKeyInResolutionCache:186) - Resolution chrome=146 in cache (valid until 16:51:57 29/03/2026 GMT+07:00)
+DEBUG | 2026-03-29 16:20:53 | [main] wdm.cache.ResolutionCache (ResolutionCache.java:checkKeyInResolutionCache:186) - Resolution chrome146=146.0.7680.165 in cache (valid until 15:51:57 30/03/2026 GMT+07:00)
+INFO  | 2026-03-29 16:20:53 | [main] bonigarcia.wdm.WebDriverManager (WebDriverManager.java:resolveDriverVersion:1246) - Using chromedriver 146.0.7680.165 (resolved driver for Chrome 146)
+DEBUG | 2026-03-29 16:20:53 | [main] bonigarcia.wdm.WebDriverManager (WebDriverManager.java:manage:1195) - Driver chromedriver 146.0.7680.165 found in cache
+INFO  | 2026-03-29 16:20:53 | [main] bonigarcia.wdm.WebDriverManager (WebDriverManager.java:exportDriver:1308) - Exporting webdriver.chrome.driver as C:\Users\NGHIA\.cache\selenium\chromedriver\win64\146.0.7680.165\chromedriver.exe
+INFO  | 2026-03-29 16:20:54 | [main] common.keyword.WebUI (WebUI.java:openBrowser:62) - Navigating to URL: https://demo.guru99.com/V4/
+INFO  | 2026-03-29 16:21:05 | [main] common.keyword.WebUI (WebUI.java:openBrowser:64) - Navigated to URL: https://demo.guru99.com/V4/
+DEBUG | 2026-03-29 16:21:05 | [main] internal.path.CompiledPath (CompiledPath.java:evaluate:93) - Evaluating path: $['TXT_USER_ID']
+INFO  | 2026-03-29 16:21:05 | [main] common.keyword.WebUI (WebUI.java:type:225) - Sending keys to element: //input[@name='uid']
+INFO  | 2026-03-29 16:21:06 | [main] common.keyword.WebUI (WebUI.java:type:228) - Sending keys to element: //input[@name='uid']
+DEBUG | 2026-03-29 16:21:06 | [main] internal.path.CompiledPath (CompiledPath.java:evaluate:93) - Evaluating path: $['TXT_USER_PASSWORD']
+INFO  | 2026-03-29 16:21:06 | [main] common.keyword.WebUI (WebUI.java:type:225) - Sending keys to element: //input[@name='password']
+INFO  | 2026-03-29 16:21:06 | [main] common.keyword.WebUI (WebUI.java:type:228) - Sending keys to element: //input[@name='password']
+DEBUG | 2026-03-29 16:21:06 | [main] internal.path.CompiledPath (CompiledPath.java:evaluate:93) - Evaluating path: $['BTN_LOGIN']
+INFO  | 2026-03-29 16:21:06 | [main] common.keyword.WebUI (WebUI.java:click:237) - Clicking on element: //input[@name='btnLogin']
+INFO  | 2026-03-29 16:21:09 | [main] common.keyword.WebUI (WebUI.java:click:241) - Clicked on element: //input[@name='btnLogin']
+DEBUG | 2026-03-29 16:21:09 | [main] internal.path.CompiledPath (CompiledPath.java:evaluate:93) - Evaluating path: $['LNK_NEW_CUSTOMER']
+INFO  | 2026-03-29 16:21:09 | [main] common.keyword.WebUI (WebUI.java:click:237) - Clicking on element: //a[normalize-space()='New Customer']
+INFO  | 2026-03-29 16:21:09 | [main] common.keyword.WebUI (WebUI.java:click:241) - Clicked on element: //a[normalize-space()='New Customer']
+DEBUG | 2026-03-29 16:21:09 | [main] internal.path.CompiledPath (CompiledPath.java:evaluate:93) - Evaluating path: $['TXT_CUSTOMER_NAME']
+INFO  | 2026-03-29 16:21:09 | [main] common.keyword.WebUI (WebUI.java:type:225) - Sending keys to element: //input[@name='name']
+INFO  | 2026-03-29 16:21:10 | [main] common.keyword.WebUI (WebUI.java:type:228) - Sending keys to element: //input[@name='name']
+DEBUG | 2026-03-29 16:21:10 | [main] internal.path.CompiledPath (CompiledPath.java:evaluate:93) - Evaluating path: $['LBL_CUSTOMER_NAME_ERROR_MESSAGE']
+INFO  | 2026-03-29 16:21:10 | [main] common.keyword.WebUI (WebUI.java:findWebElement:172) - Finding web element: //label[@id='message']
+INFO  | 2026-03-29 16:21:10 | [main] common.keyword.WebUI (WebUI.java:findWebElement:180) - Found web element: //label[@id='message']
+INFO  | 2026-03-29 16:21:10 | [main] common.keyword.WebUI (WebUI.java:findWebElement:181) - Time taken to find web element: 0.0
+INFO  | 2026-03-29 16:21:10 | [main] common.keyword.WebUI (WebUI.java:verifyElementText:346) - Element text '//label[@id='message']' matches expected text 'Customer name must not be blank'
+INFO  | 2026-03-29 16:21:10 | [main] common.keyword.WebUI (WebUI.java:closeBrowser:73) - Closing browser
+INFO  | 2026-03-29 16:21:13 | [main] common.keyword.WebUI (WebUI.java:closeBrowser:75) - Closed browser
+INFO  | 2026-03-29 16:21:14 | [main] common.keyword.WebUI (WebUI.java:openBrowser:32) - Opening browser: CHROME
+DEBUG | 2026-03-29 16:21:14 | [main] bonigarcia.wdm.WebDriverManager (WebDriverManager.java:<init>:229) - Using WebDriverManager 6.1.0
+DEBUG | 2026-03-29 16:21:14 | [main] wdm.cache.ResolutionCache (ResolutionCache.java:checkKeyInResolutionCache:186) - Resolution chrome=146 in cache (valid until 16:51:57 29/03/2026 GMT+07:00)
+DEBUG | 2026-03-29 16:21:14 | [main] wdm.cache.ResolutionCache (ResolutionCache.java:checkKeyInResolutionCache:186) - Resolution chrome146=146.0.7680.165 in cache (valid until 15:51:57 30/03/2026 GMT+07:00)
+INFO  | 2026-03-29 16:21:14 | [main] bonigarcia.wdm.WebDriverManager (WebDriverManager.java:resolveDriverVersion:1246) - Using chromedriver 146.0.7680.165 (resolved driver for Chrome 146)
+DEBUG | 2026-03-29 16:21:14 | [main] bonigarcia.wdm.WebDriverManager (WebDriverManager.java:manage:1195) - Driver chromedriver 146.0.7680.165 found in cache
+INFO  | 2026-03-29 16:21:14 | [main] bonigarcia.wdm.WebDriverManager (WebDriverManager.java:exportDriver:1308) - Exporting webdriver.chrome.driver as C:\Users\NGHIA\.cache\selenium\chromedriver\win64\146.0.7680.165\chromedriver.exe
+INFO  | 2026-03-29 16:21:17 | [main] common.keyword.WebUI (WebUI.java:openBrowser:62) - Navigating to URL: https://demo.guru99.com/V4/
+INFO  | 2026-03-29 16:22:20 | [main] common.keyword.WebUI (WebUI.java:openBrowser:64) - Navigated to URL: https://demo.guru99.com/V4/
+DEBUG | 2026-03-29 16:22:22 | [main] internal.path.CompiledPath (CompiledPath.java:evaluate:93) - Evaluating path: $['TXT_USER_ID']
+INFO  | 2026-03-29 16:22:24 | [main] common.keyword.WebUI (WebUI.java:type:225) - Sending keys to element: //input[@name='uid']
+INFO  | 2026-03-29 16:22:24 | [main] common.keyword.WebUI (WebUI.java:type:228) - Sending keys to element: //input[@name='uid']
+DEBUG | 2026-03-29 16:22:25 | [main] internal.path.CompiledPath (CompiledPath.java:evaluate:93) - Evaluating path: $['TXT_USER_PASSWORD']
+INFO  | 2026-03-29 16:22:27 | [main] common.keyword.WebUI (WebUI.java:type:225) - Sending keys to element: //input[@name='password']
+INFO  | 2026-03-29 16:22:27 | [main] common.keyword.WebUI (WebUI.java:type:228) - Sending keys to element: //input[@name='password']
+DEBUG | 2026-03-29 16:22:27 | [main] internal.path.CompiledPath (CompiledPath.java:evaluate:93) - Evaluating path: $['BTN_LOGIN']
+INFO  | 2026-03-29 16:22:27 | [main] common.keyword.WebUI (WebUI.java:click:237) - Clicking on element: //input[@name='btnLogin']
+INFO  | 2026-03-29 16:22:27 | [main] common.keyword.WebUI (WebUI.java:click:241) - Clicked on element: //input[@name='btnLogin']
+DEBUG | 2026-03-29 16:22:27 | [main] internal.path.CompiledPath (CompiledPath.java:evaluate:93) - Evaluating path: $['LNK_NEW_CUSTOMER']
+INFO  | 2026-03-29 16:22:27 | [main] common.keyword.WebUI (WebUI.java:closeBrowser:73) - Closing browser
+INFO  | 2026-03-29 16:22:28 | [main] common.keyword.WebUI (WebUI.java:closeBrowser:75) - Closed browser
+INFO  | 2026-03-29 16:22:28 | [main] common.keyword.WebUI (WebUI.java:openBrowser:32) - Opening browser: CHROME
+DEBUG | 2026-03-29 16:22:28 | [main] bonigarcia.wdm.WebDriverManager (WebDriverManager.java:<init>:229) - Using WebDriverManager 6.1.0
+DEBUG | 2026-03-29 16:22:28 | [main] wdm.cache.ResolutionCache (ResolutionCache.java:checkKeyInResolutionCache:186) - Resolution chrome=146 in cache (valid until 16:51:57 29/03/2026 GMT+07:00)
+DEBUG | 2026-03-29 16:22:28 | [main] wdm.cache.ResolutionCache (ResolutionCache.java:checkKeyInResolutionCache:186) - Resolution chrome146=146.0.7680.165 in cache (valid until 15:51:57 30/03/2026 GMT+07:00)
+INFO  | 2026-03-29 16:22:28 | [main] bonigarcia.wdm.WebDriverManager (WebDriverManager.java:resolveDriverVersion:1246) - Using chromedriver 146.0.7680.165 (resolved driver for Chrome 146)
+DEBUG | 2026-03-29 16:22:28 | [main] bonigarcia.wdm.WebDriverManager (WebDriverManager.java:manage:1195) - Driver chromedriver 146.0.7680.165 found in cache
+INFO  | 2026-03-29 16:22:28 | [main] bonigarcia.wdm.WebDriverManager (WebDriverManager.java:exportDriver:1308) - Exporting webdriver.chrome.driver as C:\Users\NGHIA\.cache\selenium\chromedriver\win64\146.0.7680.165\chromedriver.exe
+INFO  | 2026-03-29 16:22:29 | [main] common.keyword.WebUI (WebUI.java:openBrowser:62) - Navigating to URL: https://demo.guru99.com/V4/
+INFO  | 2026-03-29 16:23:02 | [main] common.keyword.WebUI (WebUI.java:openBrowser:64) - Navigated to URL: https://demo.guru99.com/V4/
+DEBUG | 2026-03-29 16:23:02 | [main] internal.path.CompiledPath (CompiledPath.java:evaluate:93) - Evaluating path: $['TXT_USER_ID']
+INFO  | 2026-03-29 16:23:02 | [main] common.keyword.WebUI (WebUI.java:type:225) - Sending keys to element: //input[@name='uid']
+INFO  | 2026-03-29 16:23:02 | [main] common.keyword.WebUI (WebUI.java:type:228) - Sending keys to element: //input[@name='uid']
+DEBUG | 2026-03-29 16:23:02 | [main] internal.path.CompiledPath (CompiledPath.java:evaluate:93) - Evaluating path: $['TXT_USER_PASSWORD']
+INFO  | 2026-03-29 16:23:02 | [main] common.keyword.WebUI (WebUI.java:type:225) - Sending keys to element: //input[@name='password']
+INFO  | 2026-03-29 16:23:02 | [main] common.keyword.WebUI (WebUI.java:type:228) - Sending keys to element: //input[@name='password']
+DEBUG | 2026-03-29 16:23:02 | [main] internal.path.CompiledPath (CompiledPath.java:evaluate:93) - Evaluating path: $['BTN_LOGIN']
+INFO  | 2026-03-29 16:23:02 | [main] common.keyword.WebUI (WebUI.java:click:237) - Clicking on element: //input[@name='btnLogin']
+INFO  | 2026-03-29 16:23:03 | [main] common.keyword.WebUI (WebUI.java:click:241) - Clicked on element: //input[@name='btnLogin']
+DEBUG | 2026-03-29 16:23:03 | [main] internal.path.CompiledPath (CompiledPath.java:evaluate:93) - Evaluating path: $['LNK_NEW_CUSTOMER']
+INFO  | 2026-03-29 16:23:04 | [main] common.keyword.WebUI (WebUI.java:click:237) - Clicking on element: //a[normalize-space()='New Customer']
+INFO  | 2026-03-29 16:23:04 | [main] common.keyword.WebUI (WebUI.java:click:241) - Clicked on element: //a[normalize-space()='New Customer']
+DEBUG | 2026-03-29 16:23:04 | [main] internal.path.CompiledPath (CompiledPath.java:evaluate:93) - Evaluating path: $['TXT_CUSTOMER_NAME']
+INFO  | 2026-03-29 16:23:04 | [main] common.keyword.WebUI (WebUI.java:type:225) - Sending keys to element: //input[@name='name']
+INFO  | 2026-03-29 16:23:04 | [main] common.keyword.WebUI (WebUI.java:type:228) - Sending keys to element: //input[@name='name']
+DEBUG | 2026-03-29 16:23:04 | [main] internal.path.CompiledPath (CompiledPath.java:evaluate:93) - Evaluating path: $['LBL_CUSTOMER_NAME_ERROR_MESSAGE']
+INFO  | 2026-03-29 16:23:04 | [main] common.keyword.WebUI (WebUI.java:findWebElement:172) - Finding web element: //label[@id='message']
+INFO  | 2026-03-29 16:23:04 | [main] common.keyword.WebUI (WebUI.java:findWebElement:180) - Found web element: //label[@id='message']
+INFO  | 2026-03-29 16:23:04 | [main] common.keyword.WebUI (WebUI.java:findWebElement:181) - Time taken to find web element: 0.0
+INFO  | 2026-03-29 16:23:04 | [main] common.keyword.WebUI (WebUI.java:verifyElementText:346) - Element text '//label[@id='message']' matches expected text 'Special characters are not allowed'
+INFO  | 2026-03-29 16:23:04 | [main] common.keyword.WebUI (WebUI.java:closeBrowser:73) - Closing browser
+INFO  | 2026-03-29 16:23:05 | [main] common.keyword.WebUI (WebUI.java:closeBrowser:75) - Closed browser
+INFO  | 2026-03-29 16:23:05 | [main] common.keyword.WebUI (WebUI.java:openBrowser:32) - Opening browser: CHROME
+DEBUG | 2026-03-29 16:23:05 | [main] bonigarcia.wdm.WebDriverManager (WebDriverManager.java:<init>:229) - Using WebDriverManager 6.1.0
+DEBUG | 2026-03-29 16:23:05 | [main] wdm.cache.ResolutionCache (ResolutionCache.java:checkKeyInResolutionCache:186) - Resolution chrome=146 in cache (valid until 16:51:57 29/03/2026 GMT+07:00)
+DEBUG | 2026-03-29 16:23:05 | [main] wdm.cache.ResolutionCache (ResolutionCache.java:checkKeyInResolutionCache:186) - Resolution chrome146=146.0.7680.165 in cache (valid until 15:51:57 30/03/2026 GMT+07:00)
+INFO  | 2026-03-29 16:23:05 | [main] bonigarcia.wdm.WebDriverManager (WebDriverManager.java:resolveDriverVersion:1246) - Using chromedriver 146.0.7680.165 (resolved driver for Chrome 146)
+DEBUG | 2026-03-29 16:23:05 | [main] bonigarcia.wdm.WebDriverManager (WebDriverManager.java:manage:1195) - Driver chromedriver 146.0.7680.165 found in cache
+INFO  | 2026-03-29 16:23:05 | [main] bonigarcia.wdm.WebDriverManager (WebDriverManager.java:exportDriver:1308) - Exporting webdriver.chrome.driver as C:\Users\NGHIA\.cache\selenium\chromedriver\win64\146.0.7680.165\chromedriver.exe
+INFO  | 2026-03-29 16:23:05 | [main] common.keyword.WebUI (WebUI.java:openBrowser:62) - Navigating to URL: https://demo.guru99.com/V4/
+INFO  | 2026-03-29 16:23:12 | [main] common.keyword.WebUI (WebUI.java:openBrowser:64) - Navigated to URL: https://demo.guru99.com/V4/
+DEBUG | 2026-03-29 16:23:12 | [main] internal.path.CompiledPath (CompiledPath.java:evaluate:93) - Evaluating path: $['TXT_USER_ID']
+INFO  | 2026-03-29 16:23:12 | [main] common.keyword.WebUI (WebUI.java:type:225) - Sending keys to element: //input[@name='uid']
+INFO  | 2026-03-29 16:23:12 | [main] common.keyword.WebUI (WebUI.java:type:228) - Sending keys to element: //input[@name='uid']
+DEBUG | 2026-03-29 16:23:12 | [main] internal.path.CompiledPath (CompiledPath.java:evaluate:93) - Evaluating path: $['TXT_USER_PASSWORD']
+INFO  | 2026-03-29 16:23:12 | [main] common.keyword.WebUI (WebUI.java:type:225) - Sending keys to element: //input[@name='password']
+INFO  | 2026-03-29 16:23:12 | [main] common.keyword.WebUI (WebUI.java:type:228) - Sending keys to element: //input[@name='password']
+DEBUG | 2026-03-29 16:23:12 | [main] internal.path.CompiledPath (CompiledPath.java:evaluate:93) - Evaluating path: $['BTN_LOGIN']
+INFO  | 2026-03-29 16:23:12 | [main] common.keyword.WebUI (WebUI.java:click:237) - Clicking on element: //input[@name='btnLogin']
+INFO  | 2026-03-29 16:23:14 | [main] common.keyword.WebUI (WebUI.java:click:241) - Clicked on element: //input[@name='btnLogin']
+DEBUG | 2026-03-29 16:23:14 | [main] internal.path.CompiledPath (CompiledPath.java:evaluate:93) - Evaluating path: $['LNK_NEW_CUSTOMER']
+INFO  | 2026-03-29 16:23:14 | [main] common.keyword.WebUI (WebUI.java:click:237) - Clicking on element: //a[normalize-space()='New Customer']
+INFO  | 2026-03-29 16:23:14 | [main] common.keyword.WebUI (WebUI.java:click:241) - Clicked on element: //a[normalize-space()='New Customer']
+DEBUG | 2026-03-29 16:23:14 | [main] internal.path.CompiledPath (CompiledPath.java:evaluate:93) - Evaluating path: $['TXT_CUSTOMER_NAME']
+INFO  | 2026-03-29 16:23:14 | [main] common.keyword.WebUI (WebUI.java:type:225) - Sending keys to element: //input[@name='name']
+INFO  | 2026-03-29 16:23:14 | [main] common.keyword.WebUI (WebUI.java:type:228) - Sending keys to element: //input[@name='name']
+DEBUG | 2026-03-29 16:23:14 | [main] internal.path.CompiledPath (CompiledPath.java:evaluate:93) - Evaluating path: $['LBL_CUSTOMER_NAME_ERROR_MESSAGE']
+INFO  | 2026-03-29 16:23:14 | [main] common.keyword.WebUI (WebUI.java:findWebElement:172) - Finding web element: //label[@id='message']
+INFO  | 2026-03-29 16:23:14 | [main] common.keyword.WebUI (WebUI.java:findWebElement:180) - Found web element: //label[@id='message']
+INFO  | 2026-03-29 16:23:14 | [main] common.keyword.WebUI (WebUI.java:findWebElement:181) - Time taken to find web element: 0.0
+INFO  | 2026-03-29 16:23:14 | [main] common.keyword.WebUI (WebUI.java:verifyElementText:346) - Element text '//label[@id='message']' matches expected text 'First character can not have space'
+INFO  | 2026-03-29 16:23:14 | [main] common.keyword.WebUI (WebUI.java:closeBrowser:73) - Closing browser
+INFO  | 2026-03-29 16:23:15 | [main] common.keyword.WebUI (WebUI.java:closeBrowser:75) - Closed browser

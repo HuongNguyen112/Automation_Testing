@@ -2,6 +2,6 @@ name: Guru99 Bank Test Suite
 threadCount: 2
 tests:
   - name: New Customer Test - Chrome
-    parameters: { browser: Chrome, url: https://demo.guru99.com/V4}
+    parameters: { browser: Chrome_headless, url: https://demo.guru99.com/V4}
     classes:
       - name: com.automation.exercise.tests.NewCustomerTest
