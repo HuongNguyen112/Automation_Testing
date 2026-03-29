@@ -1,7 +1,13 @@
 name: User Test Suite
+parallel: tests
 threadCount: 2
 tests:
-  - name: Users Test
-    parameters: { browser: Chrome, url: https://demoqa.com/webtables}
+  - name: Chrome remote Test
+    parameters: { browser: Chrome_remote, url: https://demoqa.com/webtables }
     classes:
       - name: com.automation.exercise.tests.POM_UserTest
+
+  - name: Firefox remote Test
+    parameters: { browser: firefox_remote, url: https://demoqa.com/webtables }
+    classes:
+         - name: com.automation.exercise.tests.POM_UserTest

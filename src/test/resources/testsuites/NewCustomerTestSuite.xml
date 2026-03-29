@@ -1,0 +1,10 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Guru99 Bank Test Suite" thread-count="2">
+
+    <test name="New Customer Test - Chrome">
+        <classes>
+            <class name="com.automation.exercise.runner.TestRunner"/>
+        </classes>
+    </test>
+
+</suite>

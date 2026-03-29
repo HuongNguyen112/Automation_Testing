@@ -168,7 +168,7 @@
                         -Dcucumber.options="--plugin io.qameta.allure.cucumber7jvm.AllureCucumber7Jvm"
                     </argLine>
                     <suiteXmlFiles>
-                        <suiteXmlFile>${project.basedir}/src/test/resources/testsuites/${testsuite}</suiteXmlFile>
+                        <suiteXmlFile>${project.basedir}/src/test/resources/testsuites/${testsuite}.xml</suiteXmlFile>
                     </suiteXmlFiles>
                 </configuration>
                 <dependencies>

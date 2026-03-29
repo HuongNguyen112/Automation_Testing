@@ -1,5 +1,7 @@
+@new_customer_feature
 Feature: New Customer feature
 
+  @nc001
   Scenario: NC001 -  Name can not be empty
     #Given I open "chrome" browser and move to the Login page
     When Lily login to the application with user id "mngr656769" and password "EgUqEmY"

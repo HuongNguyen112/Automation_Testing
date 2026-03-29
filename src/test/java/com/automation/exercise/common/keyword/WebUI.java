@@ -10,6 +10,7 @@ import org.openqa.selenium.edge.EdgeDriver;
 import org.openqa.selenium.firefox.FirefoxDriver;
 import org.openqa.selenium.firefox.FirefoxOptions;
 import org.openqa.selenium.interactions.Actions;
+import org.openqa.selenium.remote.RemoteWebDriver;
 import org.openqa.selenium.support.ui.ExpectedConditions;
 import org.openqa.selenium.support.ui.Select;
 import org.openqa.selenium.support.ui.Wait;
@@ -17,6 +18,7 @@ import org.openqa.selenium.support.ui.WebDriverWait;
 import org.slf4j.LoggerFactory;
 import org.slf4j.Logger;
 
+import java.net.URL;
 import java.time.Duration;
 import java.util.Iterator;
 import java.util.List;
@@ -26,6 +28,7 @@ public class WebUI {
     private static final Logger LOGGER = LoggerFactory.getLogger(WebUI.class);
     private WebDriver driver;
     private final int DEFAULT_TIMEOUT = 30;
+    private static String REMOTE_URL = "http://localhost:4444";
 
     public void openBrowser(String browser, String... url) {
         try {
@@ -48,9 +51,19 @@ public class WebUI {
                     FirefoxOptions options2 = new FirefoxOptions();
                     options2.addArguments("--headless");
                     driver = new FirefoxDriver(options2);
+                    break;
                 case "EDGE":
                     WebDriverManager.edgedriver().setup();
                     driver = new EdgeDriver();
+                    break;
+                case "CHROME_REMOTE":
+                    ChromeOptions remoteOptions = new ChromeOptions();
+                    remoteOptions.addArguments("--remote-allow-origins=*");
+                    driver = new RemoteWebDriver(new URL(REMOTE_URL), remoteOptions);
+                    break;
+                case "FIREFOX_REMOTE":
+                    FirefoxOptions firefoxOptions = new FirefoxOptions();
+                    driver = new RemoteWebDriver(new URL(REMOTE_URL), firefoxOptions);
                     break;
             }
         } catch (Exception e) {
