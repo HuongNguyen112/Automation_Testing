@@ -28,12 +28,12 @@ public class WebUI {
     private static final Logger LOGGER = LoggerFactory.getLogger(WebUI.class);
     private WebDriver driver;
     private final int DEFAULT_TIMEOUT = 30;
-    private static String REMOTE_URL = "http://localhost:4444";
+    private static String REMOTE_URL =   "http://localhost:4444";            //"http://192.168.2.6:4444/wd/hub"
 
     public void openBrowser(String browser, String... url) {
         try {
             LOGGER.info("Opening browser: {}", browser.toUpperCase());
-            switch (browser.toUpperCase()) {
+            switch (browser.trim().toUpperCase()) {
                 case "CHROME":
                     WebDriverManager.chromedriver().setup();
                     driver = new ChromeDriver();
@@ -59,10 +59,16 @@ public class WebUI {
                 case "CHROME_REMOTE":
                     ChromeOptions remoteOptions = new ChromeOptions();
                     remoteOptions.addArguments("--remote-allow-origins=*");
+                    remoteOptions.setCapability("browserName", "chrome");
+                    remoteOptions.addArguments("--headless=new");
+                    remoteOptions.addArguments("--window-size=1920,1080");
                     driver = new RemoteWebDriver(new URL(REMOTE_URL), remoteOptions);
                     break;
                 case "FIREFOX_REMOTE":
                     FirefoxOptions firefoxOptions = new FirefoxOptions();
+                    firefoxOptions.setCapability("browserName", "firefox");
+                    firefoxOptions.addArguments("--headless");
+                    firefoxOptions.addArguments("--window-size=1920,1080");
                     driver = new RemoteWebDriver(new URL(REMOTE_URL), firefoxOptions);
                     break;
             }
@@ -75,6 +81,7 @@ public class WebUI {
                 LOGGER.info("Navigating to URL: {}", url);
                 driver.get(rawUrl);
                 LOGGER.info("Navigated to URL: {}", url);
+                LOGGER.info("Browser param raw = [{}]", browser);
             } catch (Exception e) {
                 LOGGER.error("Failed to navigate to URL: {}", url, e.getMessage());
             }

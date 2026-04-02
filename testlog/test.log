@@ -1,837 +1,116 @@
-DEBUG | 2026-03-29 17:58:58 | [main] testng.log4testng.Logger (Logger.java:debug:82) - suiteXmlPath: "C:\Users\NGHIA\OneDrive\Documents\AutoRelearn\Automation_Testing\src\test\resources\testsuites\UsersTestSuites.yaml"
-INFO  | 2026-03-29 17:59:00 | [main] testng.log4testng.Logger (Logger.java:info:112) - [TestNG] Running:
-  C:\Users\NGHIA\OneDrive\Documents\AutoRelearn\Automation_Testing\src\test\resources\testsuites\UsersTestSuites.yaml
+DEBUG | 2026-03-31 22:04:13 | [main] testng.log4testng.Logger (Logger.java:debug:82) - suiteXmlPath: "C:\Users\NGHIA\OneDrive\Documents\AutoRelearn\Automation_Testing\src\test\resources\testsuites\NewCustomerTestSuite.xml"
+INFO  | 2026-03-31 22:04:15 | [main] testng.log4testng.Logger (Logger.java:info:112) - [TestNG] Running:
+  C:\Users\NGHIA\OneDrive\Documents\AutoRelearn\Automation_Testing\src\test\resources\testsuites\NewCustomerTestSuite.xml
 
-INFO  | 2026-03-29 17:59:00 | [main] testng.log4testng.Logger (Logger.java:info:112) - ============================Starting test suite=========================
-INFO  | 2026-03-29 17:59:00 | [main] common.helper.FileHelper (FileHelper.java:deleteFolder:21) - Deleting folder: C:\Users\NGHIA\OneDrive\Documents\AutoRelearn\Automation_Testing\target\allure-results
-INFO  | 2026-03-29 17:59:00 | [main] common.helper.FileHelper (FileHelper.java:deleteFolder:21) - Deleting folder: C:\Users\NGHIA\OneDrive\Documents\AutoRelearn\Automation_Testing\target\allure-results\0da0021f-4c46-44a5-8985-83813133c3be-attachment
-INFO  | 2026-03-29 17:59:00 | [main] common.helper.FileHelper (FileHelper.java:deleteFolder:36) - Deleted folder: C:\Users\NGHIA\OneDrive\Documents\AutoRelearn\Automation_Testing\target\allure-results\0da0021f-4c46-44a5-8985-83813133c3be-attachment
-INFO  | 2026-03-29 17:59:00 | [main] common.helper.FileHelper (FileHelper.java:deleteFolder:21) - Deleting folder: C:\Users\NGHIA\OneDrive\Documents\AutoRelearn\Automation_Testing\target\allure-results\20d9c236-abc0-45d7-933a-36aa280cb14a-container.json
-INFO  | 2026-03-29 17:59:00 | [main] common.helper.FileHelper (FileHelper.java:deleteFolder:36) - Deleted folder: C:\Users\NGHIA\OneDrive\Documents\AutoRelearn\Automation_Testing\target\allure-results\20d9c236-abc0-45d7-933a-36aa280cb14a-container.json
-INFO  | 2026-03-29 17:59:00 | [main] common.helper.FileHelper (FileHelper.java:deleteFolder:21) - Deleting folder: C:\Users\NGHIA\OneDrive\Documents\AutoRelearn\Automation_Testing\target\allure-results\228c63db-9a17-4612-a122-3d017a1a8b87-result.json
-INFO  | 2026-03-29 17:59:00 | [main] common.helper.FileHelper (FileHelper.java:deleteFolder:36) - Deleted folder: C:\Users\NGHIA\OneDrive\Documents\AutoRelearn\Automation_Testing\target\allure-results\228c63db-9a17-4612-a122-3d017a1a8b87-result.json
-INFO  | 2026-03-29 17:59:00 | [main] common.helper.FileHelper (FileHelper.java:deleteFolder:21) - Deleting folder: C:\Users\NGHIA\OneDrive\Documents\AutoRelearn\Automation_Testing\target\allure-results\2312099e-9cbb-452a-a173-496bae6df1a7-result.json
-INFO  | 2026-03-29 17:59:00 | [main] common.helper.FileHelper (FileHelper.java:deleteFolder:36) - Deleted folder: C:\Users\NGHIA\OneDrive\Documents\AutoRelearn\Automation_Testing\target\allure-results\2312099e-9cbb-452a-a173-496bae6df1a7-result.json
-INFO  | 2026-03-29 17:59:00 | [main] common.helper.FileHelper (FileHelper.java:deleteFolder:21) - Deleting folder: C:\Users\NGHIA\OneDrive\Documents\AutoRelearn\Automation_Testing\target\allure-results\273df080-8f0f-4395-ba25-0b72273b2b67-result.json
-INFO  | 2026-03-29 17:59:00 | [main] common.helper.FileHelper (FileHelper.java:deleteFolder:36) - Deleted folder: C:\Users\NGHIA\OneDrive\Documents\AutoRelearn\Automation_Testing\target\allure-results\273df080-8f0f-4395-ba25-0b72273b2b67-result.json
-INFO  | 2026-03-29 17:59:00 | [main] common.helper.FileHelper (FileHelper.java:deleteFolder:21) - Deleting folder: C:\Users\NGHIA\OneDrive\Documents\AutoRelearn\Automation_Testing\target\allure-results\3183700d-5f94-499f-890b-9cd414fd92e2-result.json
-INFO  | 2026-03-29 17:59:00 | [main] common.helper.FileHelper (FileHelper.java:deleteFolder:36) - Deleted folder: C:\Users\NGHIA\OneDrive\Documents\AutoRelearn\Automation_Testing\target\allure-results\3183700d-5f94-499f-890b-9cd414fd92e2-result.json
-INFO  | 2026-03-29 17:59:00 | [main] common.helper.FileHelper (FileHelper.java:deleteFolder:21) - Deleting folder: C:\Users\NGHIA\OneDrive\Documents\AutoRelearn\Automation_Testing\target\allure-results\600145ac-26ba-43dd-a78e-e0bfa2318a93-result.json
-INFO  | 2026-03-29 17:59:00 | [main] common.helper.FileHelper (FileHelper.java:deleteFolder:36) - Deleted folder: C:\Users\NGHIA\OneDrive\Documents\AutoRelearn\Automation_Testing\target\allure-results\600145ac-26ba-43dd-a78e-e0bfa2318a93-result.json
-INFO  | 2026-03-29 17:59:00 | [main] common.helper.FileHelper (FileHelper.java:deleteFolder:21) - Deleting folder: C:\Users\NGHIA\OneDrive\Documents\AutoRelearn\Automation_Testing\target\allure-results\68230a3a-4b55-468b-a839-6710c6035629-result.json
-INFO  | 2026-03-29 17:59:00 | [main] common.helper.FileHelper (FileHelper.java:deleteFolder:36) - Deleted folder: C:\Users\NGHIA\OneDrive\Documents\AutoRelearn\Automation_Testing\target\allure-results\68230a3a-4b55-468b-a839-6710c6035629-result.json
-INFO  | 2026-03-29 17:59:00 | [main] common.helper.FileHelper (FileHelper.java:deleteFolder:21) - Deleting folder: C:\Users\NGHIA\OneDrive\Documents\AutoRelearn\Automation_Testing\target\allure-results\690d8155-e686-49ae-b9de-7c471bc39971-container.json
-INFO  | 2026-03-29 17:59:00 | [main] common.helper.FileHelper (FileHelper.java:deleteFolder:36) - Deleted folder: C:\Users\NGHIA\OneDrive\Documents\AutoRelearn\Automation_Testing\target\allure-results\690d8155-e686-49ae-b9de-7c471bc39971-container.json
-INFO  | 2026-03-29 17:59:00 | [main] common.helper.FileHelper (FileHelper.java:deleteFolder:21) - Deleting folder: C:\Users\NGHIA\OneDrive\Documents\AutoRelearn\Automation_Testing\target\allure-results\9ef41e45-c8f3-437a-9b7c-f6be1ec6e386-container.json
-INFO  | 2026-03-29 17:59:00 | [main] common.helper.FileHelper (FileHelper.java:deleteFolder:36) - Deleted folder: C:\Users\NGHIA\OneDrive\Documents\AutoRelearn\Automation_Testing\target\allure-results\9ef41e45-c8f3-437a-9b7c-f6be1ec6e386-container.json
-INFO  | 2026-03-29 17:59:00 | [main] common.helper.FileHelper (FileHelper.java:deleteFolder:21) - Deleting folder: C:\Users\NGHIA\OneDrive\Documents\AutoRelearn\Automation_Testing\target\allure-results\ad288fea-c651-4753-8361-dc8235e6703f-container.json
-INFO  | 2026-03-29 17:59:00 | [main] common.helper.FileHelper (FileHelper.java:deleteFolder:36) - Deleted folder: C:\Users\NGHIA\OneDrive\Documents\AutoRelearn\Automation_Testing\target\allure-results\ad288fea-c651-4753-8361-dc8235e6703f-container.json
-INFO  | 2026-03-29 17:59:00 | [main] common.helper.FileHelper (FileHelper.java:deleteFolder:21) - Deleting folder: C:\Users\NGHIA\OneDrive\Documents\AutoRelearn\Automation_Testing\target\allure-results\af74d885-6c74-42f7-ab2f-2f63c1316fb3-attachment
-INFO  | 2026-03-29 17:59:00 | [main] common.helper.FileHelper (FileHelper.java:deleteFolder:36) - Deleted folder: C:\Users\NGHIA\OneDrive\Documents\AutoRelearn\Automation_Testing\target\allure-results\af74d885-6c74-42f7-ab2f-2f63c1316fb3-attachment
-INFO  | 2026-03-29 17:59:00 | [main] common.helper.FileHelper (FileHelper.java:deleteFolder:21) - Deleting folder: C:\Users\NGHIA\OneDrive\Documents\AutoRelearn\Automation_Testing\target\allure-results\e5bc19a6-0de6-46d1-9f74-471c138c7186-container.json
-INFO  | 2026-03-29 17:59:00 | [main] common.helper.FileHelper (FileHelper.java:deleteFolder:36) - Deleted folder: C:\Users\NGHIA\OneDrive\Documents\AutoRelearn\Automation_Testing\target\allure-results\e5bc19a6-0de6-46d1-9f74-471c138c7186-container.json
-INFO  | 2026-03-29 17:59:00 | [main] common.helper.FileHelper (FileHelper.java:deleteFolder:21) - Deleting folder: C:\Users\NGHIA\OneDrive\Documents\AutoRelearn\Automation_Testing\target\allure-results\e67a247c-7bcd-4c5e-8235-8da82fd280e9-container.json
-INFO  | 2026-03-29 17:59:00 | [main] common.helper.FileHelper (FileHelper.java:deleteFolder:36) - Deleted folder: C:\Users\NGHIA\OneDrive\Documents\AutoRelearn\Automation_Testing\target\allure-results\e67a247c-7bcd-4c5e-8235-8da82fd280e9-container.json
-INFO  | 2026-03-29 17:59:00 | [main] common.helper.FileHelper (FileHelper.java:deleteFolder:36) - Deleted folder: C:\Users\NGHIA\OneDrive\Documents\AutoRelearn\Automation_Testing\target\allure-results
-INFO  | 2026-03-29 17:59:00 | [TestNG-tests-2] testng.log4testng.Logger (Logger.java:info:112) - ===================Before Test==================
-INFO  | 2026-03-29 17:59:00 | [TestNG-tests-1] testng.log4testng.Logger (Logger.java:info:112) - ===================Before Test==================
-INFO  | 2026-03-29 17:59:00 | [TestNG-tests-2] common.keyword.WebUI (WebUI.java:openBrowser:35) - Opening browser: CHROME
-INFO  | 2026-03-29 17:59:00 | [TestNG-tests-1] common.keyword.WebUI (WebUI.java:openBrowser:35) - Opening browser: CHROME
-DEBUG | 2026-03-29 17:59:00 | [TestNG-tests-2] bonigarcia.wdm.WebDriverManager (WebDriverManager.java:<init>:229) - Using WebDriverManager 6.1.0
-DEBUG | 2026-03-29 17:59:00 | [TestNG-tests-1] bonigarcia.wdm.WebDriverManager (WebDriverManager.java:<init>:229) - Using WebDriverManager 6.1.0
-DEBUG | 2026-03-29 17:59:01 | [TestNG-tests-1] wdm.cache.ResolutionCache (ResolutionCache.java:checkKeyInResolutionCache:186) - Resolution chrome=146 in cache (valid until 18:10:13 29/03/2026 GMT+07:00)
-DEBUG | 2026-03-29 17:59:01 | [TestNG-tests-2] wdm.cache.ResolutionCache (ResolutionCache.java:checkKeyInResolutionCache:186) - Resolution chrome=146 in cache (valid until 18:10:13 29/03/2026 GMT+07:00)
-DEBUG | 2026-03-29 17:59:01 | [TestNG-tests-1] wdm.cache.ResolutionCache (ResolutionCache.java:checkKeyInResolutionCache:186) - Resolution chrome146=146.0.7680.165 in cache (valid until 15:51:57 30/03/2026 GMT+07:00)
-DEBUG | 2026-03-29 17:59:01 | [TestNG-tests-2] wdm.cache.ResolutionCache (ResolutionCache.java:checkKeyInResolutionCache:186) - Resolution chrome146=146.0.7680.165 in cache (valid until 15:51:57 30/03/2026 GMT+07:00)
-INFO  | 2026-03-29 17:59:01 | [TestNG-tests-1] bonigarcia.wdm.WebDriverManager (WebDriverManager.java:resolveDriverVersion:1246) - Using chromedriver 146.0.7680.165 (resolved driver for Chrome 146)
-INFO  | 2026-03-29 17:59:01 | [TestNG-tests-2] bonigarcia.wdm.WebDriverManager (WebDriverManager.java:resolveDriverVersion:1246) - Using chromedriver 146.0.7680.165 (resolved driver for Chrome 146)
-DEBUG | 2026-03-29 17:59:01 | [TestNG-tests-1] bonigarcia.wdm.WebDriverManager (WebDriverManager.java:manage:1195) - Driver chromedriver 146.0.7680.165 found in cache
-DEBUG | 2026-03-29 17:59:01 | [TestNG-tests-2] bonigarcia.wdm.WebDriverManager (WebDriverManager.java:manage:1195) - Driver chromedriver 146.0.7680.165 found in cache
-INFO  | 2026-03-29 17:59:01 | [TestNG-tests-1] bonigarcia.wdm.WebDriverManager (WebDriverManager.java:exportDriver:1308) - Exporting webdriver.chrome.driver as C:\Users\NGHIA\.cache\selenium\chromedriver\win64\146.0.7680.165\chromedriver.exe
-INFO  | 2026-03-29 17:59:01 | [TestNG-tests-2] bonigarcia.wdm.WebDriverManager (WebDriverManager.java:exportDriver:1308) - Exporting webdriver.chrome.driver as C:\Users\NGHIA\.cache\selenium\chromedriver\win64\146.0.7680.165\chromedriver.exe
-INFO  | 2026-03-29 17:59:03 | [TestNG-tests-2] common.keyword.WebUI (WebUI.java:openBrowser:75) - Navigating to URL: https://demoqa.com/webtables
-INFO  | 2026-03-29 17:59:03 | [TestNG-tests-1] common.keyword.WebUI (WebUI.java:openBrowser:75) - Navigating to URL: https://demoqa.com/webtables
-INFO  | 2026-03-29 17:59:09 | [TestNG-tests-2] common.keyword.WebUI (WebUI.java:openBrowser:77) - Navigated to URL: https://demoqa.com/webtables
-INFO  | 2026-03-29 17:59:09 | [TestNG-tests-1] common.keyword.WebUI (WebUI.java:openBrowser:77) - Navigated to URL: https://demoqa.com/webtables
-INFO  | 2026-03-29 17:59:09 | [TestNG-tests-1] common.keyword.WebUI (WebUI.java:maximizeWindow:162) - Maximizing window
-INFO  | 2026-03-29 17:59:09 | [TestNG-tests-2] common.keyword.WebUI (WebUI.java:maximizeWindow:162) - Maximizing window
-INFO  | 2026-03-29 17:59:09 | [TestNG-tests-1] common.keyword.WebUI (WebUI.java:maximizeWindow:164) - Maximized window
-INFO  | 2026-03-29 17:59:09 | [TestNG-tests-2] common.keyword.WebUI (WebUI.java:maximizeWindow:164) - Maximized window
-INFO  | 2026-03-29 17:59:09 | [TestNG-tests-1] testng.log4testng.Logger (Logger.java:info:112) - ================================ Start method ==================================
-INFO  | 2026-03-29 17:59:09 | [TestNG-tests-2] testng.log4testng.Logger (Logger.java:info:112) - ================================ Start method ==================================
-DEBUG | 2026-03-29 17:59:09 | [TestNG-tests-2] internal.path.CompiledPath (CompiledPath.java:evaluate:93) - Evaluating path: $['US001']['firstName']
-DEBUG | 2026-03-29 17:59:09 | [TestNG-tests-1] internal.path.CompiledPath (CompiledPath.java:evaluate:93) - Evaluating path: $['US001']['firstName']
-DEBUG | 2026-03-29 17:59:09 | [TestNG-tests-2] internal.path.CompiledPath (CompiledPath.java:evaluate:93) - Evaluating path: $['US001']['lastName']
-DEBUG | 2026-03-29 17:59:09 | [TestNG-tests-1] internal.path.CompiledPath (CompiledPath.java:evaluate:93) - Evaluating path: $['US001']['lastName']
-DEBUG | 2026-03-29 17:59:09 | [TestNG-tests-2] internal.path.CompiledPath (CompiledPath.java:evaluate:93) - Evaluating path: $['US001']['email']
-DEBUG | 2026-03-29 17:59:09 | [TestNG-tests-1] internal.path.CompiledPath (CompiledPath.java:evaluate:93) - Evaluating path: $['US001']['email']
-DEBUG | 2026-03-29 17:59:09 | [TestNG-tests-2] internal.path.CompiledPath (CompiledPath.java:evaluate:93) - Evaluating path: $['US001']['age']
-DEBUG | 2026-03-29 17:59:09 | [TestNG-tests-2] internal.path.CompiledPath (CompiledPath.java:evaluate:93) - Evaluating path: $['US001']['salary']
-DEBUG | 2026-03-29 17:59:09 | [TestNG-tests-1] internal.path.CompiledPath (CompiledPath.java:evaluate:93) - Evaluating path: $['US001']['age']
-DEBUG | 2026-03-29 17:59:09 | [TestNG-tests-1] internal.path.CompiledPath (CompiledPath.java:evaluate:93) - Evaluating path: $['US001']['salary']
-DEBUG | 2026-03-29 17:59:09 | [TestNG-tests-2] internal.path.CompiledPath (CompiledPath.java:evaluate:93) - Evaluating path: $['US001']['department']
-DEBUG | 2026-03-29 17:59:09 | [TestNG-tests-1] internal.path.CompiledPath (CompiledPath.java:evaluate:93) - Evaluating path: $['US001']['department']
-DEBUG | 2026-03-29 17:59:10 | [TestNG-tests-2] internal.path.CompiledPath (CompiledPath.java:evaluate:93) - Evaluating path: $['BTN_ADD']
-INFO  | 2026-03-29 17:59:10 | [TestNG-tests-2] common.keyword.WebUI (WebUI.java:findWebElement:185) - Finding web element: //button[@id='addNewRecordButton']
-DEBUG | 2026-03-29 17:59:10 | [TestNG-tests-1] internal.path.CompiledPath (CompiledPath.java:evaluate:93) - Evaluating path: $['BTN_ADD']
-INFO  | 2026-03-29 17:59:10 | [TestNG-tests-1] common.keyword.WebUI (WebUI.java:findWebElement:185) - Finding web element: //button[@id='addNewRecordButton']
-INFO  | 2026-03-29 17:59:10 | [TestNG-tests-1] common.keyword.WebUI (WebUI.java:findWebElement:193) - Found web element: //button[@id='addNewRecordButton']
-INFO  | 2026-03-29 17:59:10 | [TestNG-tests-1] common.keyword.WebUI (WebUI.java:findWebElement:194) - Time taken to find web element: 0.0
-INFO  | 2026-03-29 17:59:10 | [TestNG-tests-1] common.keyword.WebUI (WebUI.java:takeScreenShortAndHighlight:883) - Taking screenshot
-INFO  | 2026-03-29 17:59:10 | [TestNG-tests-2] common.keyword.WebUI (WebUI.java:findWebElement:193) - Found web element: //button[@id='addNewRecordButton']
-INFO  | 2026-03-29 17:59:10 | [TestNG-tests-2] common.keyword.WebUI (WebUI.java:findWebElement:194) - Time taken to find web element: 0.0
-INFO  | 2026-03-29 17:59:10 | [TestNG-tests-2] common.keyword.WebUI (WebUI.java:takeScreenShortAndHighlight:883) - Taking screenshot
-INFO  | 2026-03-29 17:59:10 | [TestNG-tests-1] common.keyword.WebUI (WebUI.java:takeScreenShortAndHighlight:890) - Taking screenshot successful
-DEBUG | 2026-03-29 17:59:10 | [TestNG-tests-1] internal.path.CompiledPath (CompiledPath.java:evaluate:93) - Evaluating path: $['BTN_ADD']
-INFO  | 2026-03-29 17:59:10 | [TestNG-tests-2] common.keyword.WebUI (WebUI.java:takeScreenShortAndHighlight:890) - Taking screenshot successful
-DEBUG | 2026-03-29 17:59:10 | [TestNG-tests-2] internal.path.CompiledPath (CompiledPath.java:evaluate:93) - Evaluating path: $['BTN_ADD']
-INFO  | 2026-03-29 17:59:10 | [TestNG-tests-2] common.keyword.WebUI (WebUI.java:click:250) - Clicking on element: //button[@id='addNewRecordButton']
-INFO  | 2026-03-29 17:59:10 | [TestNG-tests-1] common.keyword.WebUI (WebUI.java:click:250) - Clicking on element: //button[@id='addNewRecordButton']
-INFO  | 2026-03-29 17:59:11 | [TestNG-tests-2] common.keyword.WebUI (WebUI.java:click:254) - Clicked on element: //button[@id='addNewRecordButton']
-INFO  | 2026-03-29 17:59:11 | [TestNG-tests-2] common.keyword.WebUI (WebUI.java:takeScreenshot:866) - Taking screenshot
-INFO  | 2026-03-29 17:59:11 | [TestNG-tests-2] common.keyword.WebUI (WebUI.java:takeScreenshot:869) - Taking screenshot successful
-DEBUG | 2026-03-29 17:59:11 | [TestNG-tests-2] internal.path.CompiledPath (CompiledPath.java:evaluate:93) - Evaluating path: $['REGISTRATION_FORM_POPUP_TXT_FIRST_NAME']
-INFO  | 2026-03-29 17:59:11 | [TestNG-tests-2] common.keyword.WebUI (WebUI.java:findWebElement:185) - Finding web element: //form[@id='userForm']//input[@id='firstName']
-INFO  | 2026-03-29 17:59:11 | [TestNG-tests-2] common.keyword.WebUI (WebUI.java:findWebElement:193) - Found web element: //form[@id='userForm']//input[@id='firstName']
-INFO  | 2026-03-29 17:59:11 | [TestNG-tests-2] common.keyword.WebUI (WebUI.java:findWebElement:194) - Time taken to find web element: 0.0
-INFO  | 2026-03-29 17:59:11 | [TestNG-tests-2] common.keyword.WebUI (WebUI.java:takeScreenShortAndHighlight:883) - Taking screenshot
-INFO  | 2026-03-29 17:59:11 | [TestNG-tests-1] common.keyword.WebUI (WebUI.java:click:254) - Clicked on element: //button[@id='addNewRecordButton']
-INFO  | 2026-03-29 17:59:11 | [TestNG-tests-1] common.keyword.WebUI (WebUI.java:takeScreenshot:866) - Taking screenshot
-INFO  | 2026-03-29 17:59:11 | [TestNG-tests-1] common.keyword.WebUI (WebUI.java:takeScreenshot:869) - Taking screenshot successful
-DEBUG | 2026-03-29 17:59:11 | [TestNG-tests-1] internal.path.CompiledPath (CompiledPath.java:evaluate:93) - Evaluating path: $['REGISTRATION_FORM_POPUP_TXT_FIRST_NAME']
-INFO  | 2026-03-29 17:59:11 | [TestNG-tests-1] common.keyword.WebUI (WebUI.java:findWebElement:185) - Finding web element: //form[@id='userForm']//input[@id='firstName']
-INFO  | 2026-03-29 17:59:12 | [TestNG-tests-2] common.keyword.WebUI (WebUI.java:takeScreenShortAndHighlight:890) - Taking screenshot successful
-DEBUG | 2026-03-29 17:59:12 | [TestNG-tests-2] internal.path.CompiledPath (CompiledPath.java:evaluate:93) - Evaluating path: $['REGISTRATION_FORM_POPUP_TXT_FIRST_NAME']
-INFO  | 2026-03-29 17:59:12 | [TestNG-tests-1] common.keyword.WebUI (WebUI.java:findWebElement:193) - Found web element: //form[@id='userForm']//input[@id='firstName']
-INFO  | 2026-03-29 17:59:12 | [TestNG-tests-1] common.keyword.WebUI (WebUI.java:findWebElement:194) - Time taken to find web element: 0.0
-INFO  | 2026-03-29 17:59:12 | [TestNG-tests-1] common.keyword.WebUI (WebUI.java:takeScreenShortAndHighlight:883) - Taking screenshot
-INFO  | 2026-03-29 17:59:12 | [TestNG-tests-2] common.keyword.WebUI (WebUI.java:type:238) - Sending keys to element: //form[@id='userForm']//input[@id='firstName']
-INFO  | 2026-03-29 17:59:13 | [TestNG-tests-1] common.keyword.WebUI (WebUI.java:takeScreenShortAndHighlight:890) - Taking screenshot successful
-DEBUG | 2026-03-29 17:59:13 | [TestNG-tests-1] internal.path.CompiledPath (CompiledPath.java:evaluate:93) - Evaluating path: $['REGISTRATION_FORM_POPUP_TXT_FIRST_NAME']
-INFO  | 2026-03-29 17:59:13 | [TestNG-tests-1] common.keyword.WebUI (WebUI.java:type:238) - Sending keys to element: //form[@id='userForm']//input[@id='firstName']
-INFO  | 2026-03-29 17:59:13 | [TestNG-tests-2] common.keyword.WebUI (WebUI.java:type:241) - Sending keys to element: //form[@id='userForm']//input[@id='firstName']
-INFO  | 2026-03-29 17:59:13 | [TestNG-tests-2] common.keyword.WebUI (WebUI.java:takeScreenshot:866) - Taking screenshot
-INFO  | 2026-03-29 17:59:14 | [TestNG-tests-1] common.keyword.WebUI (WebUI.java:type:241) - Sending keys to element: //form[@id='userForm']//input[@id='firstName']
-INFO  | 2026-03-29 17:59:14 | [TestNG-tests-1] common.keyword.WebUI (WebUI.java:takeScreenshot:866) - Taking screenshot
-INFO  | 2026-03-29 17:59:14 | [TestNG-tests-2] common.keyword.WebUI (WebUI.java:takeScreenshot:869) - Taking screenshot successful
-DEBUG | 2026-03-29 17:59:14 | [TestNG-tests-2] internal.path.CompiledPath (CompiledPath.java:evaluate:93) - Evaluating path: $['REGISTRATION_FORM_POPUP_TXT_LAST_NAME']
-INFO  | 2026-03-29 17:59:14 | [TestNG-tests-2] common.keyword.WebUI (WebUI.java:findWebElement:185) - Finding web element: //form[@id='userForm']//input[@id='lastName']
-INFO  | 2026-03-29 17:59:14 | [TestNG-tests-2] common.keyword.WebUI (WebUI.java:findWebElement:193) - Found web element: //form[@id='userForm']//input[@id='lastName']
-INFO  | 2026-03-29 17:59:14 | [TestNG-tests-2] common.keyword.WebUI (WebUI.java:findWebElement:194) - Time taken to find web element: 0.0
-INFO  | 2026-03-29 17:59:14 | [TestNG-tests-2] common.keyword.WebUI (WebUI.java:takeScreenShortAndHighlight:883) - Taking screenshot
-INFO  | 2026-03-29 17:59:14 | [TestNG-tests-1] common.keyword.WebUI (WebUI.java:takeScreenshot:869) - Taking screenshot successful
-DEBUG | 2026-03-29 17:59:14 | [TestNG-tests-1] internal.path.CompiledPath (CompiledPath.java:evaluate:93) - Evaluating path: $['REGISTRATION_FORM_POPUP_TXT_LAST_NAME']
-INFO  | 2026-03-29 17:59:14 | [TestNG-tests-1] common.keyword.WebUI (WebUI.java:findWebElement:185) - Finding web element: //form[@id='userForm']//input[@id='lastName']
-INFO  | 2026-03-29 17:59:14 | [TestNG-tests-1] common.keyword.WebUI (WebUI.java:findWebElement:193) - Found web element: //form[@id='userForm']//input[@id='lastName']
-INFO  | 2026-03-29 17:59:14 | [TestNG-tests-1] common.keyword.WebUI (WebUI.java:findWebElement:194) - Time taken to find web element: 0.0
-INFO  | 2026-03-29 17:59:14 | [TestNG-tests-1] common.keyword.WebUI (WebUI.java:takeScreenShortAndHighlight:883) - Taking screenshot
-INFO  | 2026-03-29 17:59:14 | [TestNG-tests-2] common.keyword.WebUI (WebUI.java:takeScreenShortAndHighlight:890) - Taking screenshot successful
-DEBUG | 2026-03-29 17:59:14 | [TestNG-tests-2] internal.path.CompiledPath (CompiledPath.java:evaluate:93) - Evaluating path: $['REGISTRATION_FORM_POPUP_TXT_LAST_NAME']
-INFO  | 2026-03-29 17:59:14 | [TestNG-tests-2] common.keyword.WebUI (WebUI.java:type:238) - Sending keys to element: //form[@id='userForm']//input[@id='lastName']
-INFO  | 2026-03-29 17:59:14 | [TestNG-tests-1] common.keyword.WebUI (WebUI.java:takeScreenShortAndHighlight:890) - Taking screenshot successful
-DEBUG | 2026-03-29 17:59:14 | [TestNG-tests-1] internal.path.CompiledPath (CompiledPath.java:evaluate:93) - Evaluating path: $['REGISTRATION_FORM_POPUP_TXT_LAST_NAME']
-INFO  | 2026-03-29 17:59:14 | [TestNG-tests-1] common.keyword.WebUI (WebUI.java:type:238) - Sending keys to element: //form[@id='userForm']//input[@id='lastName']
-INFO  | 2026-03-29 17:59:14 | [TestNG-tests-2] common.keyword.WebUI (WebUI.java:type:241) - Sending keys to element: //form[@id='userForm']//input[@id='lastName']
-INFO  | 2026-03-29 17:59:14 | [TestNG-tests-2] common.keyword.WebUI (WebUI.java:takeScreenshot:866) - Taking screenshot
-INFO  | 2026-03-29 17:59:14 | [TestNG-tests-1] common.keyword.WebUI (WebUI.java:type:241) - Sending keys to element: //form[@id='userForm']//input[@id='lastName']
-INFO  | 2026-03-29 17:59:14 | [TestNG-tests-1] common.keyword.WebUI (WebUI.java:takeScreenshot:866) - Taking screenshot
-INFO  | 2026-03-29 17:59:14 | [TestNG-tests-2] common.keyword.WebUI (WebUI.java:takeScreenshot:869) - Taking screenshot successful
-DEBUG | 2026-03-29 17:59:14 | [TestNG-tests-2] internal.path.CompiledPath (CompiledPath.java:evaluate:93) - Evaluating path: $['REGISTRATION_FORM_POPUP_TXT_EMAIL']
-INFO  | 2026-03-29 17:59:14 | [TestNG-tests-2] common.keyword.WebUI (WebUI.java:findWebElement:185) - Finding web element: //form[@id='userForm']//input[@id='userEmail']
-INFO  | 2026-03-29 17:59:14 | [TestNG-tests-2] common.keyword.WebUI (WebUI.java:findWebElement:193) - Found web element: //form[@id='userForm']//input[@id='userEmail']
-INFO  | 2026-03-29 17:59:14 | [TestNG-tests-2] common.keyword.WebUI (WebUI.java:findWebElement:194) - Time taken to find web element: 0.0
-INFO  | 2026-03-29 17:59:14 | [TestNG-tests-2] common.keyword.WebUI (WebUI.java:takeScreenShortAndHighlight:883) - Taking screenshot
-INFO  | 2026-03-29 17:59:14 | [TestNG-tests-1] common.keyword.WebUI (WebUI.java:takeScreenshot:869) - Taking screenshot successful
-DEBUG | 2026-03-29 17:59:14 | [TestNG-tests-1] internal.path.CompiledPath (CompiledPath.java:evaluate:93) - Evaluating path: $['REGISTRATION_FORM_POPUP_TXT_EMAIL']
-INFO  | 2026-03-29 17:59:14 | [TestNG-tests-1] common.keyword.WebUI (WebUI.java:findWebElement:185) - Finding web element: //form[@id='userForm']//input[@id='userEmail']
-INFO  | 2026-03-29 17:59:14 | [TestNG-tests-1] common.keyword.WebUI (WebUI.java:findWebElement:193) - Found web element: //form[@id='userForm']//input[@id='userEmail']
-INFO  | 2026-03-29 17:59:14 | [TestNG-tests-1] common.keyword.WebUI (WebUI.java:findWebElement:194) - Time taken to find web element: 0.0
-INFO  | 2026-03-29 17:59:14 | [TestNG-tests-1] common.keyword.WebUI (WebUI.java:takeScreenShortAndHighlight:883) - Taking screenshot
-INFO  | 2026-03-29 17:59:14 | [TestNG-tests-2] common.keyword.WebUI (WebUI.java:takeScreenShortAndHighlight:890) - Taking screenshot successful
-DEBUG | 2026-03-29 17:59:14 | [TestNG-tests-2] internal.path.CompiledPath (CompiledPath.java:evaluate:93) - Evaluating path: $['REGISTRATION_FORM_POPUP_TXT_EMAIL']
-INFO  | 2026-03-29 17:59:14 | [TestNG-tests-2] common.keyword.WebUI (WebUI.java:type:238) - Sending keys to element: //form[@id='userForm']//input[@id='userEmail']
-INFO  | 2026-03-29 17:59:14 | [TestNG-tests-1] common.keyword.WebUI (WebUI.java:takeScreenShortAndHighlight:890) - Taking screenshot successful
-DEBUG | 2026-03-29 17:59:14 | [TestNG-tests-1] internal.path.CompiledPath (CompiledPath.java:evaluate:93) - Evaluating path: $['REGISTRATION_FORM_POPUP_TXT_EMAIL']
-INFO  | 2026-03-29 17:59:15 | [TestNG-tests-1] common.keyword.WebUI (WebUI.java:type:238) - Sending keys to element: //form[@id='userForm']//input[@id='userEmail']
-INFO  | 2026-03-29 17:59:15 | [TestNG-tests-2] common.keyword.WebUI (WebUI.java:type:241) - Sending keys to element: //form[@id='userForm']//input[@id='userEmail']
-INFO  | 2026-03-29 17:59:15 | [TestNG-tests-2] common.keyword.WebUI (WebUI.java:takeScreenshot:866) - Taking screenshot
-INFO  | 2026-03-29 17:59:15 | [TestNG-tests-1] common.keyword.WebUI (WebUI.java:type:241) - Sending keys to element: //form[@id='userForm']//input[@id='userEmail']
-INFO  | 2026-03-29 17:59:15 | [TestNG-tests-1] common.keyword.WebUI (WebUI.java:takeScreenshot:866) - Taking screenshot
-INFO  | 2026-03-29 17:59:15 | [TestNG-tests-2] common.keyword.WebUI (WebUI.java:takeScreenshot:869) - Taking screenshot successful
-DEBUG | 2026-03-29 17:59:15 | [TestNG-tests-2] internal.path.CompiledPath (CompiledPath.java:evaluate:93) - Evaluating path: $['REGISTRATION_FORM_POPUP_TXT_AGE']
-INFO  | 2026-03-29 17:59:15 | [TestNG-tests-2] common.keyword.WebUI (WebUI.java:findWebElement:185) - Finding web element: //form[@id='userForm']//input[@id='age']
-INFO  | 2026-03-29 17:59:15 | [TestNG-tests-2] common.keyword.WebUI (WebUI.java:findWebElement:193) - Found web element: //form[@id='userForm']//input[@id='age']
-INFO  | 2026-03-29 17:59:15 | [TestNG-tests-2] common.keyword.WebUI (WebUI.java:findWebElement:194) - Time taken to find web element: 0.0
-INFO  | 2026-03-29 17:59:15 | [TestNG-tests-2] common.keyword.WebUI (WebUI.java:takeScreenShortAndHighlight:883) - Taking screenshot
-INFO  | 2026-03-29 17:59:15 | [TestNG-tests-1] common.keyword.WebUI (WebUI.java:takeScreenshot:869) - Taking screenshot successful
-DEBUG | 2026-03-29 17:59:15 | [TestNG-tests-1] internal.path.CompiledPath (CompiledPath.java:evaluate:93) - Evaluating path: $['REGISTRATION_FORM_POPUP_TXT_AGE']
-INFO  | 2026-03-29 17:59:15 | [TestNG-tests-1] common.keyword.WebUI (WebUI.java:findWebElement:185) - Finding web element: //form[@id='userForm']//input[@id='age']
-INFO  | 2026-03-29 17:59:15 | [TestNG-tests-1] common.keyword.WebUI (WebUI.java:findWebElement:193) - Found web element: //form[@id='userForm']//input[@id='age']
-INFO  | 2026-03-29 17:59:15 | [TestNG-tests-1] common.keyword.WebUI (WebUI.java:findWebElement:194) - Time taken to find web element: 0.0
-INFO  | 2026-03-29 17:59:15 | [TestNG-tests-1] common.keyword.WebUI (WebUI.java:takeScreenShortAndHighlight:883) - Taking screenshot
-INFO  | 2026-03-29 17:59:15 | [TestNG-tests-2] common.keyword.WebUI (WebUI.java:takeScreenShortAndHighlight:890) - Taking screenshot successful
-DEBUG | 2026-03-29 17:59:15 | [TestNG-tests-2] internal.path.CompiledPath (CompiledPath.java:evaluate:93) - Evaluating path: $['REGISTRATION_FORM_POPUP_TXT_AGE']
-INFO  | 2026-03-29 17:59:15 | [TestNG-tests-2] common.keyword.WebUI (WebUI.java:type:238) - Sending keys to element: //form[@id='userForm']//input[@id='age']
-INFO  | 2026-03-29 17:59:15 | [TestNG-tests-1] common.keyword.WebUI (WebUI.java:takeScreenShortAndHighlight:890) - Taking screenshot successful
-DEBUG | 2026-03-29 17:59:15 | [TestNG-tests-1] internal.path.CompiledPath (CompiledPath.java:evaluate:93) - Evaluating path: $['REGISTRATION_FORM_POPUP_TXT_AGE']
-INFO  | 2026-03-29 17:59:15 | [TestNG-tests-1] common.keyword.WebUI (WebUI.java:type:238) - Sending keys to element: //form[@id='userForm']//input[@id='age']
-INFO  | 2026-03-29 17:59:15 | [TestNG-tests-2] common.keyword.WebUI (WebUI.java:type:241) - Sending keys to element: //form[@id='userForm']//input[@id='age']
-INFO  | 2026-03-29 17:59:15 | [TestNG-tests-2] common.keyword.WebUI (WebUI.java:takeScreenshot:866) - Taking screenshot
-INFO  | 2026-03-29 17:59:15 | [TestNG-tests-1] common.keyword.WebUI (WebUI.java:type:241) - Sending keys to element: //form[@id='userForm']//input[@id='age']
-INFO  | 2026-03-29 17:59:15 | [TestNG-tests-1] common.keyword.WebUI (WebUI.java:takeScreenshot:866) - Taking screenshot
-INFO  | 2026-03-29 17:59:15 | [TestNG-tests-2] common.keyword.WebUI (WebUI.java:takeScreenshot:869) - Taking screenshot successful
-DEBUG | 2026-03-29 17:59:15 | [TestNG-tests-2] internal.path.CompiledPath (CompiledPath.java:evaluate:93) - Evaluating path: $['REGISTRATION_FORM_POPUP_TXT_SALARY']
-INFO  | 2026-03-29 17:59:15 | [TestNG-tests-2] common.keyword.WebUI (WebUI.java:findWebElement:185) - Finding web element: //form[@id='userForm']//input[@id='salary']
-INFO  | 2026-03-29 17:59:15 | [TestNG-tests-2] common.keyword.WebUI (WebUI.java:findWebElement:193) - Found web element: //form[@id='userForm']//input[@id='salary']
-INFO  | 2026-03-29 17:59:15 | [TestNG-tests-2] common.keyword.WebUI (WebUI.java:findWebElement:194) - Time taken to find web element: 0.0
-INFO  | 2026-03-29 17:59:15 | [TestNG-tests-2] common.keyword.WebUI (WebUI.java:takeScreenShortAndHighlight:883) - Taking screenshot
-INFO  | 2026-03-29 17:59:15 | [TestNG-tests-1] common.keyword.WebUI (WebUI.java:takeScreenshot:869) - Taking screenshot successful
-DEBUG | 2026-03-29 17:59:15 | [TestNG-tests-1] internal.path.CompiledPath (CompiledPath.java:evaluate:93) - Evaluating path: $['REGISTRATION_FORM_POPUP_TXT_SALARY']
-INFO  | 2026-03-29 17:59:15 | [TestNG-tests-1] common.keyword.WebUI (WebUI.java:findWebElement:185) - Finding web element: //form[@id='userForm']//input[@id='salary']
-INFO  | 2026-03-29 17:59:15 | [TestNG-tests-1] common.keyword.WebUI (WebUI.java:findWebElement:193) - Found web element: //form[@id='userForm']//input[@id='salary']
-INFO  | 2026-03-29 17:59:15 | [TestNG-tests-1] common.keyword.WebUI (WebUI.java:findWebElement:194) - Time taken to find web element: 0.0
-INFO  | 2026-03-29 17:59:15 | [TestNG-tests-1] common.keyword.WebUI (WebUI.java:takeScreenShortAndHighlight:883) - Taking screenshot
-INFO  | 2026-03-29 17:59:15 | [TestNG-tests-2] common.keyword.WebUI (WebUI.java:takeScreenShortAndHighlight:890) - Taking screenshot successful
-DEBUG | 2026-03-29 17:59:15 | [TestNG-tests-2] internal.path.CompiledPath (CompiledPath.java:evaluate:93) - Evaluating path: $['REGISTRATION_FORM_POPUP_TXT_SALARY']
-INFO  | 2026-03-29 17:59:16 | [TestNG-tests-2] common.keyword.WebUI (WebUI.java:type:238) - Sending keys to element: //form[@id='userForm']//input[@id='salary']
-INFO  | 2026-03-29 17:59:16 | [TestNG-tests-1] common.keyword.WebUI (WebUI.java:takeScreenShortAndHighlight:890) - Taking screenshot successful
-DEBUG | 2026-03-29 17:59:16 | [TestNG-tests-1] internal.path.CompiledPath (CompiledPath.java:evaluate:93) - Evaluating path: $['REGISTRATION_FORM_POPUP_TXT_SALARY']
-INFO  | 2026-03-29 17:59:16 | [TestNG-tests-1] common.keyword.WebUI (WebUI.java:type:238) - Sending keys to element: //form[@id='userForm']//input[@id='salary']
-INFO  | 2026-03-29 17:59:16 | [TestNG-tests-2] common.keyword.WebUI (WebUI.java:type:241) - Sending keys to element: //form[@id='userForm']//input[@id='salary']
-INFO  | 2026-03-29 17:59:16 | [TestNG-tests-2] common.keyword.WebUI (WebUI.java:takeScreenshot:866) - Taking screenshot
-INFO  | 2026-03-29 17:59:16 | [TestNG-tests-1] common.keyword.WebUI (WebUI.java:type:241) - Sending keys to element: //form[@id='userForm']//input[@id='salary']
-INFO  | 2026-03-29 17:59:16 | [TestNG-tests-1] common.keyword.WebUI (WebUI.java:takeScreenshot:866) - Taking screenshot
-INFO  | 2026-03-29 17:59:16 | [TestNG-tests-2] common.keyword.WebUI (WebUI.java:takeScreenshot:869) - Taking screenshot successful
-DEBUG | 2026-03-29 17:59:16 | [TestNG-tests-2] internal.path.CompiledPath (CompiledPath.java:evaluate:93) - Evaluating path: $['REGISTRATION_FORM_POPUP_TXT_DEPARTMENT']
-INFO  | 2026-03-29 17:59:16 | [TestNG-tests-2] common.keyword.WebUI (WebUI.java:findWebElement:185) - Finding web element: //form[@id='userForm']//input[@id='department']
-INFO  | 2026-03-29 17:59:16 | [TestNG-tests-2] common.keyword.WebUI (WebUI.java:findWebElement:193) - Found web element: //form[@id='userForm']//input[@id='department']
-INFO  | 2026-03-29 17:59:16 | [TestNG-tests-2] common.keyword.WebUI (WebUI.java:findWebElement:194) - Time taken to find web element: 0.0
-INFO  | 2026-03-29 17:59:16 | [TestNG-tests-2] common.keyword.WebUI (WebUI.java:takeScreenShortAndHighlight:883) - Taking screenshot
-INFO  | 2026-03-29 17:59:16 | [TestNG-tests-1] common.keyword.WebUI (WebUI.java:takeScreenshot:869) - Taking screenshot successful
-DEBUG | 2026-03-29 17:59:16 | [TestNG-tests-1] internal.path.CompiledPath (CompiledPath.java:evaluate:93) - Evaluating path: $['REGISTRATION_FORM_POPUP_TXT_DEPARTMENT']
-INFO  | 2026-03-29 17:59:16 | [TestNG-tests-1] common.keyword.WebUI (WebUI.java:findWebElement:185) - Finding web element: //form[@id='userForm']//input[@id='department']
-INFO  | 2026-03-29 17:59:16 | [TestNG-tests-1] common.keyword.WebUI (WebUI.java:findWebElement:193) - Found web element: //form[@id='userForm']//input[@id='department']
-INFO  | 2026-03-29 17:59:16 | [TestNG-tests-1] common.keyword.WebUI (WebUI.java:findWebElement:194) - Time taken to find web element: 0.0
-INFO  | 2026-03-29 17:59:16 | [TestNG-tests-1] common.keyword.WebUI (WebUI.java:takeScreenShortAndHighlight:883) - Taking screenshot
-INFO  | 2026-03-29 17:59:16 | [TestNG-tests-2] common.keyword.WebUI (WebUI.java:takeScreenShortAndHighlight:890) - Taking screenshot successful
-DEBUG | 2026-03-29 17:59:16 | [TestNG-tests-2] internal.path.CompiledPath (CompiledPath.java:evaluate:93) - Evaluating path: $['REGISTRATION_FORM_POPUP_TXT_DEPARTMENT']
-INFO  | 2026-03-29 17:59:16 | [TestNG-tests-2] common.keyword.WebUI (WebUI.java:type:238) - Sending keys to element: //form[@id='userForm']//input[@id='department']
-INFO  | 2026-03-29 17:59:16 | [TestNG-tests-1] common.keyword.WebUI (WebUI.java:takeScreenShortAndHighlight:890) - Taking screenshot successful
-DEBUG | 2026-03-29 17:59:16 | [TestNG-tests-1] internal.path.CompiledPath (CompiledPath.java:evaluate:93) - Evaluating path: $['REGISTRATION_FORM_POPUP_TXT_DEPARTMENT']
-INFO  | 2026-03-29 17:59:16 | [TestNG-tests-2] common.keyword.WebUI (WebUI.java:type:241) - Sending keys to element: //form[@id='userForm']//input[@id='department']
-INFO  | 2026-03-29 17:59:16 | [TestNG-tests-2] common.keyword.WebUI (WebUI.java:takeScreenshot:866) - Taking screenshot
-INFO  | 2026-03-29 17:59:16 | [TestNG-tests-1] common.keyword.WebUI (WebUI.java:type:238) - Sending keys to element: //form[@id='userForm']//input[@id='department']
-INFO  | 2026-03-29 17:59:16 | [TestNG-tests-2] common.keyword.WebUI (WebUI.java:takeScreenshot:869) - Taking screenshot successful
-DEBUG | 2026-03-29 17:59:16 | [TestNG-tests-2] internal.path.CompiledPath (CompiledPath.java:evaluate:93) - Evaluating path: $['REGISTRATION_FORM_POPUP_BTN_SUBMIT']
-INFO  | 2026-03-29 17:59:16 | [TestNG-tests-2] common.keyword.WebUI (WebUI.java:findWebElement:185) - Finding web element: //button[@id='submit']
-INFO  | 2026-03-29 17:59:16 | [TestNG-tests-2] common.keyword.WebUI (WebUI.java:findWebElement:193) - Found web element: //button[@id='submit']
-INFO  | 2026-03-29 17:59:16 | [TestNG-tests-2] common.keyword.WebUI (WebUI.java:findWebElement:194) - Time taken to find web element: 0.0
-INFO  | 2026-03-29 17:59:16 | [TestNG-tests-2] common.keyword.WebUI (WebUI.java:takeScreenShortAndHighlight:883) - Taking screenshot
-INFO  | 2026-03-29 17:59:17 | [TestNG-tests-1] common.keyword.WebUI (WebUI.java:type:241) - Sending keys to element: //form[@id='userForm']//input[@id='department']
-INFO  | 2026-03-29 17:59:17 | [TestNG-tests-1] common.keyword.WebUI (WebUI.java:takeScreenshot:866) - Taking screenshot
-INFO  | 2026-03-29 17:59:17 | [TestNG-tests-1] common.keyword.WebUI (WebUI.java:takeScreenshot:869) - Taking screenshot successful
-INFO  | 2026-03-29 17:59:17 | [TestNG-tests-2] common.keyword.WebUI (WebUI.java:takeScreenShortAndHighlight:890) - Taking screenshot successful
-DEBUG | 2026-03-29 17:59:17 | [TestNG-tests-1] internal.path.CompiledPath (CompiledPath.java:evaluate:93) - Evaluating path: $['REGISTRATION_FORM_POPUP_BTN_SUBMIT']
-INFO  | 2026-03-29 17:59:17 | [TestNG-tests-1] common.keyword.WebUI (WebUI.java:findWebElement:185) - Finding web element: //button[@id='submit']
-DEBUG | 2026-03-29 17:59:17 | [TestNG-tests-2] internal.path.CompiledPath (CompiledPath.java:evaluate:93) - Evaluating path: $['REGISTRATION_FORM_POPUP_BTN_SUBMIT']
-INFO  | 2026-03-29 17:59:17 | [TestNG-tests-2] common.keyword.WebUI (WebUI.java:click:250) - Clicking on element: //button[@id='submit']
-INFO  | 2026-03-29 17:59:17 | [TestNG-tests-1] common.keyword.WebUI (WebUI.java:findWebElement:193) - Found web element: //button[@id='submit']
-INFO  | 2026-03-29 17:59:17 | [TestNG-tests-1] common.keyword.WebUI (WebUI.java:findWebElement:194) - Time taken to find web element: 0.0
-INFO  | 2026-03-29 17:59:17 | [TestNG-tests-1] common.keyword.WebUI (WebUI.java:takeScreenShortAndHighlight:883) - Taking screenshot
-INFO  | 2026-03-29 17:59:17 | [TestNG-tests-1] common.keyword.WebUI (WebUI.java:takeScreenShortAndHighlight:890) - Taking screenshot successful
-DEBUG | 2026-03-29 17:59:17 | [TestNG-tests-1] internal.path.CompiledPath (CompiledPath.java:evaluate:93) - Evaluating path: $['REGISTRATION_FORM_POPUP_BTN_SUBMIT']
-INFO  | 2026-03-29 17:59:17 | [TestNG-tests-1] common.keyword.WebUI (WebUI.java:click:250) - Clicking on element: //button[@id='submit']
-INFO  | 2026-03-29 17:59:17 | [TestNG-tests-2] common.keyword.WebUI (WebUI.java:click:254) - Clicked on element: //button[@id='submit']
-INFO  | 2026-03-29 17:59:17 | [TestNG-tests-2] common.keyword.WebUI (WebUI.java:takeScreenshot:866) - Taking screenshot
-INFO  | 2026-03-29 17:59:17 | [TestNG-tests-1] common.keyword.WebUI (WebUI.java:click:254) - Clicked on element: //button[@id='submit']
-INFO  | 2026-03-29 17:59:17 | [TestNG-tests-1] common.keyword.WebUI (WebUI.java:takeScreenshot:866) - Taking screenshot
-INFO  | 2026-03-29 17:59:17 | [TestNG-tests-2] common.keyword.WebUI (WebUI.java:takeScreenshot:869) - Taking screenshot successful
-INFO  | 2026-03-29 17:59:17 | [TestNG-tests-2] common.keyword.WebUI (WebUI.java:delayInSeconds:172) - Delaying in 3 seconds
-INFO  | 2026-03-29 17:59:17 | [TestNG-tests-1] common.keyword.WebUI (WebUI.java:takeScreenshot:869) - Taking screenshot successful
-INFO  | 2026-03-29 17:59:17 | [TestNG-tests-1] common.keyword.WebUI (WebUI.java:delayInSeconds:172) - Delaying in 3 seconds
-INFO  | 2026-03-29 17:59:20 | [TestNG-tests-2] common.keyword.WebUI (WebUI.java:delayInSeconds:174) - Delayed in 3 seconds
-DEBUG | 2026-03-29 17:59:20 | [TestNG-tests-2] internal.path.CompiledPath (CompiledPath.java:evaluate:93) - Evaluating path: $['TXT_SEARCH_USER']
-INFO  | 2026-03-29 17:59:20 | [TestNG-tests-2] common.keyword.WebUI (WebUI.java:findWebElement:185) - Finding web element: //input[@id='searchBox']
-INFO  | 2026-03-29 17:59:20 | [TestNG-tests-2] common.keyword.WebUI (WebUI.java:findWebElement:193) - Found web element: //input[@id='searchBox']
-INFO  | 2026-03-29 17:59:20 | [TestNG-tests-2] common.keyword.WebUI (WebUI.java:findWebElement:194) - Time taken to find web element: 0.0
-INFO  | 2026-03-29 17:59:20 | [TestNG-tests-2] common.keyword.WebUI (WebUI.java:takeScreenShortAndHighlight:883) - Taking screenshot
-INFO  | 2026-03-29 17:59:20 | [TestNG-tests-1] common.keyword.WebUI (WebUI.java:delayInSeconds:174) - Delayed in 3 seconds
-DEBUG | 2026-03-29 17:59:20 | [TestNG-tests-1] internal.path.CompiledPath (CompiledPath.java:evaluate:93) - Evaluating path: $['TXT_SEARCH_USER']
-INFO  | 2026-03-29 17:59:20 | [TestNG-tests-1] common.keyword.WebUI (WebUI.java:findWebElement:185) - Finding web element: //input[@id='searchBox']
-INFO  | 2026-03-29 17:59:20 | [TestNG-tests-1] common.keyword.WebUI (WebUI.java:findWebElement:193) - Found web element: //input[@id='searchBox']
-INFO  | 2026-03-29 17:59:20 | [TestNG-tests-1] common.keyword.WebUI (WebUI.java:findWebElement:194) - Time taken to find web element: 0.0
-INFO  | 2026-03-29 17:59:20 | [TestNG-tests-1] common.keyword.WebUI (WebUI.java:takeScreenShortAndHighlight:883) - Taking screenshot
-INFO  | 2026-03-29 17:59:20 | [TestNG-tests-2] common.keyword.WebUI (WebUI.java:takeScreenShortAndHighlight:890) - Taking screenshot successful
-DEBUG | 2026-03-29 17:59:20 | [TestNG-tests-2] internal.path.CompiledPath (CompiledPath.java:evaluate:93) - Evaluating path: $['TXT_SEARCH_USER']
-INFO  | 2026-03-29 17:59:21 | [TestNG-tests-2] common.keyword.WebUI (WebUI.java:type:238) - Sending keys to element: //input[@id='searchBox']
-INFO  | 2026-03-29 17:59:21 | [TestNG-tests-1] common.keyword.WebUI (WebUI.java:takeScreenShortAndHighlight:890) - Taking screenshot successful
-DEBUG | 2026-03-29 17:59:21 | [TestNG-tests-1] internal.path.CompiledPath (CompiledPath.java:evaluate:93) - Evaluating path: $['TXT_SEARCH_USER']
-INFO  | 2026-03-29 17:59:21 | [TestNG-tests-1] common.keyword.WebUI (WebUI.java:type:238) - Sending keys to element: //input[@id='searchBox']
-INFO  | 2026-03-29 17:59:21 | [TestNG-tests-2] common.keyword.WebUI (WebUI.java:type:241) - Sending keys to element: //input[@id='searchBox']
-INFO  | 2026-03-29 17:59:21 | [TestNG-tests-2] common.keyword.WebUI (WebUI.java:takeScreenshot:866) - Taking screenshot
-INFO  | 2026-03-29 17:59:21 | [TestNG-tests-1] common.keyword.WebUI (WebUI.java:type:241) - Sending keys to element: //input[@id='searchBox']
-INFO  | 2026-03-29 17:59:21 | [TestNG-tests-1] common.keyword.WebUI (WebUI.java:takeScreenshot:866) - Taking screenshot
-INFO  | 2026-03-29 17:59:21 | [TestNG-tests-2] common.keyword.WebUI (WebUI.java:takeScreenshot:869) - Taking screenshot successful
-DEBUG | 2026-03-29 17:59:21 | [TestNG-tests-2] internal.path.CompiledPath (CompiledPath.java:evaluate:93) - Evaluating path: $['USER_TABLE_LBL_FIRST_NAMES']
-INFO  | 2026-03-29 17:59:21 | [TestNG-tests-2] common.keyword.WebUI (WebUI.java:findWebElement:185) - Finding web element: //table//tbody//tr[td[text()='john.doe@sample.com']]/td[1]
-INFO  | 2026-03-29 17:59:21 | [TestNG-tests-2] common.keyword.WebUI (WebUI.java:findWebElement:193) - Found web element: //table//tbody//tr[td[text()='john.doe@sample.com']]/td[1]
-INFO  | 2026-03-29 17:59:21 | [TestNG-tests-2] common.keyword.WebUI (WebUI.java:findWebElement:194) - Time taken to find web element: 0.0
-INFO  | 2026-03-29 17:59:21 | [TestNG-tests-2] common.keyword.WebUI (WebUI.java:getText:296) - Getting text from element: [[ChromeDriver: chrome on windows (7d938b9c88430f2f056a07dcad2bd81c)] -> xpath: //table//tbody//tr[td[text()='john.doe@sample.com']]/td[1]]
-INFO  | 2026-03-29 17:59:21 | [TestNG-tests-2] common.keyword.WebUI (WebUI.java:getText:298) - Getting text from element: [[ChromeDriver: chrome on windows (7d938b9c88430f2f056a07dcad2bd81c)] -> xpath: //table//tbody//tr[td[text()='john.doe@sample.com']]/td[1]]. Root cause: John
-INFO  | 2026-03-29 17:59:21 | [TestNG-tests-2] common.keyword.WebUI (WebUI.java:findWebElement:185) - Finding web element: John
-INFO  | 2026-03-29 17:59:21 | [TestNG-tests-1] common.keyword.WebUI (WebUI.java:takeScreenshot:869) - Taking screenshot successful
-DEBUG | 2026-03-29 17:59:21 | [TestNG-tests-1] internal.path.CompiledPath (CompiledPath.java:evaluate:93) - Evaluating path: $['USER_TABLE_LBL_FIRST_NAMES']
-INFO  | 2026-03-29 17:59:21 | [TestNG-tests-1] common.keyword.WebUI (WebUI.java:findWebElement:185) - Finding web element: //table//tbody//tr[td[text()='john.doe@sample.com']]/td[1]
-INFO  | 2026-03-29 17:59:21 | [TestNG-tests-1] common.keyword.WebUI (WebUI.java:findWebElement:193) - Found web element: //table//tbody//tr[td[text()='john.doe@sample.com']]/td[1]
-INFO  | 2026-03-29 17:59:21 | [TestNG-tests-1] common.keyword.WebUI (WebUI.java:findWebElement:194) - Time taken to find web element: 0.0
-INFO  | 2026-03-29 17:59:21 | [TestNG-tests-1] common.keyword.WebUI (WebUI.java:getText:296) - Getting text from element: [[ChromeDriver: chrome on windows (46707409921af6f48ff46c552201263f)] -> xpath: //table//tbody//tr[td[text()='john.doe@sample.com']]/td[1]]
-INFO  | 2026-03-29 17:59:21 | [TestNG-tests-1] common.keyword.WebUI (WebUI.java:getText:298) - Getting text from element: [[ChromeDriver: chrome on windows (46707409921af6f48ff46c552201263f)] -> xpath: //table//tbody//tr[td[text()='john.doe@sample.com']]/td[1]]. Root cause: John
-INFO  | 2026-03-29 17:59:21 | [TestNG-tests-1] common.keyword.WebUI (WebUI.java:findWebElement:185) - Finding web element: John
-ERROR | 2026-03-29 17:59:52 | [TestNG-tests-2] common.keyword.WebUI (WebUI.java:findWebElement:199) - Failed to find web element: John. Root cause: Expected condition failed: waiting for presence of element located by: By.xpath: John (tried for 30 second(s) with 500 milliseconds interval)
-INFO  | 2026-03-29 17:59:52 | [TestNG-tests-2] common.keyword.WebUI (WebUI.java:takeScreenShortAndHighlight:883) - Taking screenshot
-ERROR | 2026-03-29 17:59:52 | [TestNG-tests-1] common.keyword.WebUI (WebUI.java:findWebElement:199) - Failed to find web element: John. Root cause: Expected condition failed: waiting for presence of element located by: By.xpath: John (tried for 30 second(s) with 500 milliseconds interval)
-INFO  | 2026-03-29 17:59:52 | [TestNG-tests-1] common.keyword.WebUI (WebUI.java:takeScreenShortAndHighlight:883) - Taking screenshot
-ERROR | 2026-03-29 17:59:52 | [TestNG-tests-2] common.keyword.WebUI (WebUI.java:takeScreenShortAndHighlight:895) - Failed to take screenshot: 'Cannot invoke "org.openqa.selenium.WebElement.getAttribute(String)" because "element" is null', Root cause: Cannot invoke "org.openqa.selenium.WebElement.getAttribute(String)" because "element" is null
-ERROR | 2026-03-29 17:59:52 | [TestNG-tests-1] common.keyword.WebUI (WebUI.java:takeScreenShortAndHighlight:895) - Failed to take screenshot: 'Cannot invoke "org.openqa.selenium.WebElement.getAttribute(String)" because "element" is null', Root cause: Cannot invoke "org.openqa.selenium.WebElement.getAttribute(String)" because "element" is null
-DEBUG | 2026-03-29 17:59:52 | [TestNG-tests-2] internal.path.CompiledPath (CompiledPath.java:evaluate:93) - Evaluating path: $['USER_TABLE_LBL_LAST_NAMES']
-INFO  | 2026-03-29 17:59:52 | [TestNG-tests-2] common.keyword.WebUI (WebUI.java:findWebElement:185) - Finding web element: //table//tbody//tr[td[text()='john.doe@sample.com']]/td[2]
-DEBUG | 2026-03-29 17:59:52 | [TestNG-tests-1] internal.path.CompiledPath (CompiledPath.java:evaluate:93) - Evaluating path: $['USER_TABLE_LBL_LAST_NAMES']
-INFO  | 2026-03-29 17:59:52 | [TestNG-tests-1] common.keyword.WebUI (WebUI.java:findWebElement:185) - Finding web element: //table//tbody//tr[td[text()='john.doe@sample.com']]/td[2]
-INFO  | 2026-03-29 17:59:52 | [TestNG-tests-2] common.keyword.WebUI (WebUI.java:findWebElement:193) - Found web element: //table//tbody//tr[td[text()='john.doe@sample.com']]/td[2]
-INFO  | 2026-03-29 17:59:52 | [TestNG-tests-2] common.keyword.WebUI (WebUI.java:findWebElement:194) - Time taken to find web element: 0.0
-INFO  | 2026-03-29 17:59:52 | [TestNG-tests-2] common.keyword.WebUI (WebUI.java:getText:296) - Getting text from element: [[ChromeDriver: chrome on windows (7d938b9c88430f2f056a07dcad2bd81c)] -> xpath: //table//tbody//tr[td[text()='john.doe@sample.com']]/td[2]]
-INFO  | 2026-03-29 17:59:52 | [TestNG-tests-1] common.keyword.WebUI (WebUI.java:findWebElement:193) - Found web element: //table//tbody//tr[td[text()='john.doe@sample.com']]/td[2]
-INFO  | 2026-03-29 17:59:52 | [TestNG-tests-1] common.keyword.WebUI (WebUI.java:findWebElement:194) - Time taken to find web element: 0.0
-INFO  | 2026-03-29 17:59:52 | [TestNG-tests-1] common.keyword.WebUI (WebUI.java:getText:296) - Getting text from element: [[ChromeDriver: chrome on windows (46707409921af6f48ff46c552201263f)] -> xpath: //table//tbody//tr[td[text()='john.doe@sample.com']]/td[2]]
-INFO  | 2026-03-29 17:59:52 | [TestNG-tests-1] common.keyword.WebUI (WebUI.java:getText:298) - Getting text from element: [[ChromeDriver: chrome on windows (46707409921af6f48ff46c552201263f)] -> xpath: //table//tbody//tr[td[text()='john.doe@sample.com']]/td[2]]. Root cause: Doe
-INFO  | 2026-03-29 17:59:52 | [TestNG-tests-2] common.keyword.WebUI (WebUI.java:getText:298) - Getting text from element: [[ChromeDriver: chrome on windows (7d938b9c88430f2f056a07dcad2bd81c)] -> xpath: //table//tbody//tr[td[text()='john.doe@sample.com']]/td[2]]. Root cause: Doe
-INFO  | 2026-03-29 17:59:52 | [TestNG-tests-2] common.keyword.WebUI (WebUI.java:findWebElement:185) - Finding web element: Doe
-INFO  | 2026-03-29 17:59:52 | [TestNG-tests-1] common.keyword.WebUI (WebUI.java:findWebElement:185) - Finding web element: Doe
-ERROR | 2026-03-29 18:00:22 | [TestNG-tests-2] common.keyword.WebUI (WebUI.java:findWebElement:199) - Failed to find web element: Doe. Root cause: Expected condition failed: waiting for presence of element located by: By.xpath: Doe (tried for 30 second(s) with 500 milliseconds interval)
-INFO  | 2026-03-29 18:00:22 | [TestNG-tests-2] common.keyword.WebUI (WebUI.java:takeScreenShortAndHighlight:883) - Taking screenshot
-ERROR | 2026-03-29 18:00:22 | [TestNG-tests-1] common.keyword.WebUI (WebUI.java:findWebElement:199) - Failed to find web element: Doe. Root cause: Expected condition failed: waiting for presence of element located by: By.xpath: Doe (tried for 30 second(s) with 500 milliseconds interval)
-ERROR | 2026-03-29 18:00:22 | [TestNG-tests-2] common.keyword.WebUI (WebUI.java:takeScreenShortAndHighlight:895) - Failed to take screenshot: 'Cannot invoke "org.openqa.selenium.WebElement.getAttribute(String)" because "element" is null', Root cause: Cannot invoke "org.openqa.selenium.WebElement.getAttribute(String)" because "element" is null
-INFO  | 2026-03-29 18:00:22 | [TestNG-tests-1] common.keyword.WebUI (WebUI.java:takeScreenShortAndHighlight:883) - Taking screenshot
-ERROR | 2026-03-29 18:00:22 | [TestNG-tests-1] common.keyword.WebUI (WebUI.java:takeScreenShortAndHighlight:895) - Failed to take screenshot: 'Cannot invoke "org.openqa.selenium.WebElement.getAttribute(String)" because "element" is null', Root cause: Cannot invoke "org.openqa.selenium.WebElement.getAttribute(String)" because "element" is null
-INFO  | 2026-03-29 18:00:22 | [TestNG-tests-1] testng.log4testng.Logger (Logger.java:info:112) - ================================== Tear down ===================================
-INFO  | 2026-03-29 18:00:22 | [TestNG-tests-2] testng.log4testng.Logger (Logger.java:info:112) - ================================== Tear down ===================================
-INFO  | 2026-03-29 18:00:22 | [TestNG-tests-1] testng.log4testng.Logger (Logger.java:info:112) - ================================ Start method ==================================
-INFO  | 2026-03-29 18:00:22 | [TestNG-tests-2] testng.log4testng.Logger (Logger.java:info:112) - ================================ Start method ==================================
-DEBUG | 2026-03-29 18:00:22 | [TestNG-tests-2] internal.path.CompiledPath (CompiledPath.java:evaluate:93) - Evaluating path: $['USER_TABLE_ICON_EDITS']
-INFO  | 2026-03-29 18:00:22 | [TestNG-tests-2] common.keyword.WebUI (WebUI.java:findWebElement:185) - Finding web element: //tr[td[text()='john.doe@sample.com']]//span[@title='Edit']
-DEBUG | 2026-03-29 18:00:22 | [TestNG-tests-1] internal.path.CompiledPath (CompiledPath.java:evaluate:93) - Evaluating path: $['USER_TABLE_ICON_EDITS']
-INFO  | 2026-03-29 18:00:22 | [TestNG-tests-1] common.keyword.WebUI (WebUI.java:findWebElement:185) - Finding web element: //tr[td[text()='john.doe@sample.com']]//span[@title='Edit']
-INFO  | 2026-03-29 18:00:22 | [TestNG-tests-1] common.keyword.WebUI (WebUI.java:findWebElement:193) - Found web element: //tr[td[text()='john.doe@sample.com']]//span[@title='Edit']
-INFO  | 2026-03-29 18:00:22 | [TestNG-tests-1] common.keyword.WebUI (WebUI.java:findWebElement:194) - Time taken to find web element: 0.0
-INFO  | 2026-03-29 18:00:22 | [TestNG-tests-1] common.keyword.WebUI (WebUI.java:click:262) - Clicking on element: [[ChromeDriver: chrome on windows (46707409921af6f48ff46c552201263f)] -> xpath: //tr[td[text()='john.doe@sample.com']]//span[@title='Edit']]
-INFO  | 2026-03-29 18:00:22 | [TestNG-tests-2] common.keyword.WebUI (WebUI.java:findWebElement:193) - Found web element: //tr[td[text()='john.doe@sample.com']]//span[@title='Edit']
-INFO  | 2026-03-29 18:00:22 | [TestNG-tests-2] common.keyword.WebUI (WebUI.java:findWebElement:194) - Time taken to find web element: 0.0
-INFO  | 2026-03-29 18:00:22 | [TestNG-tests-2] common.keyword.WebUI (WebUI.java:click:262) - Clicking on element: [[ChromeDriver: chrome on windows (7d938b9c88430f2f056a07dcad2bd81c)] -> xpath: //tr[td[text()='john.doe@sample.com']]//span[@title='Edit']]
-INFO  | 2026-03-29 18:00:22 | [TestNG-tests-1] common.keyword.WebUI (WebUI.java:click:264) - Clicked on element: [[ChromeDriver: chrome on windows (46707409921af6f48ff46c552201263f)] -> xpath: //tr[td[text()='john.doe@sample.com']]//span[@title='Edit']]
-DEBUG | 2026-03-29 18:00:22 | [TestNG-tests-1] internal.path.CompiledPath (CompiledPath.java:evaluate:93) - Evaluating path: $['USER_TABLE_ICON_EDITS']
-INFO  | 2026-03-29 18:00:22 | [TestNG-tests-1] common.keyword.WebUI (WebUI.java:findWebElement:185) - Finding web element: //tr[td[text()='john.doe@sample.com']]//span[@title='Edit']
-INFO  | 2026-03-29 18:00:22 | [TestNG-tests-2] common.keyword.WebUI (WebUI.java:click:264) - Clicked on element: [[ChromeDriver: chrome on windows (7d938b9c88430f2f056a07dcad2bd81c)] -> xpath: //tr[td[text()='john.doe@sample.com']]//span[@title='Edit']]
-DEBUG | 2026-03-29 18:00:22 | [TestNG-tests-2] internal.path.CompiledPath (CompiledPath.java:evaluate:93) - Evaluating path: $['USER_TABLE_ICON_EDITS']
-INFO  | 2026-03-29 18:00:22 | [TestNG-tests-2] common.keyword.WebUI (WebUI.java:findWebElement:185) - Finding web element: //tr[td[text()='john.doe@sample.com']]//span[@title='Edit']
-INFO  | 2026-03-29 18:00:22 | [TestNG-tests-1] common.keyword.WebUI (WebUI.java:findWebElement:193) - Found web element: //tr[td[text()='john.doe@sample.com']]//span[@title='Edit']
-INFO  | 2026-03-29 18:00:22 | [TestNG-tests-1] common.keyword.WebUI (WebUI.java:findWebElement:194) - Time taken to find web element: 0.0
-INFO  | 2026-03-29 18:00:22 | [TestNG-tests-1] common.keyword.WebUI (WebUI.java:takeScreenShortAndHighlight:903) - Taking screenshot
-INFO  | 2026-03-29 18:00:22 | [TestNG-tests-2] common.keyword.WebUI (WebUI.java:findWebElement:193) - Found web element: //tr[td[text()='john.doe@sample.com']]//span[@title='Edit']
-INFO  | 2026-03-29 18:00:22 | [TestNG-tests-2] common.keyword.WebUI (WebUI.java:findWebElement:194) - Time taken to find web element: 0.0
-INFO  | 2026-03-29 18:00:22 | [TestNG-tests-2] common.keyword.WebUI (WebUI.java:takeScreenShortAndHighlight:903) - Taking screenshot
-INFO  | 2026-03-29 18:00:22 | [TestNG-tests-1] common.keyword.WebUI (WebUI.java:delayInSeconds:172) - Delaying in 2 seconds
-INFO  | 2026-03-29 18:00:22 | [TestNG-tests-2] common.keyword.WebUI (WebUI.java:delayInSeconds:172) - Delaying in 2 seconds
-INFO  | 2026-03-29 18:00:24 | [TestNG-tests-1] common.keyword.WebUI (WebUI.java:delayInSeconds:174) - Delayed in 2 seconds
-INFO  | 2026-03-29 18:00:24 | [TestNG-tests-2] common.keyword.WebUI (WebUI.java:delayInSeconds:174) - Delayed in 2 seconds
-INFO  | 2026-03-29 18:00:24 | [TestNG-tests-1] common.keyword.WebUI (WebUI.java:delayInSeconds:172) - Delaying in 3 seconds
-INFO  | 2026-03-29 18:00:24 | [TestNG-tests-2] common.keyword.WebUI (WebUI.java:delayInSeconds:172) - Delaying in 3 seconds
-INFO  | 2026-03-29 18:00:27 | [TestNG-tests-1] common.keyword.WebUI (WebUI.java:delayInSeconds:174) - Delayed in 3 seconds
-INFO  | 2026-03-29 18:00:27 | [TestNG-tests-1] common.keyword.WebUI (WebUI.java:takeScreenShortAndHighlight:912) - Taking screenshot successful
-DEBUG | 2026-03-29 18:00:27 | [TestNG-tests-1] internal.path.CompiledPath (CompiledPath.java:evaluate:93) - Evaluating path: $['REGISTRATION_FORM_POPUP_TXT_FIRST_NAME']
-INFO  | 2026-03-29 18:00:27 | [TestNG-tests-1] common.keyword.WebUI (WebUI.java:findWebElement:185) - Finding web element: //form[@id='userForm']//input[@id='firstName']
-INFO  | 2026-03-29 18:00:27 | [TestNG-tests-2] common.keyword.WebUI (WebUI.java:delayInSeconds:174) - Delayed in 3 seconds
-INFO  | 2026-03-29 18:00:27 | [TestNG-tests-2] common.keyword.WebUI (WebUI.java:takeScreenShortAndHighlight:912) - Taking screenshot successful
-DEBUG | 2026-03-29 18:00:27 | [TestNG-tests-2] internal.path.CompiledPath (CompiledPath.java:evaluate:93) - Evaluating path: $['REGISTRATION_FORM_POPUP_TXT_FIRST_NAME']
-INFO  | 2026-03-29 18:00:27 | [TestNG-tests-2] common.keyword.WebUI (WebUI.java:findWebElement:185) - Finding web element: //form[@id='userForm']//input[@id='firstName']
-INFO  | 2026-03-29 18:00:27 | [TestNG-tests-1] common.keyword.WebUI (WebUI.java:findWebElement:193) - Found web element: //form[@id='userForm']//input[@id='firstName']
-INFO  | 2026-03-29 18:00:27 | [TestNG-tests-1] common.keyword.WebUI (WebUI.java:findWebElement:194) - Time taken to find web element: 0.0
-INFO  | 2026-03-29 18:00:27 | [TestNG-tests-1] common.keyword.WebUI (WebUI.java:takeScreenShortAndHighlight:883) - Taking screenshot
-INFO  | 2026-03-29 18:00:27 | [TestNG-tests-2] common.keyword.WebUI (WebUI.java:findWebElement:193) - Found web element: //form[@id='userForm']//input[@id='firstName']
-INFO  | 2026-03-29 18:00:27 | [TestNG-tests-2] common.keyword.WebUI (WebUI.java:findWebElement:194) - Time taken to find web element: 0.0
-INFO  | 2026-03-29 18:00:27 | [TestNG-tests-2] common.keyword.WebUI (WebUI.java:takeScreenShortAndHighlight:883) - Taking screenshot
-INFO  | 2026-03-29 18:00:27 | [TestNG-tests-1] common.keyword.WebUI (WebUI.java:takeScreenShortAndHighlight:890) - Taking screenshot successful
-DEBUG | 2026-03-29 18:00:27 | [TestNG-tests-1] internal.path.CompiledPath (CompiledPath.java:evaluate:93) - Evaluating path: $['REGISTRATION_FORM_POPUP_TXT_FIRST_NAME']
-INFO  | 2026-03-29 18:00:27 | [TestNG-tests-2] common.keyword.WebUI (WebUI.java:takeScreenShortAndHighlight:890) - Taking screenshot successful
-DEBUG | 2026-03-29 18:00:27 | [TestNG-tests-2] internal.path.CompiledPath (CompiledPath.java:evaluate:93) - Evaluating path: $['REGISTRATION_FORM_POPUP_TXT_FIRST_NAME']
-INFO  | 2026-03-29 18:00:27 | [TestNG-tests-1] common.keyword.WebUI (WebUI.java:type:238) - Sending keys to element: //form[@id='userForm']//input[@id='firstName']
-INFO  | 2026-03-29 18:00:27 | [TestNG-tests-2] common.keyword.WebUI (WebUI.java:type:238) - Sending keys to element: //form[@id='userForm']//input[@id='firstName']
-INFO  | 2026-03-29 18:00:27 | [TestNG-tests-1] common.keyword.WebUI (WebUI.java:type:241) - Sending keys to element: //form[@id='userForm']//input[@id='firstName']
-INFO  | 2026-03-29 18:00:27 | [TestNG-tests-1] common.keyword.WebUI (WebUI.java:takeScreenshot:866) - Taking screenshot
-INFO  | 2026-03-29 18:00:27 | [TestNG-tests-2] common.keyword.WebUI (WebUI.java:type:241) - Sending keys to element: //form[@id='userForm']//input[@id='firstName']
-INFO  | 2026-03-29 18:00:27 | [TestNG-tests-2] common.keyword.WebUI (WebUI.java:takeScreenshot:866) - Taking screenshot
-INFO  | 2026-03-29 18:00:28 | [TestNG-tests-1] common.keyword.WebUI (WebUI.java:takeScreenshot:869) - Taking screenshot successful
-DEBUG | 2026-03-29 18:00:28 | [TestNG-tests-1] internal.path.CompiledPath (CompiledPath.java:evaluate:93) - Evaluating path: $['REGISTRATION_FORM_POPUP_TXT_LAST_NAME']
-INFO  | 2026-03-29 18:00:28 | [TestNG-tests-1] common.keyword.WebUI (WebUI.java:findWebElement:185) - Finding web element: //form[@id='userForm']//input[@id='lastName']
-INFO  | 2026-03-29 18:00:28 | [TestNG-tests-1] common.keyword.WebUI (WebUI.java:findWebElement:193) - Found web element: //form[@id='userForm']//input[@id='lastName']
-INFO  | 2026-03-29 18:00:28 | [TestNG-tests-1] common.keyword.WebUI (WebUI.java:findWebElement:194) - Time taken to find web element: 0.0
-INFO  | 2026-03-29 18:00:28 | [TestNG-tests-1] common.keyword.WebUI (WebUI.java:takeScreenShortAndHighlight:883) - Taking screenshot
-INFO  | 2026-03-29 18:00:28 | [TestNG-tests-2] common.keyword.WebUI (WebUI.java:takeScreenshot:869) - Taking screenshot successful
-DEBUG | 2026-03-29 18:00:28 | [TestNG-tests-2] internal.path.CompiledPath (CompiledPath.java:evaluate:93) - Evaluating path: $['REGISTRATION_FORM_POPUP_TXT_LAST_NAME']
-INFO  | 2026-03-29 18:00:28 | [TestNG-tests-2] common.keyword.WebUI (WebUI.java:findWebElement:185) - Finding web element: //form[@id='userForm']//input[@id='lastName']
-INFO  | 2026-03-29 18:00:28 | [TestNG-tests-2] common.keyword.WebUI (WebUI.java:findWebElement:193) - Found web element: //form[@id='userForm']//input[@id='lastName']
-INFO  | 2026-03-29 18:00:28 | [TestNG-tests-2] common.keyword.WebUI (WebUI.java:findWebElement:194) - Time taken to find web element: 0.0
-INFO  | 2026-03-29 18:00:28 | [TestNG-tests-2] common.keyword.WebUI (WebUI.java:takeScreenShortAndHighlight:883) - Taking screenshot
-INFO  | 2026-03-29 18:00:28 | [TestNG-tests-1] common.keyword.WebUI (WebUI.java:takeScreenShortAndHighlight:890) - Taking screenshot successful
-DEBUG | 2026-03-29 18:00:28 | [TestNG-tests-1] internal.path.CompiledPath (CompiledPath.java:evaluate:93) - Evaluating path: $['REGISTRATION_FORM_POPUP_TXT_LAST_NAME']
-INFO  | 2026-03-29 18:00:28 | [TestNG-tests-2] common.keyword.WebUI (WebUI.java:takeScreenShortAndHighlight:890) - Taking screenshot successful
-DEBUG | 2026-03-29 18:00:28 | [TestNG-tests-2] internal.path.CompiledPath (CompiledPath.java:evaluate:93) - Evaluating path: $['REGISTRATION_FORM_POPUP_TXT_LAST_NAME']
-INFO  | 2026-03-29 18:00:28 | [TestNG-tests-1] common.keyword.WebUI (WebUI.java:type:238) - Sending keys to element: //form[@id='userForm']//input[@id='lastName']
-INFO  | 2026-03-29 18:00:28 | [TestNG-tests-2] common.keyword.WebUI (WebUI.java:type:238) - Sending keys to element: //form[@id='userForm']//input[@id='lastName']
-INFO  | 2026-03-29 18:00:28 | [TestNG-tests-1] common.keyword.WebUI (WebUI.java:type:241) - Sending keys to element: //form[@id='userForm']//input[@id='lastName']
-INFO  | 2026-03-29 18:00:28 | [TestNG-tests-1] common.keyword.WebUI (WebUI.java:takeScreenshot:866) - Taking screenshot
-INFO  | 2026-03-29 18:00:28 | [TestNG-tests-2] common.keyword.WebUI (WebUI.java:type:241) - Sending keys to element: //form[@id='userForm']//input[@id='lastName']
-INFO  | 2026-03-29 18:00:28 | [TestNG-tests-2] common.keyword.WebUI (WebUI.java:takeScreenshot:866) - Taking screenshot
-INFO  | 2026-03-29 18:00:28 | [TestNG-tests-1] common.keyword.WebUI (WebUI.java:takeScreenshot:869) - Taking screenshot successful
-DEBUG | 2026-03-29 18:00:28 | [TestNG-tests-1] internal.path.CompiledPath (CompiledPath.java:evaluate:93) - Evaluating path: $['REGISTRATION_FORM_POPUP_TXT_EMAIL']
-INFO  | 2026-03-29 18:00:28 | [TestNG-tests-1] common.keyword.WebUI (WebUI.java:findWebElement:185) - Finding web element: //form[@id='userForm']//input[@id='userEmail']
-INFO  | 2026-03-29 18:00:28 | [TestNG-tests-1] common.keyword.WebUI (WebUI.java:findWebElement:193) - Found web element: //form[@id='userForm']//input[@id='userEmail']
-INFO  | 2026-03-29 18:00:28 | [TestNG-tests-1] common.keyword.WebUI (WebUI.java:findWebElement:194) - Time taken to find web element: 0.0
-INFO  | 2026-03-29 18:00:28 | [TestNG-tests-1] common.keyword.WebUI (WebUI.java:takeScreenShortAndHighlight:883) - Taking screenshot
-INFO  | 2026-03-29 18:00:28 | [TestNG-tests-2] common.keyword.WebUI (WebUI.java:takeScreenshot:869) - Taking screenshot successful
-DEBUG | 2026-03-29 18:00:28 | [TestNG-tests-2] internal.path.CompiledPath (CompiledPath.java:evaluate:93) - Evaluating path: $['REGISTRATION_FORM_POPUP_TXT_EMAIL']
-INFO  | 2026-03-29 18:00:28 | [TestNG-tests-2] common.keyword.WebUI (WebUI.java:findWebElement:185) - Finding web element: //form[@id='userForm']//input[@id='userEmail']
-INFO  | 2026-03-29 18:00:28 | [TestNG-tests-2] common.keyword.WebUI (WebUI.java:findWebElement:193) - Found web element: //form[@id='userForm']//input[@id='userEmail']
-INFO  | 2026-03-29 18:00:28 | [TestNG-tests-2] common.keyword.WebUI (WebUI.java:findWebElement:194) - Time taken to find web element: 0.0
-INFO  | 2026-03-29 18:00:28 | [TestNG-tests-2] common.keyword.WebUI (WebUI.java:takeScreenShortAndHighlight:883) - Taking screenshot
-INFO  | 2026-03-29 18:00:28 | [TestNG-tests-1] common.keyword.WebUI (WebUI.java:takeScreenShortAndHighlight:890) - Taking screenshot successful
-DEBUG | 2026-03-29 18:00:28 | [TestNG-tests-1] internal.path.CompiledPath (CompiledPath.java:evaluate:93) - Evaluating path: $['REGISTRATION_FORM_POPUP_TXT_EMAIL']
-INFO  | 2026-03-29 18:00:28 | [TestNG-tests-1] common.keyword.WebUI (WebUI.java:type:238) - Sending keys to element: //form[@id='userForm']//input[@id='userEmail']
-INFO  | 2026-03-29 18:00:29 | [TestNG-tests-1] common.keyword.WebUI (WebUI.java:type:241) - Sending keys to element: //form[@id='userForm']//input[@id='userEmail']
-INFO  | 2026-03-29 18:00:29 | [TestNG-tests-1] common.keyword.WebUI (WebUI.java:takeScreenshot:866) - Taking screenshot
-INFO  | 2026-03-29 18:00:29 | [TestNG-tests-2] common.keyword.WebUI (WebUI.java:takeScreenShortAndHighlight:890) - Taking screenshot successful
-DEBUG | 2026-03-29 18:00:29 | [TestNG-tests-2] internal.path.CompiledPath (CompiledPath.java:evaluate:93) - Evaluating path: $['REGISTRATION_FORM_POPUP_TXT_EMAIL']
-INFO  | 2026-03-29 18:00:29 | [TestNG-tests-2] common.keyword.WebUI (WebUI.java:type:238) - Sending keys to element: //form[@id='userForm']//input[@id='userEmail']
-INFO  | 2026-03-29 18:00:29 | [TestNG-tests-1] common.keyword.WebUI (WebUI.java:takeScreenshot:869) - Taking screenshot successful
-DEBUG | 2026-03-29 18:00:29 | [TestNG-tests-1] internal.path.CompiledPath (CompiledPath.java:evaluate:93) - Evaluating path: $['REGISTRATION_FORM_POPUP_TXT_AGE']
-INFO  | 2026-03-29 18:00:29 | [TestNG-tests-1] common.keyword.WebUI (WebUI.java:findWebElement:185) - Finding web element: //form[@id='userForm']//input[@id='age']
-INFO  | 2026-03-29 18:00:29 | [TestNG-tests-1] common.keyword.WebUI (WebUI.java:findWebElement:193) - Found web element: //form[@id='userForm']//input[@id='age']
-INFO  | 2026-03-29 18:00:29 | [TestNG-tests-1] common.keyword.WebUI (WebUI.java:findWebElement:194) - Time taken to find web element: 0.0
-INFO  | 2026-03-29 18:00:29 | [TestNG-tests-1] common.keyword.WebUI (WebUI.java:takeScreenShortAndHighlight:883) - Taking screenshot
-INFO  | 2026-03-29 18:00:29 | [TestNG-tests-2] common.keyword.WebUI (WebUI.java:type:241) - Sending keys to element: //form[@id='userForm']//input[@id='userEmail']
-INFO  | 2026-03-29 18:00:29 | [TestNG-tests-2] common.keyword.WebUI (WebUI.java:takeScreenshot:866) - Taking screenshot
-INFO  | 2026-03-29 18:00:29 | [TestNG-tests-1] common.keyword.WebUI (WebUI.java:takeScreenShortAndHighlight:890) - Taking screenshot successful
-DEBUG | 2026-03-29 18:00:29 | [TestNG-tests-1] internal.path.CompiledPath (CompiledPath.java:evaluate:93) - Evaluating path: $['REGISTRATION_FORM_POPUP_TXT_AGE']
-INFO  | 2026-03-29 18:00:29 | [TestNG-tests-2] common.keyword.WebUI (WebUI.java:takeScreenshot:869) - Taking screenshot successful
-DEBUG | 2026-03-29 18:00:29 | [TestNG-tests-2] internal.path.CompiledPath (CompiledPath.java:evaluate:93) - Evaluating path: $['REGISTRATION_FORM_POPUP_TXT_AGE']
-INFO  | 2026-03-29 18:00:29 | [TestNG-tests-2] common.keyword.WebUI (WebUI.java:findWebElement:185) - Finding web element: //form[@id='userForm']//input[@id='age']
-INFO  | 2026-03-29 18:00:29 | [TestNG-tests-1] common.keyword.WebUI (WebUI.java:type:238) - Sending keys to element: //form[@id='userForm']//input[@id='age']
-INFO  | 2026-03-29 18:00:29 | [TestNG-tests-2] common.keyword.WebUI (WebUI.java:findWebElement:193) - Found web element: //form[@id='userForm']//input[@id='age']
-INFO  | 2026-03-29 18:00:29 | [TestNG-tests-2] common.keyword.WebUI (WebUI.java:findWebElement:194) - Time taken to find web element: 0.0
-INFO  | 2026-03-29 18:00:29 | [TestNG-tests-2] common.keyword.WebUI (WebUI.java:takeScreenShortAndHighlight:883) - Taking screenshot
-INFO  | 2026-03-29 18:00:29 | [TestNG-tests-1] common.keyword.WebUI (WebUI.java:type:241) - Sending keys to element: //form[@id='userForm']//input[@id='age']
-INFO  | 2026-03-29 18:00:29 | [TestNG-tests-1] common.keyword.WebUI (WebUI.java:takeScreenshot:866) - Taking screenshot
-INFO  | 2026-03-29 18:00:29 | [TestNG-tests-2] common.keyword.WebUI (WebUI.java:takeScreenShortAndHighlight:890) - Taking screenshot successful
-DEBUG | 2026-03-29 18:00:29 | [TestNG-tests-2] internal.path.CompiledPath (CompiledPath.java:evaluate:93) - Evaluating path: $['REGISTRATION_FORM_POPUP_TXT_AGE']
-INFO  | 2026-03-29 18:00:29 | [TestNG-tests-1] common.keyword.WebUI (WebUI.java:takeScreenshot:869) - Taking screenshot successful
-DEBUG | 2026-03-29 18:00:29 | [TestNG-tests-1] internal.path.CompiledPath (CompiledPath.java:evaluate:93) - Evaluating path: $['REGISTRATION_FORM_POPUP_TXT_SALARY']
-INFO  | 2026-03-29 18:00:29 | [TestNG-tests-1] common.keyword.WebUI (WebUI.java:findWebElement:185) - Finding web element: //form[@id='userForm']//input[@id='salary']
-INFO  | 2026-03-29 18:00:29 | [TestNG-tests-2] common.keyword.WebUI (WebUI.java:type:238) - Sending keys to element: //form[@id='userForm']//input[@id='age']
-INFO  | 2026-03-29 18:00:29 | [TestNG-tests-1] common.keyword.WebUI (WebUI.java:findWebElement:193) - Found web element: //form[@id='userForm']//input[@id='salary']
-INFO  | 2026-03-29 18:00:29 | [TestNG-tests-1] common.keyword.WebUI (WebUI.java:findWebElement:194) - Time taken to find web element: 0.0
-INFO  | 2026-03-29 18:00:29 | [TestNG-tests-1] common.keyword.WebUI (WebUI.java:takeScreenShortAndHighlight:883) - Taking screenshot
-INFO  | 2026-03-29 18:00:29 | [TestNG-tests-2] common.keyword.WebUI (WebUI.java:type:241) - Sending keys to element: //form[@id='userForm']//input[@id='age']
-INFO  | 2026-03-29 18:00:29 | [TestNG-tests-2] common.keyword.WebUI (WebUI.java:takeScreenshot:866) - Taking screenshot
-INFO  | 2026-03-29 18:00:29 | [TestNG-tests-1] common.keyword.WebUI (WebUI.java:takeScreenShortAndHighlight:890) - Taking screenshot successful
-DEBUG | 2026-03-29 18:00:29 | [TestNG-tests-1] internal.path.CompiledPath (CompiledPath.java:evaluate:93) - Evaluating path: $['REGISTRATION_FORM_POPUP_TXT_SALARY']
-INFO  | 2026-03-29 18:00:30 | [TestNG-tests-1] common.keyword.WebUI (WebUI.java:type:238) - Sending keys to element: //form[@id='userForm']//input[@id='salary']
-INFO  | 2026-03-29 18:00:30 | [TestNG-tests-2] common.keyword.WebUI (WebUI.java:takeScreenshot:869) - Taking screenshot successful
-DEBUG | 2026-03-29 18:00:30 | [TestNG-tests-2] internal.path.CompiledPath (CompiledPath.java:evaluate:93) - Evaluating path: $['REGISTRATION_FORM_POPUP_TXT_SALARY']
-INFO  | 2026-03-29 18:00:30 | [TestNG-tests-2] common.keyword.WebUI (WebUI.java:findWebElement:185) - Finding web element: //form[@id='userForm']//input[@id='salary']
-INFO  | 2026-03-29 18:00:30 | [TestNG-tests-2] common.keyword.WebUI (WebUI.java:findWebElement:193) - Found web element: //form[@id='userForm']//input[@id='salary']
-INFO  | 2026-03-29 18:00:30 | [TestNG-tests-2] common.keyword.WebUI (WebUI.java:findWebElement:194) - Time taken to find web element: 0.0
-INFO  | 2026-03-29 18:00:30 | [TestNG-tests-2] common.keyword.WebUI (WebUI.java:takeScreenShortAndHighlight:883) - Taking screenshot
-INFO  | 2026-03-29 18:00:30 | [TestNG-tests-1] common.keyword.WebUI (WebUI.java:type:241) - Sending keys to element: //form[@id='userForm']//input[@id='salary']
-INFO  | 2026-03-29 18:00:30 | [TestNG-tests-1] common.keyword.WebUI (WebUI.java:takeScreenshot:866) - Taking screenshot
-INFO  | 2026-03-29 18:00:30 | [TestNG-tests-2] common.keyword.WebUI (WebUI.java:takeScreenShortAndHighlight:890) - Taking screenshot successful
-DEBUG | 2026-03-29 18:00:30 | [TestNG-tests-2] internal.path.CompiledPath (CompiledPath.java:evaluate:93) - Evaluating path: $['REGISTRATION_FORM_POPUP_TXT_SALARY']
-INFO  | 2026-03-29 18:00:30 | [TestNG-tests-2] common.keyword.WebUI (WebUI.java:type:238) - Sending keys to element: //form[@id='userForm']//input[@id='salary']
-INFO  | 2026-03-29 18:00:30 | [TestNG-tests-1] common.keyword.WebUI (WebUI.java:takeScreenshot:869) - Taking screenshot successful
-DEBUG | 2026-03-29 18:00:30 | [TestNG-tests-1] internal.path.CompiledPath (CompiledPath.java:evaluate:93) - Evaluating path: $['REGISTRATION_FORM_POPUP_TXT_DEPARTMENT']
-INFO  | 2026-03-29 18:00:30 | [TestNG-tests-1] common.keyword.WebUI (WebUI.java:findWebElement:185) - Finding web element: //form[@id='userForm']//input[@id='department']
-INFO  | 2026-03-29 18:00:30 | [TestNG-tests-1] common.keyword.WebUI (WebUI.java:findWebElement:193) - Found web element: //form[@id='userForm']//input[@id='department']
-INFO  | 2026-03-29 18:00:30 | [TestNG-tests-1] common.keyword.WebUI (WebUI.java:findWebElement:194) - Time taken to find web element: 0.0
-INFO  | 2026-03-29 18:00:30 | [TestNG-tests-1] common.keyword.WebUI (WebUI.java:takeScreenShortAndHighlight:883) - Taking screenshot
-INFO  | 2026-03-29 18:00:30 | [TestNG-tests-2] common.keyword.WebUI (WebUI.java:type:241) - Sending keys to element: //form[@id='userForm']//input[@id='salary']
-INFO  | 2026-03-29 18:00:30 | [TestNG-tests-2] common.keyword.WebUI (WebUI.java:takeScreenshot:866) - Taking screenshot
-INFO  | 2026-03-29 18:00:30 | [TestNG-tests-2] common.keyword.WebUI (WebUI.java:takeScreenshot:869) - Taking screenshot successful
-DEBUG | 2026-03-29 18:00:30 | [TestNG-tests-2] internal.path.CompiledPath (CompiledPath.java:evaluate:93) - Evaluating path: $['REGISTRATION_FORM_POPUP_TXT_DEPARTMENT']
-INFO  | 2026-03-29 18:00:30 | [TestNG-tests-2] common.keyword.WebUI (WebUI.java:findWebElement:185) - Finding web element: //form[@id='userForm']//input[@id='department']
-INFO  | 2026-03-29 18:00:30 | [TestNG-tests-1] common.keyword.WebUI (WebUI.java:takeScreenShortAndHighlight:890) - Taking screenshot successful
-DEBUG | 2026-03-29 18:00:30 | [TestNG-tests-1] internal.path.CompiledPath (CompiledPath.java:evaluate:93) - Evaluating path: $['REGISTRATION_FORM_POPUP_TXT_DEPARTMENT']
-INFO  | 2026-03-29 18:00:30 | [TestNG-tests-1] common.keyword.WebUI (WebUI.java:type:238) - Sending keys to element: //form[@id='userForm']//input[@id='department']
-INFO  | 2026-03-29 18:00:30 | [TestNG-tests-2] common.keyword.WebUI (WebUI.java:findWebElement:193) - Found web element: //form[@id='userForm']//input[@id='department']
-INFO  | 2026-03-29 18:00:30 | [TestNG-tests-2] common.keyword.WebUI (WebUI.java:findWebElement:194) - Time taken to find web element: 0.0
-INFO  | 2026-03-29 18:00:30 | [TestNG-tests-2] common.keyword.WebUI (WebUI.java:takeScreenShortAndHighlight:883) - Taking screenshot
-INFO  | 2026-03-29 18:00:30 | [TestNG-tests-1] common.keyword.WebUI (WebUI.java:type:241) - Sending keys to element: //form[@id='userForm']//input[@id='department']
-INFO  | 2026-03-29 18:00:30 | [TestNG-tests-1] common.keyword.WebUI (WebUI.java:takeScreenshot:866) - Taking screenshot
-INFO  | 2026-03-29 18:00:30 | [TestNG-tests-2] common.keyword.WebUI (WebUI.java:takeScreenShortAndHighlight:890) - Taking screenshot successful
-DEBUG | 2026-03-29 18:00:30 | [TestNG-tests-2] internal.path.CompiledPath (CompiledPath.java:evaluate:93) - Evaluating path: $['REGISTRATION_FORM_POPUP_TXT_DEPARTMENT']
-INFO  | 2026-03-29 18:00:31 | [TestNG-tests-2] common.keyword.WebUI (WebUI.java:type:238) - Sending keys to element: //form[@id='userForm']//input[@id='department']
-INFO  | 2026-03-29 18:00:31 | [TestNG-tests-1] common.keyword.WebUI (WebUI.java:takeScreenshot:869) - Taking screenshot successful
-DEBUG | 2026-03-29 18:00:31 | [TestNG-tests-1] internal.path.CompiledPath (CompiledPath.java:evaluate:93) - Evaluating path: $['REGISTRATION_FORM_POPUP_BTN_SUBMIT']
-INFO  | 2026-03-29 18:00:31 | [TestNG-tests-1] common.keyword.WebUI (WebUI.java:findWebElement:185) - Finding web element: //button[@id='submit']
-INFO  | 2026-03-29 18:00:31 | [TestNG-tests-1] common.keyword.WebUI (WebUI.java:findWebElement:193) - Found web element: //button[@id='submit']
-INFO  | 2026-03-29 18:00:31 | [TestNG-tests-1] common.keyword.WebUI (WebUI.java:findWebElement:194) - Time taken to find web element: 0.0
-INFO  | 2026-03-29 18:00:31 | [TestNG-tests-1] common.keyword.WebUI (WebUI.java:takeScreenShortAndHighlight:883) - Taking screenshot
-INFO  | 2026-03-29 18:00:31 | [TestNG-tests-2] common.keyword.WebUI (WebUI.java:type:241) - Sending keys to element: //form[@id='userForm']//input[@id='department']
-INFO  | 2026-03-29 18:00:31 | [TestNG-tests-2] common.keyword.WebUI (WebUI.java:takeScreenshot:866) - Taking screenshot
-INFO  | 2026-03-29 18:00:31 | [TestNG-tests-1] common.keyword.WebUI (WebUI.java:takeScreenShortAndHighlight:890) - Taking screenshot successful
-DEBUG | 2026-03-29 18:00:31 | [TestNG-tests-1] internal.path.CompiledPath (CompiledPath.java:evaluate:93) - Evaluating path: $['REGISTRATION_FORM_POPUP_BTN_SUBMIT']
-INFO  | 2026-03-29 18:00:31 | [TestNG-tests-1] common.keyword.WebUI (WebUI.java:click:250) - Clicking on element: //button[@id='submit']
-INFO  | 2026-03-29 18:00:31 | [TestNG-tests-2] common.keyword.WebUI (WebUI.java:takeScreenshot:869) - Taking screenshot successful
-DEBUG | 2026-03-29 18:00:31 | [TestNG-tests-2] internal.path.CompiledPath (CompiledPath.java:evaluate:93) - Evaluating path: $['REGISTRATION_FORM_POPUP_BTN_SUBMIT']
-INFO  | 2026-03-29 18:00:31 | [TestNG-tests-2] common.keyword.WebUI (WebUI.java:findWebElement:185) - Finding web element: //button[@id='submit']
-INFO  | 2026-03-29 18:00:31 | [TestNG-tests-2] common.keyword.WebUI (WebUI.java:findWebElement:193) - Found web element: //button[@id='submit']
-INFO  | 2026-03-29 18:00:31 | [TestNG-tests-2] common.keyword.WebUI (WebUI.java:findWebElement:194) - Time taken to find web element: 0.0
-INFO  | 2026-03-29 18:00:31 | [TestNG-tests-2] common.keyword.WebUI (WebUI.java:takeScreenShortAndHighlight:883) - Taking screenshot
-INFO  | 2026-03-29 18:00:31 | [TestNG-tests-1] common.keyword.WebUI (WebUI.java:click:254) - Clicked on element: //button[@id='submit']
-INFO  | 2026-03-29 18:00:31 | [TestNG-tests-1] common.keyword.WebUI (WebUI.java:takeScreenshot:866) - Taking screenshot
-INFO  | 2026-03-29 18:00:31 | [TestNG-tests-2] common.keyword.WebUI (WebUI.java:takeScreenShortAndHighlight:890) - Taking screenshot successful
-INFO  | 2026-03-29 18:00:31 | [TestNG-tests-1] common.keyword.WebUI (WebUI.java:takeScreenshot:869) - Taking screenshot successful
-DEBUG | 2026-03-29 18:00:31 | [TestNG-tests-2] internal.path.CompiledPath (CompiledPath.java:evaluate:93) - Evaluating path: $['REGISTRATION_FORM_POPUP_BTN_SUBMIT']
-DEBUG | 2026-03-29 18:00:31 | [TestNG-tests-1] internal.path.CompiledPath (CompiledPath.java:evaluate:93) - Evaluating path: $['TXT_SEARCH_USER']
-INFO  | 2026-03-29 18:00:31 | [TestNG-tests-1] common.keyword.WebUI (WebUI.java:findWebElement:185) - Finding web element: //input[@id='searchBox']
-INFO  | 2026-03-29 18:00:31 | [TestNG-tests-2] common.keyword.WebUI (WebUI.java:click:250) - Clicking on element: //button[@id='submit']
-INFO  | 2026-03-29 18:00:31 | [TestNG-tests-1] common.keyword.WebUI (WebUI.java:findWebElement:193) - Found web element: //input[@id='searchBox']
-INFO  | 2026-03-29 18:00:31 | [TestNG-tests-1] common.keyword.WebUI (WebUI.java:findWebElement:194) - Time taken to find web element: 0.0
-INFO  | 2026-03-29 18:00:31 | [TestNG-tests-1] common.keyword.WebUI (WebUI.java:takeScreenShortAndHighlight:883) - Taking screenshot
-INFO  | 2026-03-29 18:00:31 | [TestNG-tests-2] common.keyword.WebUI (WebUI.java:click:254) - Clicked on element: //button[@id='submit']
-INFO  | 2026-03-29 18:00:31 | [TestNG-tests-2] common.keyword.WebUI (WebUI.java:takeScreenshot:866) - Taking screenshot
-INFO  | 2026-03-29 18:00:31 | [TestNG-tests-1] common.keyword.WebUI (WebUI.java:takeScreenShortAndHighlight:890) - Taking screenshot successful
-DEBUG | 2026-03-29 18:00:31 | [TestNG-tests-1] internal.path.CompiledPath (CompiledPath.java:evaluate:93) - Evaluating path: $['TXT_SEARCH_USER']
-INFO  | 2026-03-29 18:00:31 | [TestNG-tests-1] common.keyword.WebUI (WebUI.java:type:238) - Sending keys to element: //input[@id='searchBox']
-INFO  | 2026-03-29 18:00:31 | [TestNG-tests-2] common.keyword.WebUI (WebUI.java:takeScreenshot:869) - Taking screenshot successful
-DEBUG | 2026-03-29 18:00:31 | [TestNG-tests-2] internal.path.CompiledPath (CompiledPath.java:evaluate:93) - Evaluating path: $['TXT_SEARCH_USER']
-INFO  | 2026-03-29 18:00:31 | [TestNG-tests-2] common.keyword.WebUI (WebUI.java:findWebElement:185) - Finding web element: //input[@id='searchBox']
-INFO  | 2026-03-29 18:00:31 | [TestNG-tests-2] common.keyword.WebUI (WebUI.java:findWebElement:193) - Found web element: //input[@id='searchBox']
-INFO  | 2026-03-29 18:00:31 | [TestNG-tests-2] common.keyword.WebUI (WebUI.java:findWebElement:194) - Time taken to find web element: 0.0
-INFO  | 2026-03-29 18:00:31 | [TestNG-tests-2] common.keyword.WebUI (WebUI.java:takeScreenShortAndHighlight:883) - Taking screenshot
-INFO  | 2026-03-29 18:00:31 | [TestNG-tests-1] common.keyword.WebUI (WebUI.java:type:241) - Sending keys to element: //input[@id='searchBox']
-INFO  | 2026-03-29 18:00:31 | [TestNG-tests-1] common.keyword.WebUI (WebUI.java:takeScreenshot:866) - Taking screenshot
-INFO  | 2026-03-29 18:00:31 | [TestNG-tests-2] common.keyword.WebUI (WebUI.java:takeScreenShortAndHighlight:890) - Taking screenshot successful
-DEBUG | 2026-03-29 18:00:31 | [TestNG-tests-2] internal.path.CompiledPath (CompiledPath.java:evaluate:93) - Evaluating path: $['TXT_SEARCH_USER']
-INFO  | 2026-03-29 18:00:32 | [TestNG-tests-2] common.keyword.WebUI (WebUI.java:type:238) - Sending keys to element: //input[@id='searchBox']
-INFO  | 2026-03-29 18:00:32 | [TestNG-tests-1] common.keyword.WebUI (WebUI.java:takeScreenshot:869) - Taking screenshot successful
-DEBUG | 2026-03-29 18:00:32 | [TestNG-tests-1] internal.path.CompiledPath (CompiledPath.java:evaluate:93) - Evaluating path: $['USER_TABLE_LBL_FIRST_NAMES']
-INFO  | 2026-03-29 18:00:32 | [TestNG-tests-1] common.keyword.WebUI (WebUI.java:findWebElement:185) - Finding web element: //table//tbody//tr[td[text()='huong@gmail.com']]/td[1]
-INFO  | 2026-03-29 18:00:32 | [TestNG-tests-2] common.keyword.WebUI (WebUI.java:type:241) - Sending keys to element: //input[@id='searchBox']
-INFO  | 2026-03-29 18:00:32 | [TestNG-tests-2] common.keyword.WebUI (WebUI.java:takeScreenshot:866) - Taking screenshot
-INFO  | 2026-03-29 18:00:32 | [TestNG-tests-1] common.keyword.WebUI (WebUI.java:findWebElement:193) - Found web element: //table//tbody//tr[td[text()='huong@gmail.com']]/td[1]
-INFO  | 2026-03-29 18:00:32 | [TestNG-tests-1] common.keyword.WebUI (WebUI.java:findWebElement:194) - Time taken to find web element: 0.0
-INFO  | 2026-03-29 18:00:32 | [TestNG-tests-1] common.keyword.WebUI (WebUI.java:getText:296) - Getting text from element: [[ChromeDriver: chrome on windows (46707409921af6f48ff46c552201263f)] -> xpath: //table//tbody//tr[td[text()='huong@gmail.com']]/td[1]]
-INFO  | 2026-03-29 18:00:32 | [TestNG-tests-1] common.keyword.WebUI (WebUI.java:getText:298) - Getting text from element: [[ChromeDriver: chrome on windows (46707409921af6f48ff46c552201263f)] -> xpath: //table//tbody//tr[td[text()='huong@gmail.com']]/td[1]]. Root cause: Huong
-INFO  | 2026-03-29 18:00:32 | [TestNG-tests-1] common.keyword.WebUI (WebUI.java:findWebElement:185) - Finding web element: Huong
-INFO  | 2026-03-29 18:00:32 | [TestNG-tests-2] common.keyword.WebUI (WebUI.java:takeScreenshot:869) - Taking screenshot successful
-DEBUG | 2026-03-29 18:00:32 | [TestNG-tests-2] internal.path.CompiledPath (CompiledPath.java:evaluate:93) - Evaluating path: $['USER_TABLE_LBL_FIRST_NAMES']
-INFO  | 2026-03-29 18:00:32 | [TestNG-tests-2] common.keyword.WebUI (WebUI.java:findWebElement:185) - Finding web element: //table//tbody//tr[td[text()='huong@gmail.com']]/td[1]
-INFO  | 2026-03-29 18:00:32 | [TestNG-tests-2] common.keyword.WebUI (WebUI.java:findWebElement:193) - Found web element: //table//tbody//tr[td[text()='huong@gmail.com']]/td[1]
-INFO  | 2026-03-29 18:00:32 | [TestNG-tests-2] common.keyword.WebUI (WebUI.java:findWebElement:194) - Time taken to find web element: 0.0
-INFO  | 2026-03-29 18:00:32 | [TestNG-tests-2] common.keyword.WebUI (WebUI.java:getText:296) - Getting text from element: [[ChromeDriver: chrome on windows (7d938b9c88430f2f056a07dcad2bd81c)] -> xpath: //table//tbody//tr[td[text()='huong@gmail.com']]/td[1]]
-INFO  | 2026-03-29 18:00:32 | [TestNG-tests-2] common.keyword.WebUI (WebUI.java:getText:298) - Getting text from element: [[ChromeDriver: chrome on windows (7d938b9c88430f2f056a07dcad2bd81c)] -> xpath: //table//tbody//tr[td[text()='huong@gmail.com']]/td[1]]. Root cause: Huong
-INFO  | 2026-03-29 18:00:32 | [TestNG-tests-2] common.keyword.WebUI (WebUI.java:findWebElement:185) - Finding web element: Huong
-ERROR | 2026-03-29 18:01:02 | [TestNG-tests-1] common.keyword.WebUI (WebUI.java:findWebElement:199) - Failed to find web element: Huong. Root cause: Expected condition failed: waiting for presence of element located by: By.xpath: Huong (tried for 30 second(s) with 500 milliseconds interval)
-INFO  | 2026-03-29 18:01:02 | [TestNG-tests-1] common.keyword.WebUI (WebUI.java:takeScreenShortAndHighlight:883) - Taking screenshot
-ERROR | 2026-03-29 18:01:02 | [TestNG-tests-1] common.keyword.WebUI (WebUI.java:takeScreenShortAndHighlight:895) - Failed to take screenshot: 'Cannot invoke "org.openqa.selenium.WebElement.getAttribute(String)" because "element" is null', Root cause: Cannot invoke "org.openqa.selenium.WebElement.getAttribute(String)" because "element" is null
-DEBUG | 2026-03-29 18:01:02 | [TestNG-tests-1] internal.path.CompiledPath (CompiledPath.java:evaluate:93) - Evaluating path: $['USER_TABLE_LBL_LAST_NAMES']
-INFO  | 2026-03-29 18:01:02 | [TestNG-tests-1] common.keyword.WebUI (WebUI.java:findWebElement:185) - Finding web element: //table//tbody//tr[td[text()='huong@gmail.com']]/td[2]
-INFO  | 2026-03-29 18:01:02 | [TestNG-tests-1] common.keyword.WebUI (WebUI.java:findWebElement:193) - Found web element: //table//tbody//tr[td[text()='huong@gmail.com']]/td[2]
-INFO  | 2026-03-29 18:01:02 | [TestNG-tests-1] common.keyword.WebUI (WebUI.java:findWebElement:194) - Time taken to find web element: 0.0
-INFO  | 2026-03-29 18:01:02 | [TestNG-tests-1] common.keyword.WebUI (WebUI.java:getText:296) - Getting text from element: [[ChromeDriver: chrome on windows (46707409921af6f48ff46c552201263f)] -> xpath: //table//tbody//tr[td[text()='huong@gmail.com']]/td[2]]
-INFO  | 2026-03-29 18:01:02 | [TestNG-tests-1] common.keyword.WebUI (WebUI.java:getText:298) - Getting text from element: [[ChromeDriver: chrome on windows (46707409921af6f48ff46c552201263f)] -> xpath: //table//tbody//tr[td[text()='huong@gmail.com']]/td[2]]. Root cause: Pham
-INFO  | 2026-03-29 18:01:02 | [TestNG-tests-1] common.keyword.WebUI (WebUI.java:findWebElement:185) - Finding web element: Pham
-ERROR | 2026-03-29 18:01:02 | [TestNG-tests-2] common.keyword.WebUI (WebUI.java:findWebElement:199) - Failed to find web element: Huong. Root cause: Expected condition failed: waiting for presence of element located by: By.xpath: Huong (tried for 30 second(s) with 500 milliseconds interval)
-INFO  | 2026-03-29 18:01:02 | [TestNG-tests-2] common.keyword.WebUI (WebUI.java:takeScreenShortAndHighlight:883) - Taking screenshot
-ERROR | 2026-03-29 18:01:02 | [TestNG-tests-2] common.keyword.WebUI (WebUI.java:takeScreenShortAndHighlight:895) - Failed to take screenshot: 'Cannot invoke "org.openqa.selenium.WebElement.getAttribute(String)" because "element" is null', Root cause: Cannot invoke "org.openqa.selenium.WebElement.getAttribute(String)" because "element" is null
-DEBUG | 2026-03-29 18:01:02 | [TestNG-tests-2] internal.path.CompiledPath (CompiledPath.java:evaluate:93) - Evaluating path: $['USER_TABLE_LBL_LAST_NAMES']
-INFO  | 2026-03-29 18:01:02 | [TestNG-tests-2] common.keyword.WebUI (WebUI.java:findWebElement:185) - Finding web element: //table//tbody//tr[td[text()='huong@gmail.com']]/td[2]
-INFO  | 2026-03-29 18:01:02 | [TestNG-tests-2] common.keyword.WebUI (WebUI.java:findWebElement:193) - Found web element: //table//tbody//tr[td[text()='huong@gmail.com']]/td[2]
-INFO  | 2026-03-29 18:01:02 | [TestNG-tests-2] common.keyword.WebUI (WebUI.java:findWebElement:194) - Time taken to find web element: 0.0
-INFO  | 2026-03-29 18:01:02 | [TestNG-tests-2] common.keyword.WebUI (WebUI.java:getText:296) - Getting text from element: [[ChromeDriver: chrome on windows (7d938b9c88430f2f056a07dcad2bd81c)] -> xpath: //table//tbody//tr[td[text()='huong@gmail.com']]/td[2]]
-INFO  | 2026-03-29 18:01:02 | [TestNG-tests-2] common.keyword.WebUI (WebUI.java:getText:298) - Getting text from element: [[ChromeDriver: chrome on windows (7d938b9c88430f2f056a07dcad2bd81c)] -> xpath: //table//tbody//tr[td[text()='huong@gmail.com']]/td[2]]. Root cause: Pham
-INFO  | 2026-03-29 18:01:02 | [TestNG-tests-2] common.keyword.WebUI (WebUI.java:findWebElement:185) - Finding web element: Pham
-ERROR | 2026-03-29 18:01:32 | [TestNG-tests-1] common.keyword.WebUI (WebUI.java:findWebElement:199) - Failed to find web element: Pham. Root cause: Expected condition failed: waiting for presence of element located by: By.xpath: Pham (tried for 30 second(s) with 500 milliseconds interval)
-INFO  | 2026-03-29 18:01:32 | [TestNG-tests-1] common.keyword.WebUI (WebUI.java:takeScreenShortAndHighlight:883) - Taking screenshot
-ERROR | 2026-03-29 18:01:32 | [TestNG-tests-1] common.keyword.WebUI (WebUI.java:takeScreenShortAndHighlight:895) - Failed to take screenshot: 'Cannot invoke "org.openqa.selenium.WebElement.getAttribute(String)" because "element" is null', Root cause: Cannot invoke "org.openqa.selenium.WebElement.getAttribute(String)" because "element" is null
-INFO  | 2026-03-29 18:01:32 | [TestNG-tests-1] testng.log4testng.Logger (Logger.java:info:112) - ================================== Tear down ===================================
-INFO  | 2026-03-29 18:01:32 | [TestNG-tests-1] testng.log4testng.Logger (Logger.java:info:112) - ================================ Start method ==================================
-DEBUG | 2026-03-29 18:01:32 | [TestNG-tests-1] internal.path.CompiledPath (CompiledPath.java:evaluate:93) - Evaluating path: $['USER_TABLE_ICON_DELETES']
-INFO  | 2026-03-29 18:01:32 | [TestNG-tests-1] common.keyword.WebUI (WebUI.java:findWebElement:185) - Finding web element: //tr[td[text()='huong@gmail.com']]//span[@title='Delete']
-INFO  | 2026-03-29 18:01:32 | [TestNG-tests-1] common.keyword.WebUI (WebUI.java:findWebElement:193) - Found web element: //tr[td[text()='huong@gmail.com']]//span[@title='Delete']
-INFO  | 2026-03-29 18:01:32 | [TestNG-tests-1] common.keyword.WebUI (WebUI.java:findWebElement:194) - Time taken to find web element: 0.0
-INFO  | 2026-03-29 18:01:32 | [TestNG-tests-1] common.keyword.WebUI (WebUI.java:click:262) - Clicking on element: [[ChromeDriver: chrome on windows (46707409921af6f48ff46c552201263f)] -> xpath: //tr[td[text()='huong@gmail.com']]//span[@title='Delete']]
-INFO  | 2026-03-29 18:01:32 | [TestNG-tests-1] common.keyword.WebUI (WebUI.java:click:264) - Clicked on element: [[ChromeDriver: chrome on windows (46707409921af6f48ff46c552201263f)] -> xpath: //tr[td[text()='huong@gmail.com']]//span[@title='Delete']]
-DEBUG | 2026-03-29 18:01:32 | [TestNG-tests-1] internal.path.CompiledPath (CompiledPath.java:evaluate:93) - Evaluating path: $['USER_TABLE_ICON_DELETES']
-INFO  | 2026-03-29 18:01:32 | [TestNG-tests-1] common.keyword.WebUI (WebUI.java:findWebElement:185) - Finding web element: //tr[td[text()='huong@gmail.com']]//span[@title='Delete']
-ERROR | 2026-03-29 18:01:33 | [TestNG-tests-2] common.keyword.WebUI (WebUI.java:findWebElement:199) - Failed to find web element: Pham. Root cause: Expected condition failed: waiting for presence of element located by: By.xpath: Pham (tried for 30 second(s) with 500 milliseconds interval)
-INFO  | 2026-03-29 18:01:33 | [TestNG-tests-2] common.keyword.WebUI (WebUI.java:takeScreenShortAndHighlight:883) - Taking screenshot
-ERROR | 2026-03-29 18:01:33 | [TestNG-tests-2] common.keyword.WebUI (WebUI.java:takeScreenShortAndHighlight:895) - Failed to take screenshot: 'Cannot invoke "org.openqa.selenium.WebElement.getAttribute(String)" because "element" is null', Root cause: Cannot invoke "org.openqa.selenium.WebElement.getAttribute(String)" because "element" is null
-INFO  | 2026-03-29 18:01:33 | [TestNG-tests-2] testng.log4testng.Logger (Logger.java:info:112) - ================================== Tear down ===================================
-INFO  | 2026-03-29 18:01:33 | [TestNG-tests-2] testng.log4testng.Logger (Logger.java:info:112) - ================================ Start method ==================================
-DEBUG | 2026-03-29 18:01:33 | [TestNG-tests-2] internal.path.CompiledPath (CompiledPath.java:evaluate:93) - Evaluating path: $['USER_TABLE_ICON_DELETES']
-INFO  | 2026-03-29 18:01:33 | [TestNG-tests-2] common.keyword.WebUI (WebUI.java:findWebElement:185) - Finding web element: //tr[td[text()='huong@gmail.com']]//span[@title='Delete']
-INFO  | 2026-03-29 18:01:33 | [TestNG-tests-2] common.keyword.WebUI (WebUI.java:findWebElement:193) - Found web element: //tr[td[text()='huong@gmail.com']]//span[@title='Delete']
-INFO  | 2026-03-29 18:01:33 | [TestNG-tests-2] common.keyword.WebUI (WebUI.java:findWebElement:194) - Time taken to find web element: 0.0
-INFO  | 2026-03-29 18:01:33 | [TestNG-tests-2] common.keyword.WebUI (WebUI.java:click:262) - Clicking on element: [[ChromeDriver: chrome on windows (7d938b9c88430f2f056a07dcad2bd81c)] -> xpath: //tr[td[text()='huong@gmail.com']]//span[@title='Delete']]
-INFO  | 2026-03-29 18:01:33 | [TestNG-tests-2] common.keyword.WebUI (WebUI.java:click:264) - Clicked on element: [[ChromeDriver: chrome on windows (7d938b9c88430f2f056a07dcad2bd81c)] -> xpath: //tr[td[text()='huong@gmail.com']]//span[@title='Delete']]
-DEBUG | 2026-03-29 18:01:33 | [TestNG-tests-2] internal.path.CompiledPath (CompiledPath.java:evaluate:93) - Evaluating path: $['USER_TABLE_ICON_DELETES']
-INFO  | 2026-03-29 18:01:33 | [TestNG-tests-2] common.keyword.WebUI (WebUI.java:findWebElement:185) - Finding web element: //tr[td[text()='huong@gmail.com']]//span[@title='Delete']
-ERROR | 2026-03-29 18:02:03 | [TestNG-tests-1] common.keyword.WebUI (WebUI.java:findWebElement:199) - Failed to find web element: //tr[td[text()='huong@gmail.com']]//span[@title='Delete']. Root cause: Expected condition failed: waiting for presence of element located by: By.xpath: //tr[td[text()='huong@gmail.com']]//span[@title='Delete'] (tried for 30 second(s) with 500 milliseconds interval)
-INFO  | 2026-03-29 18:02:03 | [TestNG-tests-1] common.keyword.WebUI (WebUI.java:takeScreenShortAndHighlight:903) - Taking screenshot
-ERROR | 2026-03-29 18:02:03 | [TestNG-tests-1] common.keyword.WebUI (WebUI.java:takeScreenShortAndHighlight:917) - Failed to take screenshot: 'Cannot invoke "org.openqa.selenium.WebElement.getAttribute(String)" because "element" is null', Root cause: Cannot invoke "org.openqa.selenium.WebElement.getAttribute(String)" because "element" is null
-DEBUG | 2026-03-29 18:02:03 | [TestNG-tests-1] internal.path.CompiledPath (CompiledPath.java:evaluate:93) - Evaluating path: $['TXT_SEARCH_USER']
-INFO  | 2026-03-29 18:02:03 | [TestNG-tests-1] common.keyword.WebUI (WebUI.java:findWebElement:185) - Finding web element: //input[@id='searchBox']
-INFO  | 2026-03-29 18:02:03 | [TestNG-tests-1] common.keyword.WebUI (WebUI.java:findWebElement:193) - Found web element: //input[@id='searchBox']
-INFO  | 2026-03-29 18:02:03 | [TestNG-tests-1] common.keyword.WebUI (WebUI.java:findWebElement:194) - Time taken to find web element: 0.0
-INFO  | 2026-03-29 18:02:03 | [TestNG-tests-1] common.keyword.WebUI (WebUI.java:takeScreenShortAndHighlight:883) - Taking screenshot
-INFO  | 2026-03-29 18:02:03 | [TestNG-tests-1] common.keyword.WebUI (WebUI.java:takeScreenShortAndHighlight:890) - Taking screenshot successful
-DEBUG | 2026-03-29 18:02:03 | [TestNG-tests-1] internal.path.CompiledPath (CompiledPath.java:evaluate:93) - Evaluating path: $['TXT_SEARCH_USER']
-INFO  | 2026-03-29 18:02:03 | [TestNG-tests-1] common.keyword.WebUI (WebUI.java:type:238) - Sending keys to element: //input[@id='searchBox']
-INFO  | 2026-03-29 18:02:03 | [TestNG-tests-1] common.keyword.WebUI (WebUI.java:type:241) - Sending keys to element: //input[@id='searchBox']
-INFO  | 2026-03-29 18:02:03 | [TestNG-tests-1] common.keyword.WebUI (WebUI.java:takeScreenshot:866) - Taking screenshot
-INFO  | 2026-03-29 18:02:03 | [TestNG-tests-1] common.keyword.WebUI (WebUI.java:takeScreenshot:869) - Taking screenshot successful
-DEBUG | 2026-03-29 18:02:03 | [TestNG-tests-1] internal.path.CompiledPath (CompiledPath.java:evaluate:93) - Evaluating path: $['USER_TABLE_LBL_EMAILS']
-INFO  | 2026-03-29 18:02:03 | [TestNG-tests-1] common.keyword.WebUI (WebUI.java:findWebElement:185) - Finding web element: //table//tbody//tr[td[text()='huong@gmail.com']]
-ERROR | 2026-03-29 18:02:03 | [TestNG-tests-2] common.keyword.WebUI (WebUI.java:findWebElement:199) - Failed to find web element: //tr[td[text()='huong@gmail.com']]//span[@title='Delete']. Root cause: Expected condition failed: waiting for presence of element located by: By.xpath: //tr[td[text()='huong@gmail.com']]//span[@title='Delete'] (tried for 30 second(s) with 500 milliseconds interval)
-INFO  | 2026-03-29 18:02:03 | [TestNG-tests-2] common.keyword.WebUI (WebUI.java:takeScreenShortAndHighlight:903) - Taking screenshot
-ERROR | 2026-03-29 18:02:03 | [TestNG-tests-2] common.keyword.WebUI (WebUI.java:takeScreenShortAndHighlight:917) - Failed to take screenshot: 'Cannot invoke "org.openqa.selenium.WebElement.getAttribute(String)" because "element" is null', Root cause: Cannot invoke "org.openqa.selenium.WebElement.getAttribute(String)" because "element" is null
-DEBUG | 2026-03-29 18:02:03 | [TestNG-tests-2] internal.path.CompiledPath (CompiledPath.java:evaluate:93) - Evaluating path: $['TXT_SEARCH_USER']
-INFO  | 2026-03-29 18:02:03 | [TestNG-tests-2] common.keyword.WebUI (WebUI.java:findWebElement:185) - Finding web element: //input[@id='searchBox']
-INFO  | 2026-03-29 18:02:03 | [TestNG-tests-2] common.keyword.WebUI (WebUI.java:findWebElement:193) - Found web element: //input[@id='searchBox']
-INFO  | 2026-03-29 18:02:03 | [TestNG-tests-2] common.keyword.WebUI (WebUI.java:findWebElement:194) - Time taken to find web element: 0.0
-INFO  | 2026-03-29 18:02:03 | [TestNG-tests-2] common.keyword.WebUI (WebUI.java:takeScreenShortAndHighlight:883) - Taking screenshot
-INFO  | 2026-03-29 18:02:03 | [TestNG-tests-2] common.keyword.WebUI (WebUI.java:takeScreenShortAndHighlight:890) - Taking screenshot successful
-DEBUG | 2026-03-29 18:02:03 | [TestNG-tests-2] internal.path.CompiledPath (CompiledPath.java:evaluate:93) - Evaluating path: $['TXT_SEARCH_USER']
-INFO  | 2026-03-29 18:02:04 | [TestNG-tests-2] common.keyword.WebUI (WebUI.java:type:238) - Sending keys to element: //input[@id='searchBox']
-INFO  | 2026-03-29 18:02:04 | [TestNG-tests-2] common.keyword.WebUI (WebUI.java:type:241) - Sending keys to element: //input[@id='searchBox']
-INFO  | 2026-03-29 18:02:04 | [TestNG-tests-2] common.keyword.WebUI (WebUI.java:takeScreenshot:866) - Taking screenshot
-INFO  | 2026-03-29 18:02:04 | [TestNG-tests-2] common.keyword.WebUI (WebUI.java:takeScreenshot:869) - Taking screenshot successful
-DEBUG | 2026-03-29 18:02:04 | [TestNG-tests-2] internal.path.CompiledPath (CompiledPath.java:evaluate:93) - Evaluating path: $['USER_TABLE_LBL_EMAILS']
-INFO  | 2026-03-29 18:02:04 | [TestNG-tests-2] common.keyword.WebUI (WebUI.java:findWebElement:185) - Finding web element: //table//tbody//tr[td[text()='huong@gmail.com']]
-ERROR | 2026-03-29 18:02:33 | [TestNG-tests-1] common.keyword.WebUI (WebUI.java:findWebElement:199) - Failed to find web element: //table//tbody//tr[td[text()='huong@gmail.com']]. Root cause: Expected condition failed: waiting for presence of element located by: By.xpath: //table//tbody//tr[td[text()='huong@gmail.com']] (tried for 30 second(s) with 500 milliseconds interval)
-INFO  | 2026-03-29 18:02:33 | [TestNG-tests-1] common.keyword.WebUI (WebUI.java:verifyElementIsVisible:310) - Verifying element is visible: '//table//tbody//tr[td[text()='huong@gmail.com']]'
-ERROR | 2026-03-29 18:02:33 | [TestNG-tests-1] common.keyword.WebUI (WebUI.java:verifyElementIsVisible:318) - Failed to verify element is visible: //table//tbody//tr[td[text()='huong@gmail.com']]. Root cause: Cannot invoke "org.openqa.selenium.WebElement.isDisplayed()" because "element" is null
-INFO  | 2026-03-29 18:02:33 | [TestNG-tests-1] testng.log4testng.Logger (Logger.java:info:112) - ================================== Tear down ===================================
-INFO  | 2026-03-29 18:02:33 | [TestNG-tests-1] testng.log4testng.Logger (Logger.java:info:112) - ================================ Start method ==================================
-DEBUG | 2026-03-29 18:02:34 | [TestNG-tests-1] internal.path.CompiledPath (CompiledPath.java:evaluate:93) - Evaluating path: $['BTN_ADD']
-INFO  | 2026-03-29 18:02:34 | [TestNG-tests-1] common.keyword.WebUI (WebUI.java:findWebElement:185) - Finding web element: //button[@id='addNewRecordButton']
-INFO  | 2026-03-29 18:02:34 | [TestNG-tests-1] common.keyword.WebUI (WebUI.java:findWebElement:193) - Found web element: //button[@id='addNewRecordButton']
-INFO  | 2026-03-29 18:02:34 | [TestNG-tests-1] common.keyword.WebUI (WebUI.java:findWebElement:194) - Time taken to find web element: 0.0
-INFO  | 2026-03-29 18:02:34 | [TestNG-tests-1] common.keyword.WebUI (WebUI.java:takeScreenShortAndHighlight:883) - Taking screenshot
-INFO  | 2026-03-29 18:02:34 | [TestNG-tests-1] common.keyword.WebUI (WebUI.java:takeScreenShortAndHighlight:890) - Taking screenshot successful
-DEBUG | 2026-03-29 18:02:34 | [TestNG-tests-1] internal.path.CompiledPath (CompiledPath.java:evaluate:93) - Evaluating path: $['BTN_ADD']
-INFO  | 2026-03-29 18:02:34 | [TestNG-tests-1] common.keyword.WebUI (WebUI.java:click:250) - Clicking on element: //button[@id='addNewRecordButton']
-INFO  | 2026-03-29 18:02:34 | [TestNG-tests-1] common.keyword.WebUI (WebUI.java:click:254) - Clicked on element: //button[@id='addNewRecordButton']
-INFO  | 2026-03-29 18:02:34 | [TestNG-tests-1] common.keyword.WebUI (WebUI.java:takeScreenshot:866) - Taking screenshot
-INFO  | 2026-03-29 18:02:34 | [TestNG-tests-1] common.keyword.WebUI (WebUI.java:takeScreenshot:869) - Taking screenshot successful
-DEBUG | 2026-03-29 18:02:34 | [TestNG-tests-1] internal.path.CompiledPath (CompiledPath.java:evaluate:93) - Evaluating path: $['REGISTRATION_FORM_POPUP_TXT_FIRST_NAME']
-INFO  | 2026-03-29 18:02:34 | [TestNG-tests-1] common.keyword.WebUI (WebUI.java:findWebElement:185) - Finding web element: //form[@id='userForm']//input[@id='firstName']
-INFO  | 2026-03-29 18:02:34 | [TestNG-tests-1] common.keyword.WebUI (WebUI.java:findWebElement:193) - Found web element: //form[@id='userForm']//input[@id='firstName']
-INFO  | 2026-03-29 18:02:34 | [TestNG-tests-1] common.keyword.WebUI (WebUI.java:findWebElement:194) - Time taken to find web element: 0.0
-INFO  | 2026-03-29 18:02:34 | [TestNG-tests-1] common.keyword.WebUI (WebUI.java:takeScreenShortAndHighlight:883) - Taking screenshot
-INFO  | 2026-03-29 18:02:34 | [TestNG-tests-1] common.keyword.WebUI (WebUI.java:takeScreenShortAndHighlight:890) - Taking screenshot successful
-DEBUG | 2026-03-29 18:02:34 | [TestNG-tests-1] internal.path.CompiledPath (CompiledPath.java:evaluate:93) - Evaluating path: $['REGISTRATION_FORM_POPUP_TXT_FIRST_NAME']
-INFO  | 2026-03-29 18:02:34 | [TestNG-tests-1] common.keyword.WebUI (WebUI.java:type:238) - Sending keys to element: //form[@id='userForm']//input[@id='firstName']
-INFO  | 2026-03-29 18:02:34 | [TestNG-tests-1] common.keyword.WebUI (WebUI.java:type:241) - Sending keys to element: //form[@id='userForm']//input[@id='firstName']
-INFO  | 2026-03-29 18:02:34 | [TestNG-tests-1] common.keyword.WebUI (WebUI.java:takeScreenshot:866) - Taking screenshot
-ERROR | 2026-03-29 18:02:34 | [TestNG-tests-2] common.keyword.WebUI (WebUI.java:findWebElement:199) - Failed to find web element: //table//tbody//tr[td[text()='huong@gmail.com']]. Root cause: Expected condition failed: waiting for presence of element located by: By.xpath: //table//tbody//tr[td[text()='huong@gmail.com']] (tried for 30 second(s) with 500 milliseconds interval)
-INFO  | 2026-03-29 18:02:34 | [TestNG-tests-2] common.keyword.WebUI (WebUI.java:verifyElementIsVisible:310) - Verifying element is visible: '//table//tbody//tr[td[text()='huong@gmail.com']]'
-ERROR | 2026-03-29 18:02:34 | [TestNG-tests-2] common.keyword.WebUI (WebUI.java:verifyElementIsVisible:318) - Failed to verify element is visible: //table//tbody//tr[td[text()='huong@gmail.com']]. Root cause: Cannot invoke "org.openqa.selenium.WebElement.isDisplayed()" because "element" is null
-INFO  | 2026-03-29 18:02:34 | [TestNG-tests-2] testng.log4testng.Logger (Logger.java:info:112) - ================================== Tear down ===================================
-INFO  | 2026-03-29 18:02:34 | [TestNG-tests-2] testng.log4testng.Logger (Logger.java:info:112) - ================================ Start method ==================================
-INFO  | 2026-03-29 18:02:34 | [TestNG-tests-1] common.keyword.WebUI (WebUI.java:takeScreenshot:869) - Taking screenshot successful
-DEBUG | 2026-03-29 18:02:34 | [TestNG-tests-1] internal.path.CompiledPath (CompiledPath.java:evaluate:93) - Evaluating path: $['REGISTRATION_FORM_POPUP_TXT_LAST_NAME']
-INFO  | 2026-03-29 18:02:34 | [TestNG-tests-1] common.keyword.WebUI (WebUI.java:findWebElement:185) - Finding web element: //form[@id='userForm']//input[@id='lastName']
-DEBUG | 2026-03-29 18:02:34 | [TestNG-tests-2] internal.path.CompiledPath (CompiledPath.java:evaluate:93) - Evaluating path: $['BTN_ADD']
-INFO  | 2026-03-29 18:02:34 | [TestNG-tests-2] common.keyword.WebUI (WebUI.java:findWebElement:185) - Finding web element: //button[@id='addNewRecordButton']
-INFO  | 2026-03-29 18:02:34 | [TestNG-tests-2] common.keyword.WebUI (WebUI.java:findWebElement:193) - Found web element: //button[@id='addNewRecordButton']
-INFO  | 2026-03-29 18:02:34 | [TestNG-tests-2] common.keyword.WebUI (WebUI.java:findWebElement:194) - Time taken to find web element: 0.0
-INFO  | 2026-03-29 18:02:34 | [TestNG-tests-2] common.keyword.WebUI (WebUI.java:takeScreenShortAndHighlight:883) - Taking screenshot
-INFO  | 2026-03-29 18:02:34 | [TestNG-tests-1] common.keyword.WebUI (WebUI.java:findWebElement:193) - Found web element: //form[@id='userForm']//input[@id='lastName']
-INFO  | 2026-03-29 18:02:34 | [TestNG-tests-1] common.keyword.WebUI (WebUI.java:findWebElement:194) - Time taken to find web element: 0.0
-INFO  | 2026-03-29 18:02:34 | [TestNG-tests-1] common.keyword.WebUI (WebUI.java:takeScreenShortAndHighlight:883) - Taking screenshot
-INFO  | 2026-03-29 18:02:35 | [TestNG-tests-2] common.keyword.WebUI (WebUI.java:takeScreenShortAndHighlight:890) - Taking screenshot successful
-DEBUG | 2026-03-29 18:02:35 | [TestNG-tests-2] internal.path.CompiledPath (CompiledPath.java:evaluate:93) - Evaluating path: $['BTN_ADD']
-INFO  | 2026-03-29 18:02:35 | [TestNG-tests-2] common.keyword.WebUI (WebUI.java:click:250) - Clicking on element: //button[@id='addNewRecordButton']
-INFO  | 2026-03-29 18:02:35 | [TestNG-tests-1] common.keyword.WebUI (WebUI.java:takeScreenShortAndHighlight:890) - Taking screenshot successful
-DEBUG | 2026-03-29 18:02:35 | [TestNG-tests-1] internal.path.CompiledPath (CompiledPath.java:evaluate:93) - Evaluating path: $['REGISTRATION_FORM_POPUP_TXT_LAST_NAME']
-INFO  | 2026-03-29 18:02:35 | [TestNG-tests-1] common.keyword.WebUI (WebUI.java:type:238) - Sending keys to element: //form[@id='userForm']//input[@id='lastName']
-INFO  | 2026-03-29 18:02:35 | [TestNG-tests-2] common.keyword.WebUI (WebUI.java:click:254) - Clicked on element: //button[@id='addNewRecordButton']
-INFO  | 2026-03-29 18:02:35 | [TestNG-tests-2] common.keyword.WebUI (WebUI.java:takeScreenshot:866) - Taking screenshot
-INFO  | 2026-03-29 18:02:35 | [TestNG-tests-1] common.keyword.WebUI (WebUI.java:type:241) - Sending keys to element: //form[@id='userForm']//input[@id='lastName']
-INFO  | 2026-03-29 18:02:35 | [TestNG-tests-1] common.keyword.WebUI (WebUI.java:takeScreenshot:866) - Taking screenshot
-INFO  | 2026-03-29 18:02:35 | [TestNG-tests-2] common.keyword.WebUI (WebUI.java:takeScreenshot:869) - Taking screenshot successful
-DEBUG | 2026-03-29 18:02:35 | [TestNG-tests-2] internal.path.CompiledPath (CompiledPath.java:evaluate:93) - Evaluating path: $['REGISTRATION_FORM_POPUP_TXT_FIRST_NAME']
-INFO  | 2026-03-29 18:02:35 | [TestNG-tests-2] common.keyword.WebUI (WebUI.java:findWebElement:185) - Finding web element: //form[@id='userForm']//input[@id='firstName']
-INFO  | 2026-03-29 18:02:35 | [TestNG-tests-1] common.keyword.WebUI (WebUI.java:takeScreenshot:869) - Taking screenshot successful
-DEBUG | 2026-03-29 18:02:35 | [TestNG-tests-1] internal.path.CompiledPath (CompiledPath.java:evaluate:93) - Evaluating path: $['REGISTRATION_FORM_POPUP_TXT_EMAIL']
-INFO  | 2026-03-29 18:02:35 | [TestNG-tests-1] common.keyword.WebUI (WebUI.java:findWebElement:185) - Finding web element: //form[@id='userForm']//input[@id='userEmail']
-INFO  | 2026-03-29 18:02:35 | [TestNG-tests-1] common.keyword.WebUI (WebUI.java:findWebElement:193) - Found web element: //form[@id='userForm']//input[@id='userEmail']
-INFO  | 2026-03-29 18:02:35 | [TestNG-tests-1] common.keyword.WebUI (WebUI.java:findWebElement:194) - Time taken to find web element: 0.0
-INFO  | 2026-03-29 18:02:35 | [TestNG-tests-1] common.keyword.WebUI (WebUI.java:takeScreenShortAndHighlight:883) - Taking screenshot
-INFO  | 2026-03-29 18:02:35 | [TestNG-tests-2] common.keyword.WebUI (WebUI.java:findWebElement:193) - Found web element: //form[@id='userForm']//input[@id='firstName']
-INFO  | 2026-03-29 18:02:35 | [TestNG-tests-2] common.keyword.WebUI (WebUI.java:findWebElement:194) - Time taken to find web element: 0.0
-INFO  | 2026-03-29 18:02:35 | [TestNG-tests-2] common.keyword.WebUI (WebUI.java:takeScreenShortAndHighlight:883) - Taking screenshot
-INFO  | 2026-03-29 18:02:35 | [TestNG-tests-1] common.keyword.WebUI (WebUI.java:takeScreenShortAndHighlight:890) - Taking screenshot successful
-DEBUG | 2026-03-29 18:02:35 | [TestNG-tests-1] internal.path.CompiledPath (CompiledPath.java:evaluate:93) - Evaluating path: $['REGISTRATION_FORM_POPUP_TXT_EMAIL']
-INFO  | 2026-03-29 18:02:35 | [TestNG-tests-2] common.keyword.WebUI (WebUI.java:takeScreenShortAndHighlight:890) - Taking screenshot successful
-DEBUG | 2026-03-29 18:02:35 | [TestNG-tests-2] internal.path.CompiledPath (CompiledPath.java:evaluate:93) - Evaluating path: $['REGISTRATION_FORM_POPUP_TXT_FIRST_NAME']
-INFO  | 2026-03-29 18:02:35 | [TestNG-tests-2] common.keyword.WebUI (WebUI.java:type:238) - Sending keys to element: //form[@id='userForm']//input[@id='firstName']
-INFO  | 2026-03-29 18:02:35 | [TestNG-tests-1] common.keyword.WebUI (WebUI.java:type:238) - Sending keys to element: //form[@id='userForm']//input[@id='userEmail']
-INFO  | 2026-03-29 18:02:35 | [TestNG-tests-2] common.keyword.WebUI (WebUI.java:type:241) - Sending keys to element: //form[@id='userForm']//input[@id='firstName']
-INFO  | 2026-03-29 18:02:35 | [TestNG-tests-2] common.keyword.WebUI (WebUI.java:takeScreenshot:866) - Taking screenshot
-INFO  | 2026-03-29 18:02:36 | [TestNG-tests-1] common.keyword.WebUI (WebUI.java:type:241) - Sending keys to element: //form[@id='userForm']//input[@id='userEmail']
-INFO  | 2026-03-29 18:02:36 | [TestNG-tests-1] common.keyword.WebUI (WebUI.java:takeScreenshot:866) - Taking screenshot
-INFO  | 2026-03-29 18:02:36 | [TestNG-tests-2] common.keyword.WebUI (WebUI.java:takeScreenshot:869) - Taking screenshot successful
-DEBUG | 2026-03-29 18:02:36 | [TestNG-tests-2] internal.path.CompiledPath (CompiledPath.java:evaluate:93) - Evaluating path: $['REGISTRATION_FORM_POPUP_TXT_LAST_NAME']
-INFO  | 2026-03-29 18:02:36 | [TestNG-tests-2] common.keyword.WebUI (WebUI.java:findWebElement:185) - Finding web element: //form[@id='userForm']//input[@id='lastName']
-INFO  | 2026-03-29 18:02:36 | [TestNG-tests-2] common.keyword.WebUI (WebUI.java:findWebElement:193) - Found web element: //form[@id='userForm']//input[@id='lastName']
-INFO  | 2026-03-29 18:02:36 | [TestNG-tests-2] common.keyword.WebUI (WebUI.java:findWebElement:194) - Time taken to find web element: 0.0
-INFO  | 2026-03-29 18:02:36 | [TestNG-tests-2] common.keyword.WebUI (WebUI.java:takeScreenShortAndHighlight:883) - Taking screenshot
-INFO  | 2026-03-29 18:02:36 | [TestNG-tests-1] common.keyword.WebUI (WebUI.java:takeScreenshot:869) - Taking screenshot successful
-DEBUG | 2026-03-29 18:02:36 | [TestNG-tests-1] internal.path.CompiledPath (CompiledPath.java:evaluate:93) - Evaluating path: $['REGISTRATION_FORM_POPUP_TXT_AGE']
-INFO  | 2026-03-29 18:02:36 | [TestNG-tests-1] common.keyword.WebUI (WebUI.java:findWebElement:185) - Finding web element: //form[@id='userForm']//input[@id='age']
-INFO  | 2026-03-29 18:02:36 | [TestNG-tests-1] common.keyword.WebUI (WebUI.java:findWebElement:193) - Found web element: //form[@id='userForm']//input[@id='age']
-INFO  | 2026-03-29 18:02:36 | [TestNG-tests-1] common.keyword.WebUI (WebUI.java:findWebElement:194) - Time taken to find web element: 0.0
-INFO  | 2026-03-29 18:02:36 | [TestNG-tests-1] common.keyword.WebUI (WebUI.java:takeScreenShortAndHighlight:883) - Taking screenshot
-INFO  | 2026-03-29 18:02:36 | [TestNG-tests-1] common.keyword.WebUI (WebUI.java:takeScreenShortAndHighlight:890) - Taking screenshot successful
-INFO  | 2026-03-29 18:02:36 | [TestNG-tests-2] common.keyword.WebUI (WebUI.java:takeScreenShortAndHighlight:890) - Taking screenshot successful
-DEBUG | 2026-03-29 18:02:36 | [TestNG-tests-1] internal.path.CompiledPath (CompiledPath.java:evaluate:93) - Evaluating path: $['REGISTRATION_FORM_POPUP_TXT_AGE']
-DEBUG | 2026-03-29 18:02:36 | [TestNG-tests-2] internal.path.CompiledPath (CompiledPath.java:evaluate:93) - Evaluating path: $['REGISTRATION_FORM_POPUP_TXT_LAST_NAME']
-INFO  | 2026-03-29 18:02:36 | [TestNG-tests-2] common.keyword.WebUI (WebUI.java:type:238) - Sending keys to element: //form[@id='userForm']//input[@id='lastName']
-INFO  | 2026-03-29 18:02:36 | [TestNG-tests-1] common.keyword.WebUI (WebUI.java:type:238) - Sending keys to element: //form[@id='userForm']//input[@id='age']
-INFO  | 2026-03-29 18:02:36 | [TestNG-tests-2] common.keyword.WebUI (WebUI.java:type:241) - Sending keys to element: //form[@id='userForm']//input[@id='lastName']
-INFO  | 2026-03-29 18:02:36 | [TestNG-tests-2] common.keyword.WebUI (WebUI.java:takeScreenshot:866) - Taking screenshot
-INFO  | 2026-03-29 18:02:36 | [TestNG-tests-1] common.keyword.WebUI (WebUI.java:type:241) - Sending keys to element: //form[@id='userForm']//input[@id='age']
-INFO  | 2026-03-29 18:02:36 | [TestNG-tests-1] common.keyword.WebUI (WebUI.java:takeScreenshot:866) - Taking screenshot
-INFO  | 2026-03-29 18:02:36 | [TestNG-tests-2] common.keyword.WebUI (WebUI.java:takeScreenshot:869) - Taking screenshot successful
-DEBUG | 2026-03-29 18:02:36 | [TestNG-tests-2] internal.path.CompiledPath (CompiledPath.java:evaluate:93) - Evaluating path: $['REGISTRATION_FORM_POPUP_TXT_EMAIL']
-INFO  | 2026-03-29 18:02:36 | [TestNG-tests-2] common.keyword.WebUI (WebUI.java:findWebElement:185) - Finding web element: //form[@id='userForm']//input[@id='userEmail']
-INFO  | 2026-03-29 18:02:36 | [TestNG-tests-1] common.keyword.WebUI (WebUI.java:takeScreenshot:869) - Taking screenshot successful
-DEBUG | 2026-03-29 18:02:36 | [TestNG-tests-1] internal.path.CompiledPath (CompiledPath.java:evaluate:93) - Evaluating path: $['REGISTRATION_FORM_POPUP_TXT_SALARY']
-INFO  | 2026-03-29 18:02:36 | [TestNG-tests-1] common.keyword.WebUI (WebUI.java:findWebElement:185) - Finding web element: //form[@id='userForm']//input[@id='salary']
-INFO  | 2026-03-29 18:02:36 | [TestNG-tests-1] common.keyword.WebUI (WebUI.java:findWebElement:193) - Found web element: //form[@id='userForm']//input[@id='salary']
-INFO  | 2026-03-29 18:02:36 | [TestNG-tests-1] common.keyword.WebUI (WebUI.java:findWebElement:194) - Time taken to find web element: 0.0
-INFO  | 2026-03-29 18:02:36 | [TestNG-tests-1] common.keyword.WebUI (WebUI.java:takeScreenShortAndHighlight:883) - Taking screenshot
-INFO  | 2026-03-29 18:02:36 | [TestNG-tests-2] common.keyword.WebUI (WebUI.java:findWebElement:193) - Found web element: //form[@id='userForm']//input[@id='userEmail']
-INFO  | 2026-03-29 18:02:36 | [TestNG-tests-2] common.keyword.WebUI (WebUI.java:findWebElement:194) - Time taken to find web element: 0.0
-INFO  | 2026-03-29 18:02:36 | [TestNG-tests-2] common.keyword.WebUI (WebUI.java:takeScreenShortAndHighlight:883) - Taking screenshot
-INFO  | 2026-03-29 18:02:36 | [TestNG-tests-2] common.keyword.WebUI (WebUI.java:takeScreenShortAndHighlight:890) - Taking screenshot successful
-INFO  | 2026-03-29 18:02:36 | [TestNG-tests-1] common.keyword.WebUI (WebUI.java:takeScreenShortAndHighlight:890) - Taking screenshot successful
-DEBUG | 2026-03-29 18:02:36 | [TestNG-tests-2] internal.path.CompiledPath (CompiledPath.java:evaluate:93) - Evaluating path: $['REGISTRATION_FORM_POPUP_TXT_EMAIL']
-DEBUG | 2026-03-29 18:02:36 | [TestNG-tests-1] internal.path.CompiledPath (CompiledPath.java:evaluate:93) - Evaluating path: $['REGISTRATION_FORM_POPUP_TXT_SALARY']
-INFO  | 2026-03-29 18:02:36 | [TestNG-tests-2] common.keyword.WebUI (WebUI.java:type:238) - Sending keys to element: //form[@id='userForm']//input[@id='userEmail']
-INFO  | 2026-03-29 18:02:36 | [TestNG-tests-1] common.keyword.WebUI (WebUI.java:type:238) - Sending keys to element: //form[@id='userForm']//input[@id='salary']
-INFO  | 2026-03-29 18:02:37 | [TestNG-tests-1] common.keyword.WebUI (WebUI.java:type:241) - Sending keys to element: //form[@id='userForm']//input[@id='salary']
-INFO  | 2026-03-29 18:02:37 | [TestNG-tests-1] common.keyword.WebUI (WebUI.java:takeScreenshot:866) - Taking screenshot
-INFO  | 2026-03-29 18:02:37 | [TestNG-tests-2] common.keyword.WebUI (WebUI.java:type:241) - Sending keys to element: //form[@id='userForm']//input[@id='userEmail']
-INFO  | 2026-03-29 18:02:37 | [TestNG-tests-2] common.keyword.WebUI (WebUI.java:takeScreenshot:866) - Taking screenshot
-INFO  | 2026-03-29 18:02:37 | [TestNG-tests-1] common.keyword.WebUI (WebUI.java:takeScreenshot:869) - Taking screenshot successful
-DEBUG | 2026-03-29 18:02:37 | [TestNG-tests-1] internal.path.CompiledPath (CompiledPath.java:evaluate:93) - Evaluating path: $['REGISTRATION_FORM_POPUP_TXT_DEPARTMENT']
-INFO  | 2026-03-29 18:02:37 | [TestNG-tests-1] common.keyword.WebUI (WebUI.java:findWebElement:185) - Finding web element: //form[@id='userForm']//input[@id='department']
-INFO  | 2026-03-29 18:02:37 | [TestNG-tests-1] common.keyword.WebUI (WebUI.java:findWebElement:193) - Found web element: //form[@id='userForm']//input[@id='department']
-INFO  | 2026-03-29 18:02:37 | [TestNG-tests-1] common.keyword.WebUI (WebUI.java:findWebElement:194) - Time taken to find web element: 0.0
-INFO  | 2026-03-29 18:02:37 | [TestNG-tests-2] common.keyword.WebUI (WebUI.java:takeScreenshot:869) - Taking screenshot successful
-INFO  | 2026-03-29 18:02:37 | [TestNG-tests-1] common.keyword.WebUI (WebUI.java:takeScreenShortAndHighlight:883) - Taking screenshot
-DEBUG | 2026-03-29 18:02:37 | [TestNG-tests-2] internal.path.CompiledPath (CompiledPath.java:evaluate:93) - Evaluating path: $['REGISTRATION_FORM_POPUP_TXT_AGE']
-INFO  | 2026-03-29 18:02:37 | [TestNG-tests-2] common.keyword.WebUI (WebUI.java:findWebElement:185) - Finding web element: //form[@id='userForm']//input[@id='age']
-INFO  | 2026-03-29 18:02:37 | [TestNG-tests-2] common.keyword.WebUI (WebUI.java:findWebElement:193) - Found web element: //form[@id='userForm']//input[@id='age']
-INFO  | 2026-03-29 18:02:37 | [TestNG-tests-2] common.keyword.WebUI (WebUI.java:findWebElement:194) - Time taken to find web element: 0.0
-INFO  | 2026-03-29 18:02:37 | [TestNG-tests-2] common.keyword.WebUI (WebUI.java:takeScreenShortAndHighlight:883) - Taking screenshot
-INFO  | 2026-03-29 18:02:37 | [TestNG-tests-1] common.keyword.WebUI (WebUI.java:takeScreenShortAndHighlight:890) - Taking screenshot successful
-DEBUG | 2026-03-29 18:02:37 | [TestNG-tests-1] internal.path.CompiledPath (CompiledPath.java:evaluate:93) - Evaluating path: $['REGISTRATION_FORM_POPUP_TXT_DEPARTMENT']
-INFO  | 2026-03-29 18:02:37 | [TestNG-tests-1] common.keyword.WebUI (WebUI.java:type:238) - Sending keys to element: //form[@id='userForm']//input[@id='department']
-INFO  | 2026-03-29 18:02:37 | [TestNG-tests-2] common.keyword.WebUI (WebUI.java:takeScreenShortAndHighlight:890) - Taking screenshot successful
-DEBUG | 2026-03-29 18:02:37 | [TestNG-tests-2] internal.path.CompiledPath (CompiledPath.java:evaluate:93) - Evaluating path: $['REGISTRATION_FORM_POPUP_TXT_AGE']
-INFO  | 2026-03-29 18:02:37 | [TestNG-tests-2] common.keyword.WebUI (WebUI.java:type:238) - Sending keys to element: //form[@id='userForm']//input[@id='age']
-INFO  | 2026-03-29 18:02:37 | [TestNG-tests-1] common.keyword.WebUI (WebUI.java:type:241) - Sending keys to element: //form[@id='userForm']//input[@id='department']
-INFO  | 2026-03-29 18:02:37 | [TestNG-tests-1] common.keyword.WebUI (WebUI.java:takeScreenshot:866) - Taking screenshot
-INFO  | 2026-03-29 18:02:37 | [TestNG-tests-2] common.keyword.WebUI (WebUI.java:type:241) - Sending keys to element: //form[@id='userForm']//input[@id='age']
-INFO  | 2026-03-29 18:02:37 | [TestNG-tests-2] common.keyword.WebUI (WebUI.java:takeScreenshot:866) - Taking screenshot
-INFO  | 2026-03-29 18:02:37 | [TestNG-tests-1] common.keyword.WebUI (WebUI.java:takeScreenshot:869) - Taking screenshot successful
-DEBUG | 2026-03-29 18:02:37 | [TestNG-tests-1] internal.path.CompiledPath (CompiledPath.java:evaluate:93) - Evaluating path: $['REGISTRATION_FORM_POPUP_BTN_SUBMIT']
-INFO  | 2026-03-29 18:02:37 | [TestNG-tests-1] common.keyword.WebUI (WebUI.java:findWebElement:185) - Finding web element: //button[@id='submit']
-INFO  | 2026-03-29 18:02:37 | [TestNG-tests-1] common.keyword.WebUI (WebUI.java:findWebElement:193) - Found web element: //button[@id='submit']
-INFO  | 2026-03-29 18:02:37 | [TestNG-tests-1] common.keyword.WebUI (WebUI.java:findWebElement:194) - Time taken to find web element: 0.0
-INFO  | 2026-03-29 18:02:37 | [TestNG-tests-1] common.keyword.WebUI (WebUI.java:takeScreenShortAndHighlight:883) - Taking screenshot
-INFO  | 2026-03-29 18:02:37 | [TestNG-tests-2] common.keyword.WebUI (WebUI.java:takeScreenshot:869) - Taking screenshot successful
-DEBUG | 2026-03-29 18:02:37 | [TestNG-tests-2] internal.path.CompiledPath (CompiledPath.java:evaluate:93) - Evaluating path: $['REGISTRATION_FORM_POPUP_TXT_SALARY']
-INFO  | 2026-03-29 18:02:37 | [TestNG-tests-2] common.keyword.WebUI (WebUI.java:findWebElement:185) - Finding web element: //form[@id='userForm']//input[@id='salary']
-INFO  | 2026-03-29 18:02:37 | [TestNG-tests-2] common.keyword.WebUI (WebUI.java:findWebElement:193) - Found web element: //form[@id='userForm']//input[@id='salary']
-INFO  | 2026-03-29 18:02:37 | [TestNG-tests-2] common.keyword.WebUI (WebUI.java:findWebElement:194) - Time taken to find web element: 0.0
-INFO  | 2026-03-29 18:02:37 | [TestNG-tests-2] common.keyword.WebUI (WebUI.java:takeScreenShortAndHighlight:883) - Taking screenshot
-INFO  | 2026-03-29 18:02:38 | [TestNG-tests-1] common.keyword.WebUI (WebUI.java:takeScreenShortAndHighlight:890) - Taking screenshot successful
-DEBUG | 2026-03-29 18:02:38 | [TestNG-tests-1] internal.path.CompiledPath (CompiledPath.java:evaluate:93) - Evaluating path: $['REGISTRATION_FORM_POPUP_BTN_SUBMIT']
-INFO  | 2026-03-29 18:02:38 | [TestNG-tests-1] common.keyword.WebUI (WebUI.java:click:250) - Clicking on element: //button[@id='submit']
-INFO  | 2026-03-29 18:02:38 | [TestNG-tests-2] common.keyword.WebUI (WebUI.java:takeScreenShortAndHighlight:890) - Taking screenshot successful
-DEBUG | 2026-03-29 18:02:38 | [TestNG-tests-2] internal.path.CompiledPath (CompiledPath.java:evaluate:93) - Evaluating path: $['REGISTRATION_FORM_POPUP_TXT_SALARY']
-INFO  | 2026-03-29 18:02:38 | [TestNG-tests-2] common.keyword.WebUI (WebUI.java:type:238) - Sending keys to element: //form[@id='userForm']//input[@id='salary']
-INFO  | 2026-03-29 18:02:38 | [TestNG-tests-1] common.keyword.WebUI (WebUI.java:click:254) - Clicked on element: //button[@id='submit']
-INFO  | 2026-03-29 18:02:38 | [TestNG-tests-1] common.keyword.WebUI (WebUI.java:takeScreenshot:866) - Taking screenshot
-INFO  | 2026-03-29 18:02:38 | [TestNG-tests-2] common.keyword.WebUI (WebUI.java:type:241) - Sending keys to element: //form[@id='userForm']//input[@id='salary']
-INFO  | 2026-03-29 18:02:38 | [TestNG-tests-2] common.keyword.WebUI (WebUI.java:takeScreenshot:866) - Taking screenshot
-INFO  | 2026-03-29 18:02:38 | [TestNG-tests-1] common.keyword.WebUI (WebUI.java:takeScreenshot:869) - Taking screenshot successful
-INFO  | 2026-03-29 18:02:38 | [TestNG-tests-1] common.keyword.WebUI (WebUI.java:delayInSeconds:172) - Delaying in 3 seconds
-INFO  | 2026-03-29 18:02:38 | [TestNG-tests-2] common.keyword.WebUI (WebUI.java:takeScreenshot:869) - Taking screenshot successful
-DEBUG | 2026-03-29 18:02:38 | [TestNG-tests-2] internal.path.CompiledPath (CompiledPath.java:evaluate:93) - Evaluating path: $['REGISTRATION_FORM_POPUP_TXT_DEPARTMENT']
-INFO  | 2026-03-29 18:02:38 | [TestNG-tests-2] common.keyword.WebUI (WebUI.java:findWebElement:185) - Finding web element: //form[@id='userForm']//input[@id='department']
-INFO  | 2026-03-29 18:02:38 | [TestNG-tests-2] common.keyword.WebUI (WebUI.java:findWebElement:193) - Found web element: //form[@id='userForm']//input[@id='department']
-INFO  | 2026-03-29 18:02:38 | [TestNG-tests-2] common.keyword.WebUI (WebUI.java:findWebElement:194) - Time taken to find web element: 0.0
-INFO  | 2026-03-29 18:02:38 | [TestNG-tests-2] common.keyword.WebUI (WebUI.java:takeScreenShortAndHighlight:883) - Taking screenshot
-INFO  | 2026-03-29 18:02:38 | [TestNG-tests-2] common.keyword.WebUI (WebUI.java:takeScreenShortAndHighlight:890) - Taking screenshot successful
-DEBUG | 2026-03-29 18:02:38 | [TestNG-tests-2] internal.path.CompiledPath (CompiledPath.java:evaluate:93) - Evaluating path: $['REGISTRATION_FORM_POPUP_TXT_DEPARTMENT']
-INFO  | 2026-03-29 18:02:38 | [TestNG-tests-2] common.keyword.WebUI (WebUI.java:type:238) - Sending keys to element: //form[@id='userForm']//input[@id='department']
-INFO  | 2026-03-29 18:02:38 | [TestNG-tests-2] common.keyword.WebUI (WebUI.java:type:241) - Sending keys to element: //form[@id='userForm']//input[@id='department']
-INFO  | 2026-03-29 18:02:38 | [TestNG-tests-2] common.keyword.WebUI (WebUI.java:takeScreenshot:866) - Taking screenshot
-INFO  | 2026-03-29 18:02:39 | [TestNG-tests-2] common.keyword.WebUI (WebUI.java:takeScreenshot:869) - Taking screenshot successful
-DEBUG | 2026-03-29 18:02:39 | [TestNG-tests-2] internal.path.CompiledPath (CompiledPath.java:evaluate:93) - Evaluating path: $['REGISTRATION_FORM_POPUP_BTN_SUBMIT']
-INFO  | 2026-03-29 18:02:39 | [TestNG-tests-2] common.keyword.WebUI (WebUI.java:findWebElement:185) - Finding web element: //button[@id='submit']
-INFO  | 2026-03-29 18:02:39 | [TestNG-tests-2] common.keyword.WebUI (WebUI.java:findWebElement:193) - Found web element: //button[@id='submit']
-INFO  | 2026-03-29 18:02:39 | [TestNG-tests-2] common.keyword.WebUI (WebUI.java:findWebElement:194) - Time taken to find web element: 0.0
-INFO  | 2026-03-29 18:02:39 | [TestNG-tests-2] common.keyword.WebUI (WebUI.java:takeScreenShortAndHighlight:883) - Taking screenshot
-INFO  | 2026-03-29 18:02:39 | [TestNG-tests-2] common.keyword.WebUI (WebUI.java:takeScreenShortAndHighlight:890) - Taking screenshot successful
-DEBUG | 2026-03-29 18:02:39 | [TestNG-tests-2] internal.path.CompiledPath (CompiledPath.java:evaluate:93) - Evaluating path: $['REGISTRATION_FORM_POPUP_BTN_SUBMIT']
-INFO  | 2026-03-29 18:02:39 | [TestNG-tests-2] common.keyword.WebUI (WebUI.java:click:250) - Clicking on element: //button[@id='submit']
-INFO  | 2026-03-29 18:02:39 | [TestNG-tests-2] common.keyword.WebUI (WebUI.java:click:254) - Clicked on element: //button[@id='submit']
-INFO  | 2026-03-29 18:02:39 | [TestNG-tests-2] common.keyword.WebUI (WebUI.java:takeScreenshot:866) - Taking screenshot
-INFO  | 2026-03-29 18:02:39 | [TestNG-tests-2] common.keyword.WebUI (WebUI.java:takeScreenshot:869) - Taking screenshot successful
-INFO  | 2026-03-29 18:02:39 | [TestNG-tests-2] common.keyword.WebUI (WebUI.java:delayInSeconds:172) - Delaying in 3 seconds
-INFO  | 2026-03-29 18:02:41 | [TestNG-tests-1] common.keyword.WebUI (WebUI.java:delayInSeconds:174) - Delayed in 3 seconds
-DEBUG | 2026-03-29 18:02:41 | [TestNG-tests-1] internal.path.CompiledPath (CompiledPath.java:evaluate:93) - Evaluating path: $['TXT_SEARCH_USER']
-INFO  | 2026-03-29 18:02:41 | [TestNG-tests-1] common.keyword.WebUI (WebUI.java:findWebElement:185) - Finding web element: //input[@id='searchBox']
-INFO  | 2026-03-29 18:02:41 | [TestNG-tests-1] common.keyword.WebUI (WebUI.java:findWebElement:193) - Found web element: //input[@id='searchBox']
-INFO  | 2026-03-29 18:02:41 | [TestNG-tests-1] common.keyword.WebUI (WebUI.java:findWebElement:194) - Time taken to find web element: 0.0
-INFO  | 2026-03-29 18:02:41 | [TestNG-tests-1] common.keyword.WebUI (WebUI.java:takeScreenShortAndHighlight:883) - Taking screenshot
-INFO  | 2026-03-29 18:02:41 | [TestNG-tests-1] common.keyword.WebUI (WebUI.java:takeScreenShortAndHighlight:890) - Taking screenshot successful
-DEBUG | 2026-03-29 18:02:41 | [TestNG-tests-1] internal.path.CompiledPath (CompiledPath.java:evaluate:93) - Evaluating path: $['TXT_SEARCH_USER']
-INFO  | 2026-03-29 18:02:41 | [TestNG-tests-1] common.keyword.WebUI (WebUI.java:type:238) - Sending keys to element: //input[@id='searchBox']
-INFO  | 2026-03-29 18:02:42 | [TestNG-tests-1] common.keyword.WebUI (WebUI.java:type:241) - Sending keys to element: //input[@id='searchBox']
-INFO  | 2026-03-29 18:02:42 | [TestNG-tests-1] common.keyword.WebUI (WebUI.java:takeScreenshot:866) - Taking screenshot
-INFO  | 2026-03-29 18:02:42 | [TestNG-tests-1] common.keyword.WebUI (WebUI.java:takeScreenshot:869) - Taking screenshot successful
-INFO  | 2026-03-29 18:02:42 | [TestNG-tests-1] testng.log4testng.Logger (Logger.java:info:112) - ================================== Tear down ===================================
-INFO  | 2026-03-29 18:02:42 | [TestNG-tests-1] common.keyword.WebUI (WebUI.java:closeBrowser:86) - Closing browser
-INFO  | 2026-03-29 18:02:42 | [TestNG-tests-2] common.keyword.WebUI (WebUI.java:delayInSeconds:174) - Delayed in 3 seconds
-DEBUG | 2026-03-29 18:02:42 | [TestNG-tests-2] internal.path.CompiledPath (CompiledPath.java:evaluate:93) - Evaluating path: $['TXT_SEARCH_USER']
-INFO  | 2026-03-29 18:02:42 | [TestNG-tests-2] common.keyword.WebUI (WebUI.java:findWebElement:185) - Finding web element: //input[@id='searchBox']
-INFO  | 2026-03-29 18:02:42 | [TestNG-tests-2] common.keyword.WebUI (WebUI.java:findWebElement:193) - Found web element: //input[@id='searchBox']
-INFO  | 2026-03-29 18:02:42 | [TestNG-tests-2] common.keyword.WebUI (WebUI.java:findWebElement:194) - Time taken to find web element: 0.0
-INFO  | 2026-03-29 18:02:42 | [TestNG-tests-2] common.keyword.WebUI (WebUI.java:takeScreenShortAndHighlight:883) - Taking screenshot
-INFO  | 2026-03-29 18:02:42 | [TestNG-tests-2] common.keyword.WebUI (WebUI.java:takeScreenShortAndHighlight:890) - Taking screenshot successful
-DEBUG | 2026-03-29 18:02:42 | [TestNG-tests-2] internal.path.CompiledPath (CompiledPath.java:evaluate:93) - Evaluating path: $['TXT_SEARCH_USER']
-INFO  | 2026-03-29 18:02:42 | [TestNG-tests-2] common.keyword.WebUI (WebUI.java:type:238) - Sending keys to element: //input[@id='searchBox']
-INFO  | 2026-03-29 18:02:42 | [TestNG-tests-1] common.keyword.WebUI (WebUI.java:closeBrowser:88) - Closed browser
-INFO  | 2026-03-29 18:02:43 | [TestNG-tests-2] common.keyword.WebUI (WebUI.java:type:241) - Sending keys to element: //input[@id='searchBox']
-INFO  | 2026-03-29 18:02:43 | [TestNG-tests-2] common.keyword.WebUI (WebUI.java:takeScreenshot:866) - Taking screenshot
-INFO  | 2026-03-29 18:02:43 | [TestNG-tests-2] common.keyword.WebUI (WebUI.java:takeScreenshot:869) - Taking screenshot successful
-INFO  | 2026-03-29 18:02:43 | [TestNG-tests-2] testng.log4testng.Logger (Logger.java:info:112) - ================================== Tear down ===================================
-INFO  | 2026-03-29 18:02:43 | [TestNG-tests-2] common.keyword.WebUI (WebUI.java:closeBrowser:86) - Closing browser
-INFO  | 2026-03-29 18:02:43 | [TestNG-tests-2] common.keyword.WebUI (WebUI.java:closeBrowser:88) - Closed browser
+INFO  | 2026-03-31 22:04:15 | [TestNG-tests-2] exercise.runner.TestRunner (TestRunner.java:setUpTestNG:29) - =====================Before Suite=====================
+INFO  | 2026-03-31 22:04:15 | [TestNG-tests-1] exercise.runner.TestRunner (TestRunner.java:setUpTestNG:29) - =====================Before Suite=====================
+INFO  | 2026-03-31 22:04:15 | [TestNG-tests-1] common.helper.FileHelper (FileHelper.java:deleteFolder:21) - Deleting folder: C:\Users\NGHIA\OneDrive\Documents\AutoRelearn\Automation_Testing\target\allure-results
+INFO  | 2026-03-31 22:04:15 | [TestNG-tests-2] common.helper.FileHelper (FileHelper.java:deleteFolder:21) - Deleting folder: C:\Users\NGHIA\OneDrive\Documents\AutoRelearn\Automation_Testing\target\allure-results
+INFO  | 2026-03-31 22:04:15 | [TestNG-tests-1] common.helper.FileHelper (FileHelper.java:deleteFolder:21) - Deleting folder: C:\Users\NGHIA\OneDrive\Documents\AutoRelearn\Automation_Testing\target\allure-results\03a295e0-46c5-4be5-8fa0-a87142dbf79c-container.json
+INFO  | 2026-03-31 22:04:15 | [TestNG-tests-2] common.helper.FileHelper (FileHelper.java:deleteFolder:21) - Deleting folder: C:\Users\NGHIA\OneDrive\Documents\AutoRelearn\Automation_Testing\target\allure-results\03a295e0-46c5-4be5-8fa0-a87142dbf79c-container.json
+INFO  | 2026-03-31 22:04:15 | [TestNG-tests-2] common.helper.FileHelper (FileHelper.java:deleteFolder:36) - Deleted folder: C:\Users\NGHIA\OneDrive\Documents\AutoRelearn\Automation_Testing\target\allure-results\03a295e0-46c5-4be5-8fa0-a87142dbf79c-container.json
+INFO  | 2026-03-31 22:04:15 | [TestNG-tests-1] common.helper.FileHelper (FileHelper.java:deleteFolder:36) - Deleted folder: C:\Users\NGHIA\OneDrive\Documents\AutoRelearn\Automation_Testing\target\allure-results\03a295e0-46c5-4be5-8fa0-a87142dbf79c-container.json
+INFO  | 2026-03-31 22:04:15 | [TestNG-tests-1] common.helper.FileHelper (FileHelper.java:deleteFolder:21) - Deleting folder: C:\Users\NGHIA\OneDrive\Documents\AutoRelearn\Automation_Testing\target\allure-results\0e305d74-7da8-437f-a806-38af0dee519c-container.json
+INFO  | 2026-03-31 22:04:15 | [TestNG-tests-2] common.helper.FileHelper (FileHelper.java:deleteFolder:21) - Deleting folder: C:\Users\NGHIA\OneDrive\Documents\AutoRelearn\Automation_Testing\target\allure-results\0e305d74-7da8-437f-a806-38af0dee519c-container.json
+INFO  | 2026-03-31 22:04:15 | [TestNG-tests-2] common.helper.FileHelper (FileHelper.java:deleteFolder:36) - Deleted folder: C:\Users\NGHIA\OneDrive\Documents\AutoRelearn\Automation_Testing\target\allure-results\0e305d74-7da8-437f-a806-38af0dee519c-container.json
+INFO  | 2026-03-31 22:04:15 | [TestNG-tests-2] common.helper.FileHelper (FileHelper.java:deleteFolder:21) - Deleting folder: C:\Users\NGHIA\OneDrive\Documents\AutoRelearn\Automation_Testing\target\allure-results\1160b834-1a40-4024-8483-d3a2fb77c913-result.json
+INFO  | 2026-03-31 22:04:15 | [TestNG-tests-1] common.helper.FileHelper (FileHelper.java:deleteFolder:36) - Deleted folder: C:\Users\NGHIA\OneDrive\Documents\AutoRelearn\Automation_Testing\target\allure-results\0e305d74-7da8-437f-a806-38af0dee519c-container.json
+INFO  | 2026-03-31 22:04:15 | [TestNG-tests-1] common.helper.FileHelper (FileHelper.java:deleteFolder:21) - Deleting folder: C:\Users\NGHIA\OneDrive\Documents\AutoRelearn\Automation_Testing\target\allure-results\1160b834-1a40-4024-8483-d3a2fb77c913-result.json
+INFO  | 2026-03-31 22:04:15 | [TestNG-tests-1] common.helper.FileHelper (FileHelper.java:deleteFolder:36) - Deleted folder: C:\Users\NGHIA\OneDrive\Documents\AutoRelearn\Automation_Testing\target\allure-results\1160b834-1a40-4024-8483-d3a2fb77c913-result.json
+INFO  | 2026-03-31 22:04:15 | [TestNG-tests-2] common.helper.FileHelper (FileHelper.java:deleteFolder:36) - Deleted folder: C:\Users\NGHIA\OneDrive\Documents\AutoRelearn\Automation_Testing\target\allure-results\1160b834-1a40-4024-8483-d3a2fb77c913-result.json
+INFO  | 2026-03-31 22:04:15 | [TestNG-tests-1] common.helper.FileHelper (FileHelper.java:deleteFolder:21) - Deleting folder: C:\Users\NGHIA\OneDrive\Documents\AutoRelearn\Automation_Testing\target\allure-results\177862b9-bf12-4bd7-8b67-13e36e2177ef-container.json
+INFO  | 2026-03-31 22:04:15 | [TestNG-tests-2] common.helper.FileHelper (FileHelper.java:deleteFolder:21) - Deleting folder: C:\Users\NGHIA\OneDrive\Documents\AutoRelearn\Automation_Testing\target\allure-results\177862b9-bf12-4bd7-8b67-13e36e2177ef-container.json
+INFO  | 2026-03-31 22:04:15 | [TestNG-tests-1] common.helper.FileHelper (FileHelper.java:deleteFolder:36) - Deleted folder: C:\Users\NGHIA\OneDrive\Documents\AutoRelearn\Automation_Testing\target\allure-results\177862b9-bf12-4bd7-8b67-13e36e2177ef-container.json
+INFO  | 2026-03-31 22:04:15 | [TestNG-tests-2] common.helper.FileHelper (FileHelper.java:deleteFolder:36) - Deleted folder: C:\Users\NGHIA\OneDrive\Documents\AutoRelearn\Automation_Testing\target\allure-results\177862b9-bf12-4bd7-8b67-13e36e2177ef-container.json
+INFO  | 2026-03-31 22:04:15 | [TestNG-tests-1] common.helper.FileHelper (FileHelper.java:deleteFolder:21) - Deleting folder: C:\Users\NGHIA\OneDrive\Documents\AutoRelearn\Automation_Testing\target\allure-results\1fc2917c-b4ba-4522-b292-84278ee833d6-container.json
+INFO  | 2026-03-31 22:04:15 | [TestNG-tests-2] common.helper.FileHelper (FileHelper.java:deleteFolder:21) - Deleting folder: C:\Users\NGHIA\OneDrive\Documents\AutoRelearn\Automation_Testing\target\allure-results\1fc2917c-b4ba-4522-b292-84278ee833d6-container.json
+INFO  | 2026-03-31 22:04:15 | [TestNG-tests-2] common.helper.FileHelper (FileHelper.java:deleteFolder:36) - Deleted folder: C:\Users\NGHIA\OneDrive\Documents\AutoRelearn\Automation_Testing\target\allure-results\1fc2917c-b4ba-4522-b292-84278ee833d6-container.json
+INFO  | 2026-03-31 22:04:15 | [TestNG-tests-2] common.helper.FileHelper (FileHelper.java:deleteFolder:21) - Deleting folder: C:\Users\NGHIA\OneDrive\Documents\AutoRelearn\Automation_Testing\target\allure-results\230462fe-9122-4fdb-afc6-6f6a259cf12c-container.json
+INFO  | 2026-03-31 22:04:15 | [TestNG-tests-1] common.helper.FileHelper (FileHelper.java:deleteFolder:36) - Deleted folder: C:\Users\NGHIA\OneDrive\Documents\AutoRelearn\Automation_Testing\target\allure-results\1fc2917c-b4ba-4522-b292-84278ee833d6-container.json
+INFO  | 2026-03-31 22:04:15 | [TestNG-tests-1] common.helper.FileHelper (FileHelper.java:deleteFolder:21) - Deleting folder: C:\Users\NGHIA\OneDrive\Documents\AutoRelearn\Automation_Testing\target\allure-results\230462fe-9122-4fdb-afc6-6f6a259cf12c-container.json
+INFO  | 2026-03-31 22:04:15 | [TestNG-tests-1] common.helper.FileHelper (FileHelper.java:deleteFolder:36) - Deleted folder: C:\Users\NGHIA\OneDrive\Documents\AutoRelearn\Automation_Testing\target\allure-results\230462fe-9122-4fdb-afc6-6f6a259cf12c-container.json
+INFO  | 2026-03-31 22:04:15 | [TestNG-tests-1] common.helper.FileHelper (FileHelper.java:deleteFolder:21) - Deleting folder: C:\Users\NGHIA\OneDrive\Documents\AutoRelearn\Automation_Testing\target\allure-results\24d2d758-4ba6-4df8-bcc4-67176de8c146-container.json
+INFO  | 2026-03-31 22:04:15 | [TestNG-tests-2] common.helper.FileHelper (FileHelper.java:deleteFolder:36) - Deleted folder: C:\Users\NGHIA\OneDrive\Documents\AutoRelearn\Automation_Testing\target\allure-results\230462fe-9122-4fdb-afc6-6f6a259cf12c-container.json
+INFO  | 2026-03-31 22:04:15 | [TestNG-tests-2] common.helper.FileHelper (FileHelper.java:deleteFolder:21) - Deleting folder: C:\Users\NGHIA\OneDrive\Documents\AutoRelearn\Automation_Testing\target\allure-results\24d2d758-4ba6-4df8-bcc4-67176de8c146-container.json
+INFO  | 2026-03-31 22:04:15 | [TestNG-tests-1] common.helper.FileHelper (FileHelper.java:deleteFolder:36) - Deleted folder: C:\Users\NGHIA\OneDrive\Documents\AutoRelearn\Automation_Testing\target\allure-results\24d2d758-4ba6-4df8-bcc4-67176de8c146-container.json
+INFO  | 2026-03-31 22:04:15 | [TestNG-tests-1] common.helper.FileHelper (FileHelper.java:deleteFolder:21) - Deleting folder: C:\Users\NGHIA\OneDrive\Documents\AutoRelearn\Automation_Testing\target\allure-results\6b5efcfd-bb98-4095-b41f-628c2300983b-container.json
+INFO  | 2026-03-31 22:04:15 | [TestNG-tests-2] common.helper.FileHelper (FileHelper.java:deleteFolder:36) - Deleted folder: C:\Users\NGHIA\OneDrive\Documents\AutoRelearn\Automation_Testing\target\allure-results\24d2d758-4ba6-4df8-bcc4-67176de8c146-container.json
+INFO  | 2026-03-31 22:04:15 | [TestNG-tests-2] common.helper.FileHelper (FileHelper.java:deleteFolder:21) - Deleting folder: C:\Users\NGHIA\OneDrive\Documents\AutoRelearn\Automation_Testing\target\allure-results\6b5efcfd-bb98-4095-b41f-628c2300983b-container.json
+INFO  | 2026-03-31 22:04:15 | [TestNG-tests-2] common.helper.FileHelper (FileHelper.java:deleteFolder:36) - Deleted folder: C:\Users\NGHIA\OneDrive\Documents\AutoRelearn\Automation_Testing\target\allure-results\6b5efcfd-bb98-4095-b41f-628c2300983b-container.json
+INFO  | 2026-03-31 22:04:15 | [TestNG-tests-1] common.helper.FileHelper (FileHelper.java:deleteFolder:36) - Deleted folder: C:\Users\NGHIA\OneDrive\Documents\AutoRelearn\Automation_Testing\target\allure-results\6b5efcfd-bb98-4095-b41f-628c2300983b-container.json
+INFO  | 2026-03-31 22:04:15 | [TestNG-tests-2] common.helper.FileHelper (FileHelper.java:deleteFolder:21) - Deleting folder: C:\Users\NGHIA\OneDrive\Documents\AutoRelearn\Automation_Testing\target\allure-results\76e56010-9b6f-4eff-8b6a-f90278fbad96-container.json
+INFO  | 2026-03-31 22:04:15 | [TestNG-tests-1] common.helper.FileHelper (FileHelper.java:deleteFolder:21) - Deleting folder: C:\Users\NGHIA\OneDrive\Documents\AutoRelearn\Automation_Testing\target\allure-results\76e56010-9b6f-4eff-8b6a-f90278fbad96-container.json
+INFO  | 2026-03-31 22:04:15 | [TestNG-tests-1] common.helper.FileHelper (FileHelper.java:deleteFolder:36) - Deleted folder: C:\Users\NGHIA\OneDrive\Documents\AutoRelearn\Automation_Testing\target\allure-results\76e56010-9b6f-4eff-8b6a-f90278fbad96-container.json
+INFO  | 2026-03-31 22:04:15 | [TestNG-tests-1] common.helper.FileHelper (FileHelper.java:deleteFolder:21) - Deleting folder: C:\Users\NGHIA\OneDrive\Documents\AutoRelearn\Automation_Testing\target\allure-results\7706f300-7463-447e-be5a-fa6ea810c969-container.json
+INFO  | 2026-03-31 22:04:15 | [TestNG-tests-2] common.helper.FileHelper (FileHelper.java:deleteFolder:36) - Deleted folder: C:\Users\NGHIA\OneDrive\Documents\AutoRelearn\Automation_Testing\target\allure-results\76e56010-9b6f-4eff-8b6a-f90278fbad96-container.json
+INFO  | 2026-03-31 22:04:15 | [TestNG-tests-2] common.helper.FileHelper (FileHelper.java:deleteFolder:21) - Deleting folder: C:\Users\NGHIA\OneDrive\Documents\AutoRelearn\Automation_Testing\target\allure-results\7706f300-7463-447e-be5a-fa6ea810c969-container.json
+INFO  | 2026-03-31 22:04:15 | [TestNG-tests-1] common.helper.FileHelper (FileHelper.java:deleteFolder:36) - Deleted folder: C:\Users\NGHIA\OneDrive\Documents\AutoRelearn\Automation_Testing\target\allure-results\7706f300-7463-447e-be5a-fa6ea810c969-container.json
+INFO  | 2026-03-31 22:04:15 | [TestNG-tests-1] common.helper.FileHelper (FileHelper.java:deleteFolder:21) - Deleting folder: C:\Users\NGHIA\OneDrive\Documents\AutoRelearn\Automation_Testing\target\allure-results\ae3a0cfc-1bcd-4019-baa5-e2644aaf71a0-container.json
+INFO  | 2026-03-31 22:04:15 | [TestNG-tests-2] common.helper.FileHelper (FileHelper.java:deleteFolder:36) - Deleted folder: C:\Users\NGHIA\OneDrive\Documents\AutoRelearn\Automation_Testing\target\allure-results\7706f300-7463-447e-be5a-fa6ea810c969-container.json
+INFO  | 2026-03-31 22:04:15 | [TestNG-tests-2] common.helper.FileHelper (FileHelper.java:deleteFolder:21) - Deleting folder: C:\Users\NGHIA\OneDrive\Documents\AutoRelearn\Automation_Testing\target\allure-results\ae3a0cfc-1bcd-4019-baa5-e2644aaf71a0-container.json
+INFO  | 2026-03-31 22:04:15 | [TestNG-tests-1] common.helper.FileHelper (FileHelper.java:deleteFolder:36) - Deleted folder: C:\Users\NGHIA\OneDrive\Documents\AutoRelearn\Automation_Testing\target\allure-results\ae3a0cfc-1bcd-4019-baa5-e2644aaf71a0-container.json
+INFO  | 2026-03-31 22:04:15 | [TestNG-tests-1] common.helper.FileHelper (FileHelper.java:deleteFolder:21) - Deleting folder: C:\Users\NGHIA\OneDrive\Documents\AutoRelearn\Automation_Testing\target\allure-results\bd397bf3-7b62-4a30-abf6-314f585ca955-container.json
+INFO  | 2026-03-31 22:04:15 | [TestNG-tests-2] common.helper.FileHelper (FileHelper.java:deleteFolder:36) - Deleted folder: C:\Users\NGHIA\OneDrive\Documents\AutoRelearn\Automation_Testing\target\allure-results\ae3a0cfc-1bcd-4019-baa5-e2644aaf71a0-container.json
+INFO  | 2026-03-31 22:04:15 | [TestNG-tests-2] common.helper.FileHelper (FileHelper.java:deleteFolder:21) - Deleting folder: C:\Users\NGHIA\OneDrive\Documents\AutoRelearn\Automation_Testing\target\allure-results\bd397bf3-7b62-4a30-abf6-314f585ca955-container.json
+INFO  | 2026-03-31 22:04:15 | [TestNG-tests-2] common.helper.FileHelper (FileHelper.java:deleteFolder:36) - Deleted folder: C:\Users\NGHIA\OneDrive\Documents\AutoRelearn\Automation_Testing\target\allure-results\bd397bf3-7b62-4a30-abf6-314f585ca955-container.json
+INFO  | 2026-03-31 22:04:15 | [TestNG-tests-1] common.helper.FileHelper (FileHelper.java:deleteFolder:36) - Deleted folder: C:\Users\NGHIA\OneDrive\Documents\AutoRelearn\Automation_Testing\target\allure-results\bd397bf3-7b62-4a30-abf6-314f585ca955-container.json
+INFO  | 2026-03-31 22:04:15 | [TestNG-tests-2] common.helper.FileHelper (FileHelper.java:deleteFolder:21) - Deleting folder: C:\Users\NGHIA\OneDrive\Documents\AutoRelearn\Automation_Testing\target\allure-results\d8f0d8b5-ea2c-45a5-9911-60594aa56cb6-result.json
+INFO  | 2026-03-31 22:04:15 | [TestNG-tests-1] common.helper.FileHelper (FileHelper.java:deleteFolder:21) - Deleting folder: C:\Users\NGHIA\OneDrive\Documents\AutoRelearn\Automation_Testing\target\allure-results\d8f0d8b5-ea2c-45a5-9911-60594aa56cb6-result.json
+INFO  | 2026-03-31 22:04:15 | [TestNG-tests-2] common.helper.FileHelper (FileHelper.java:deleteFolder:36) - Deleted folder: C:\Users\NGHIA\OneDrive\Documents\AutoRelearn\Automation_Testing\target\allure-results\d8f0d8b5-ea2c-45a5-9911-60594aa56cb6-result.json
+INFO  | 2026-03-31 22:04:15 | [TestNG-tests-2] common.helper.FileHelper (FileHelper.java:deleteFolder:36) - Deleted folder: C:\Users\NGHIA\OneDrive\Documents\AutoRelearn\Automation_Testing\target\allure-results
+INFO  | 2026-03-31 22:04:15 | [TestNG-tests-1] common.helper.FileHelper (FileHelper.java:deleteFolder:36) - Deleted folder: C:\Users\NGHIA\OneDrive\Documents\AutoRelearn\Automation_Testing\target\allure-results\d8f0d8b5-ea2c-45a5-9911-60594aa56cb6-result.json
+INFO  | 2026-03-31 22:04:15 | [TestNG-tests-1] common.helper.FileHelper (FileHelper.java:deleteFolder:36) - Deleted folder: C:\Users\NGHIA\OneDrive\Documents\AutoRelearn\Automation_Testing\target\allure-results
+INFO  | 2026-03-31 22:04:16 | [TestNG-tests-1] common.keyword.WebUI (WebUI.java:openBrowser:35) - Opening browser: CHROME_REMOTE
+INFO  | 2026-03-31 22:04:16 | [TestNG-tests-2] common.keyword.WebUI (WebUI.java:openBrowser:35) - Opening browser: FIREFOX_REMOTE
+INFO  | 2026-03-31 22:04:21 | [TestNG-tests-1] common.keyword.WebUI (WebUI.java:openBrowser:81) - Navigating to URL: https://demo.guru99.com/V4
+INFO  | 2026-03-31 22:04:24 | [TestNG-tests-1] common.keyword.WebUI (WebUI.java:openBrowser:83) - Navigated to URL: https://demo.guru99.com/V4
+INFO  | 2026-03-31 22:04:24 | [TestNG-tests-1] common.keyword.WebUI (WebUI.java:openBrowser:84) - Browser param raw = [CHROME_REMOTE]
+INFO  | 2026-03-31 22:04:24 | [TestNG-tests-2] common.keyword.WebUI (WebUI.java:openBrowser:81) - Navigating to URL: https://demo.guru99.com/V4
+DEBUG | 2026-03-31 22:04:24 | [TestNG-tests-1] internal.path.CompiledPath (CompiledPath.java:evaluate:93) - Evaluating path: $['TXT_USER_ID']
+INFO  | 2026-03-31 22:04:25 | [TestNG-tests-1] common.keyword.WebUI (WebUI.java:type:245) - Sending keys to element: //input[@name='uid']
+INFO  | 2026-03-31 22:04:25 | [TestNG-tests-1] common.keyword.WebUI (WebUI.java:type:248) - Sending keys to element: //input[@name='uid']
+DEBUG | 2026-03-31 22:04:25 | [TestNG-tests-1] internal.path.CompiledPath (CompiledPath.java:evaluate:93) - Evaluating path: $['TXT_USER_PASSWORD']
+INFO  | 2026-03-31 22:04:25 | [TestNG-tests-1] common.keyword.WebUI (WebUI.java:type:245) - Sending keys to element: //input[@name='password']
+INFO  | 2026-03-31 22:04:26 | [TestNG-tests-1] common.keyword.WebUI (WebUI.java:type:248) - Sending keys to element: //input[@name='password']
+DEBUG | 2026-03-31 22:04:26 | [TestNG-tests-1] internal.path.CompiledPath (CompiledPath.java:evaluate:93) - Evaluating path: $['BTN_LOGIN']
+INFO  | 2026-03-31 22:04:26 | [TestNG-tests-1] common.keyword.WebUI (WebUI.java:click:257) - Clicking on element: //input[@name='btnLogin']
+INFO  | 2026-03-31 22:04:27 | [TestNG-tests-1] common.keyword.WebUI (WebUI.java:click:261) - Clicked on element: //input[@name='btnLogin']
+DEBUG | 2026-03-31 22:04:27 | [TestNG-tests-1] internal.path.CompiledPath (CompiledPath.java:evaluate:93) - Evaluating path: $['LNK_NEW_CUSTOMER']
+INFO  | 2026-03-31 22:04:27 | [TestNG-tests-1] common.keyword.WebUI (WebUI.java:click:257) - Clicking on element: //a[normalize-space()='New Customer']
+INFO  | 2026-03-31 22:04:28 | [TestNG-tests-2] common.keyword.WebUI (WebUI.java:openBrowser:83) - Navigated to URL: https://demo.guru99.com/V4
+INFO  | 2026-03-31 22:04:28 | [TestNG-tests-2] common.keyword.WebUI (WebUI.java:openBrowser:84) - Browser param raw = [FIREFOX_REMOTE]
+DEBUG | 2026-03-31 22:04:28 | [TestNG-tests-2] internal.path.CompiledPath (CompiledPath.java:evaluate:93) - Evaluating path: $['TXT_USER_ID']
+INFO  | 2026-03-31 22:04:28 | [TestNG-tests-2] common.keyword.WebUI (WebUI.java:type:245) - Sending keys to element: //input[@name='uid']
+INFO  | 2026-03-31 22:04:28 | [TestNG-tests-1] common.keyword.WebUI (WebUI.java:click:261) - Clicked on element: //a[normalize-space()='New Customer']
+DEBUG | 2026-03-31 22:04:28 | [TestNG-tests-1] internal.path.CompiledPath (CompiledPath.java:evaluate:93) - Evaluating path: $['TXT_CUSTOMER_NAME']
+INFO  | 2026-03-31 22:04:28 | [TestNG-tests-2] common.keyword.WebUI (WebUI.java:type:248) - Sending keys to element: //input[@name='uid']
+DEBUG | 2026-03-31 22:04:28 | [TestNG-tests-2] internal.path.CompiledPath (CompiledPath.java:evaluate:93) - Evaluating path: $['TXT_USER_PASSWORD']
+INFO  | 2026-03-31 22:04:28 | [TestNG-tests-1] common.keyword.WebUI (WebUI.java:type:245) - Sending keys to element: //input[@name='name']
+INFO  | 2026-03-31 22:04:28 | [TestNG-tests-2] common.keyword.WebUI (WebUI.java:type:245) - Sending keys to element: //input[@name='password']
+INFO  | 2026-03-31 22:04:28 | [TestNG-tests-2] common.keyword.WebUI (WebUI.java:type:248) - Sending keys to element: //input[@name='password']
+DEBUG | 2026-03-31 22:04:28 | [TestNG-tests-2] internal.path.CompiledPath (CompiledPath.java:evaluate:93) - Evaluating path: $['BTN_LOGIN']
+INFO  | 2026-03-31 22:04:28 | [TestNG-tests-2] common.keyword.WebUI (WebUI.java:click:257) - Clicking on element: //input[@name='btnLogin']
+INFO  | 2026-03-31 22:04:28 | [TestNG-tests-1] common.keyword.WebUI (WebUI.java:type:248) - Sending keys to element: //input[@name='name']
+DEBUG | 2026-03-31 22:04:28 | [TestNG-tests-1] internal.path.CompiledPath (CompiledPath.java:evaluate:93) - Evaluating path: $['LBL_CUSTOMER_NAME_ERROR_MESSAGE']
+INFO  | 2026-03-31 22:04:28 | [TestNG-tests-1] common.keyword.WebUI (WebUI.java:findWebElement:192) - Finding web element: //label[@id='message']
+INFO  | 2026-03-31 22:04:28 | [TestNG-tests-1] common.keyword.WebUI (WebUI.java:findWebElement:200) - Found web element: //label[@id='message']
+INFO  | 2026-03-31 22:04:28 | [TestNG-tests-1] common.keyword.WebUI (WebUI.java:findWebElement:201) - Time taken to find web element: 0.0
+INFO  | 2026-03-31 22:04:28 | [TestNG-tests-1] common.keyword.WebUI (WebUI.java:verifyElementText:366) - Element text '//label[@id='message']' matches expected text 'Customer name must not be blank'
+INFO  | 2026-03-31 22:04:28 | [TestNG-tests-1] common.keyword.WebUI (WebUI.java:closeBrowser:93) - Closing browser
+INFO  | 2026-03-31 22:04:29 | [TestNG-tests-1] common.keyword.WebUI (WebUI.java:closeBrowser:95) - Closed browser
+INFO  | 2026-03-31 22:04:29 | [TestNG-tests-1] exercise.runner.TestRunner (TestRunner.java:afterSuite:36) - =====================After Suite=====================
+INFO  | 2026-03-31 22:04:32 | [TestNG-tests-2] common.keyword.WebUI (WebUI.java:click:261) - Clicked on element: //input[@name='btnLogin']
+DEBUG | 2026-03-31 22:04:32 | [TestNG-tests-2] internal.path.CompiledPath (CompiledPath.java:evaluate:93) - Evaluating path: $['LNK_NEW_CUSTOMER']
+INFO  | 2026-03-31 22:04:32 | [TestNG-tests-2] common.keyword.WebUI (WebUI.java:click:257) - Clicking on element: //a[normalize-space()='New Customer']
+INFO  | 2026-03-31 22:04:32 | [TestNG-tests-2] common.keyword.WebUI (WebUI.java:click:261) - Clicked on element: //a[normalize-space()='New Customer']
+DEBUG | 2026-03-31 22:04:32 | [TestNG-tests-2] internal.path.CompiledPath (CompiledPath.java:evaluate:93) - Evaluating path: $['TXT_CUSTOMER_NAME']
+INFO  | 2026-03-31 22:04:33 | [TestNG-tests-2] common.keyword.WebUI (WebUI.java:type:245) - Sending keys to element: //input[@name='name']
+INFO  | 2026-03-31 22:04:33 | [TestNG-tests-2] common.keyword.WebUI (WebUI.java:type:248) - Sending keys to element: //input[@name='name']
+DEBUG | 2026-03-31 22:04:33 | [TestNG-tests-2] internal.path.CompiledPath (CompiledPath.java:evaluate:93) - Evaluating path: $['LBL_CUSTOMER_NAME_ERROR_MESSAGE']
+INFO  | 2026-03-31 22:04:33 | [TestNG-tests-2] common.keyword.WebUI (WebUI.java:findWebElement:192) - Finding web element: //label[@id='message']
+INFO  | 2026-03-31 22:04:33 | [TestNG-tests-2] common.keyword.WebUI (WebUI.java:findWebElement:200) - Found web element: //label[@id='message']
+INFO  | 2026-03-31 22:04:33 | [TestNG-tests-2] common.keyword.WebUI (WebUI.java:findWebElement:201) - Time taken to find web element: 0.0
+INFO  | 2026-03-31 22:04:33 | [TestNG-tests-2] common.keyword.WebUI (WebUI.java:verifyElementText:366) - Element text '//label[@id='message']' matches expected text 'Customer name must not be blank'
+INFO  | 2026-03-31 22:04:33 | [TestNG-tests-2] common.keyword.WebUI (WebUI.java:closeBrowser:93) - Closing browser
+INFO  | 2026-03-31 22:04:34 | [TestNG-tests-2] common.keyword.WebUI (WebUI.java:closeBrowser:95) - Closed browser
+INFO  | 2026-03-31 22:04:34 | [TestNG-tests-2] exercise.runner.TestRunner (TestRunner.java:afterSuite:36) - =====================After Suite=====================

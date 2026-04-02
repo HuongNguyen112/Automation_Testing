@@ -1,7 +1,12 @@
 name: Guru99 Bank Test Suite
+parallel: tests
 threadCount: 2
 tests:
   - name: New Customer Test - Chrome
-    #parameters: { browser: Chrome_headless, url: https://demo.guru99.com/V4}
+    parameters: { browser: Chrome_remote, url: https://demo.guru99.com/V4}
     classes:
-      - name: com.automation.exercise.runner
+      - name: com.automation.exercise.runner.TestRunner
+  - name: New Customer Test - Firefore
+    parameters: { browser: firefox_remote, url: https://demo.guru99.com/V4 }
+    classes:
+      - name: com.automation.exercise.runner.TestRunner
