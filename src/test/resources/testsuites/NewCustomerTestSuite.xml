@@ -3,7 +3,7 @@
 <suite name="Guru99 Bank Test Suite" parallel="tests" thread-count="2">
 
     <test name="New Customer Test - Chrome">
-        <parameter name="browser" value="CHROME_REMOTE"/>
+        <parameter name="browser" value="CHROME"/>
         <parameter name="url" value="https://demo.guru99.com/V4"/>
         <classes>
             <class name="com.automation.exercise.runner.TestRunner"/>
@@ -11,7 +11,7 @@
     </test>
 
     <test name="New Customer Test - Firefox">
-        <parameter name="browser" value="FIREFOX_REMOTE"/>
+        <parameter name="browser" value="FIREFOX"/>
         <parameter name="url" value="https://demo.guru99.com/V4"/>
         <classes>
             <class name="com.automation.exercise.runner.TestRunner"/>
