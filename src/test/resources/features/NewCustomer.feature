@@ -4,14 +4,14 @@ Feature: New Customer feature
   @nc001
   Scenario: NC001 -  Name can not be empty
     #Given I open "chrome" browser and move to the Login page
-    When Lily login to the application with user id "mngr656769" and password "EgUqEmY"
+    When Lily login to the application with user id "mngr659969" and password "ytYqEsa"
     When Lily navigate to the new customer page
     When I enter customer name as ""
     Then I should see an error message as "Customer name must not be blank"
 
   Scenario: NC002 - Name can not be numeric
     #Given I open "chrome" browser and move to the Login page
-    When I login to the application with user id "mngr656769" and password "EgUqEmY"
+    When Lily login to the application with user id "mngr659969" and password "ytYqEsa"
     When I navigate to the new customer page
     When I enter customer name as "9999"
     Then I should see an error message as "Numbers are not allowed"
@@ -39,8 +39,8 @@ Feature: New Customer feature
     Then I should see an error message as "<error_message>"
     Examples:
       | user_name  | password | customer_name | error_message                      |
-      | mngr656769 | EgUqEmY  | {EMPTY}       | Customer name must not be blank    |
-      | mngr656769 | EgUqEmY  | 123name       | Numbers are not allowed            |
-      | mngr656769 | EgUqEmY  | name!@#ha     | Special characters are not allowed |
-      | mngr656769 | EgUqEmY  | {SPACE}name   | First character can not have space |
+      | mngr659969 | ytYqEsa  | {EMPTY}       | Customer name must not be blank    |
+      | mngr659969 | ytYqEsa  | 123name       | Numbers are not allowed            |
+      | mngr659969 | ytYqEsa  | name!@#ha     | Special characters are not allowed |
+      | mngr659969 | ytYqEsa  | {SPACE}name   | First character can not have space |
 
